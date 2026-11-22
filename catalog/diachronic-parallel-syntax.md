@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共7个入口。资料状态与文件验收范围分别记录。
+共8个入口。资料状态与文件验收范围分别记录。
 
 <a id="r056"></a>
 
@@ -243,4 +243,48 @@
 研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
 
 待核实关联：[R194 Indiana Parsed Corpus of Historical High German（IPCHG，高地德语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r194)。仅保留原目录线索，未确认五类关系或具体文件可连接。
+
+<a id="r201"></a>
+
+## IcePaHC（冰岛语历时句法树库）
+
+**R201** · 数据集 · 有数据发布说明
+
+CLARIN 2024.03固定版覆盖12至21世纪，约100万词。61组文件包含73,051条括号记录，其中73,034条有ID。UD 2.19的61篇文本编号全部重合，共44,029个转换句段。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 冰岛语历时书面文本。61篇，文本编号标示1150至2008年，主要为叙事和宗教材料。 |
+| 数据性质 | 人工校订的Penn式成分树，包含词形、词性与形态标签、词元及版本、日期等文本元数据。UD转换版另提供CoNLL-U依存标注；语料与标注 |
+| 获取方式 | 公开数据入口：CLARIN ZIP可直接下载，含psd、tagged、info与txt。UD固定版提供三个CoNLL-U分集，也可按sent_id前缀筛年代和体裁。 |
+| 许可 | CLARIN 2024.03原版为CC BY 4.0。UD 2.19转换文件按固定发布许可证为CC BY-SA 4.0。 |
+| 使用边界 | 原版与UD使用同一批文本。UD说明仍引用0.9版归档。用X_ID和X_IDs对照2024.03时需考虑原树合并，84个UD句段的源树参照空缺或未能完全对应。历时比较按文本和体裁分组，书写形式研究需核对底本和拼写规范。 |
+| 标签 | 冰岛语、历时、句法、成分树库、依存树库、词序、体裁、同源转换、UD |
+| 平台 | institutional_repository, github, project_website |
+| 核对依据 | 作者仓库说明；2026-11-22 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 原包MD5与CLARIN一致。完整读取61份成分树及配套文件，解析UD三个分集并按源树ID对照。43,945个UD句段的全部引用在2024.03可定位，29个部分定位，55个未定位。具体匹配、17条无ID记录及一份无单独Genre字段的元数据见data/icepahc-file-check-2026-11-22.json。逐句标注准确性待查。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://repository.clarin.is/repository/xmlui/handle/20.500.12537/325)
+
+补充及核对来源：
+
+- [来源 1](https://repository.clarin.is/repository/xmlui/bitstream/handle/20.500.12537/325/icepahc-v2024.03.zip?isAllowed=y&sequence=5)
+- [来源 2](https://creativecommons.org/licenses/by/4.0/)
+- [来源 3](https://opinvisindi.is/items/b506522b-368c-415d-b61f-71b3624a5858)
+- [来源 4](https://universaldependencies.org/treebanks/is_icepahc/index.html)
+- [来源 5](https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6)
+- [来源 6](https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/LICENSE.txt)
+- [来源 7](https://aclanthology.org/2020.udw-1.3/)
+- [来源 8](https://repository.clarin.is/repository/xmlui/handle/20.500.12537/62)
+- [来源 9](https://github.com/leo11wu/open-language-resources/blob/main/data/icepahc-file-check-2026-11-22.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
+
+资源关系（有依据）：
+
+| 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
+| --- | --- | --- | --- | --- |
+| 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R201 → R059 | 限UD Icelandic-IcePaHC转换版作为UD发行集合成员。原始Penn树库的下载与许可见CLARIN。 | 说明核对，2026-11-22；UD官方列出IcePaHC的自动转换来源及发行信息。本次核对的是UD 2.19。 [来源1](https://universaldependencies.org/treebanks/is_icepahc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6) |
 

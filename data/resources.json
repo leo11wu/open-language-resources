@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.21",
-  "updated_on": "2026-11-21",
+  "catalog_version": "2.5.22",
+  "updated_on": "2026-11-22",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 200,
+  "resource_count": 201,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -187,6 +187,11 @@
           "resource_id": "R200",
           "use_for": "固定同一批弧的两端，比较删去被替换项与填充音后，哪些依存关系的词位距离变短。文件内事件元数据支持区分私人语境和议会会议。",
           "check_before_use": "统一标点、分词及修复片段的删除口径。按事件分组并保留相同的弧作分母。议会子集实查6个事件，组间结果需考虑来源与语体构成。"
+        },
+        {
+          "resource_id": "R201",
+          "use_for": "从Penn式主从句与主语标注提取冰岛语词序，按年代和可比体裁统计。UD的源树编号可辅助核对转换结果。",
+          "check_before_use": "区分显性主语和空位。选定底本与拼写口径，按文本分组。跨格式先看X_ID与X_IDs，因为多个原树可合为一个UD句段。"
         }
       ]
     },
@@ -13025,6 +13030,124 @@
             "urls": [
               "https://universaldependencies.org/treebanks/sl_sst/",
               "https://github.com/UniversalDependencies/UD_Slovenian-SST/tree/19c9e106e1704b9ad3a89b81cef40d9371d9e668"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R201",
+      "name": "IcePaHC（冰岛语历时句法树库）",
+      "category": "diachronic-parallel-syntax",
+      "entry_type": "dataset",
+      "language_scope": "冰岛语历时书面文本。61篇，文本编号标示1150至2008年，主要为叙事和宗教材料。",
+      "language_codes": [
+        "is"
+      ],
+      "data_type": "人工校订的Penn式成分树，包含词形、词性与形态标签、词元及版本、日期等文本元数据。UD转换版另提供CoNLL-U依存标注",
+      "description": "CLARIN 2024.03固定版覆盖12至21世纪，约100万词。61组文件包含73,051条括号记录，其中73,034条有ID。UD 2.19的61篇文本编号全部重合，共44,029个转换句段。",
+      "access_mode": "open_data",
+      "access_notes": "CLARIN ZIP可直接下载，含psd、tagged、info与txt。UD固定版提供三个CoNLL-U分集，也可按sent_id前缀筛年代和体裁。",
+      "license_note": "CLARIN 2024.03原版为CC BY 4.0。UD 2.19转换文件按固定发布许可证为CC BY-SA 4.0。",
+      "limitations": "原版与UD使用同一批文本。UD说明仍引用0.9版归档。用X_ID和X_IDs对照2024.03时需考虑原树合并，84个UD句段的源树参照空缺或未能完全对应。历时比较按文本和体裁分组，书写形式研究需核对底本和拼写规范。",
+      "source_url": "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/325",
+      "additional_urls": [
+        "https://repository.clarin.is/repository/xmlui/bitstream/handle/20.500.12537/325/icepahc-v2024.03.zip?isAllowed=y&sequence=5",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://opinvisindi.is/items/b506522b-368c-415d-b61f-71b3624a5858",
+        "https://universaldependencies.org/treebanks/is_icepahc/index.html",
+        "https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/LICENSE.txt",
+        "https://aclanthology.org/2020.udw-1.3/",
+        "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/62",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/icepahc-file-check-2026-11-22.json"
+      ],
+      "tags": [
+        "冰岛语",
+        "历时",
+        "句法",
+        "成分树库",
+        "依存树库",
+        "词序",
+        "体裁",
+        "同源转换",
+        "UD"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "institutional_repository",
+        "github",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-11-22",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/325",
+          "https://opinvisindi.is/items/b506522b-368c-415d-b61f-71b3624a5858",
+          "https://universaldependencies.org/treebanks/is_icepahc/index.html",
+          "https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6",
+          "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/LICENSE.txt",
+          "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/62"
+        ],
+        "note": "原包MD5与CLARIN一致。完整读取61份成分树及配套文件，解析UD三个分集并按源树ID对照。43,945个UD句段的全部引用在2024.03可定位，29个部分定位，55个未定位。具体匹配、17条无ID记录及一份无单独Genre字段的元数据见data/icepahc-file-check-2026-11-22.json。逐句标注准确性待查。",
+        "file_checks": [
+          {
+            "url": "https://repository.clarin.is/repository/xmlui/bitstream/handle/20.500.12537/325/icepahc-v2024.03.zip?isAllowed=y&sequence=5",
+            "read_scope": "archive_selected_members",
+            "file_role": "corpus_derived_data",
+            "sha256": "fa58fc815767d5b6bb35062df38bd0118c65d07bd21fe3a3f6404933e7e7b454",
+            "checked_on": "2026-11-22",
+            "result": "完整下载ZIP，匹配CLARIN公布的MD5，包内CRC检查通过。读取61组PSDs、三列词表、文本元数据和纯文本。检查73,051条括号记录，其中73,034条有唯一ID。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-train.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "8dcbab60f4250e3d2fb3509629e8e26a4b6468be",
+            "sha256": "8fd17bd56309bdd2d3ecb3945fb59fe1961ddc4826baebef2c24f1b81212911f",
+            "checked_on": "2026-11-22",
+            "result": "完整读取UD 2.19训练集的34,007个句段及705,747个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-dev.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "a026dcb2bc8bc6fca5e2f90dae638bbbfe3d8d65",
+            "sha256": "1ea62344c94791c91f974bc243fab0b08a2c20febafa0b2a5146c9ad342ef68d",
+            "checked_on": "2026-11-22",
+            "result": "完整读取UD 2.19开发集的4,865个句段及139,604个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-test.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "3154b395bc7c32b1ca8fcf9735ec0220de55fa5a",
+            "sha256": "2b30b3d504f344ffc96b3e9433020b38b8305c301312a3aaf1710a5d88186b1f",
+            "checked_on": "2026-11-22",
+            "result": "完整读取UD 2.19测试集的5,157个句段及139,695个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "subset_of",
+          "target_id": "R059",
+          "direction": "source_to_target",
+          "scope": "限UD Icelandic-IcePaHC转换版作为UD发行集合成员。原始Penn树库的下载与许可见CLARIN。",
+          "evidence": {
+            "basis": "documentation",
+            "checked_on": "2026-11-22",
+            "summary": "UD官方列出IcePaHC的自动转换来源及发行信息。本次核对的是UD 2.19。",
+            "urls": [
+              "https://universaldependencies.org/treebanks/is_icepahc/index.html",
+              "https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6"
             ]
           }
         }

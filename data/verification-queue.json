@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-11-21",
-  "catalog_version": "2.5.21",
+  "generated_on": "2026-11-22",
+  "catalog_version": "2.5.22",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 200,
+    "main_resource_count": 201,
     "main_by_check_state": {
       "documentation_only": 98,
       "file_preview": 2,
-      "selected_file_checked": 87,
+      "selected_file_checked": 88,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 94,
+    "main_with_recorded_file_reads": 95,
     "main_without_recorded_file_reads": 106,
     "osf_associated_main_count": 74,
     "remaining_candidate_count": 11,
@@ -6936,6 +6936,64 @@
           "sha256": "b19712723b31480cecd984f491409b33b63d0ac9870df858bef2e6cb77aa38a8",
           "checked_on": "2026-11-21",
           "result": "Gos206.s138所指的MP3可下载并完整解码，时长16.96秒。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R201",
+      "name": "IcePaHC（冰岛语历时句法树库）",
+      "category": "diachronic-parallel-syntax",
+      "source_url": "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/325",
+      "platforms": [
+        "institutional_repository",
+        "github",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-22",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://repository.clarin.is/repository/xmlui/bitstream/handle/20.500.12537/325/icepahc-v2024.03.zip?isAllowed=y&sequence=5",
+          "read_scope": "archive_selected_members",
+          "file_role": "corpus_derived_data",
+          "sha256": "fa58fc815767d5b6bb35062df38bd0118c65d07bd21fe3a3f6404933e7e7b454",
+          "checked_on": "2026-11-22",
+          "result": "完整下载ZIP，匹配CLARIN公布的MD5，包内CRC检查通过。读取61组PSDs、三列词表、文本元数据和纯文本。检查73,051条括号记录，其中73,034条有唯一ID。"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-train.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "8dcbab60f4250e3d2fb3509629e8e26a4b6468be",
+          "sha256": "8fd17bd56309bdd2d3ecb3945fb59fe1961ddc4826baebef2c24f1b81212911f",
+          "checked_on": "2026-11-22",
+          "result": "完整读取UD 2.19训练集的34,007个句段及705,747个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-dev.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "a026dcb2bc8bc6fca5e2f90dae638bbbfe3d8d65",
+          "sha256": "1ea62344c94791c91f974bc243fab0b08a2c20febafa0b2a5146c9ad342ef68d",
+          "checked_on": "2026-11-22",
+          "result": "完整读取UD 2.19开发集的4,865个句段及139,604个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-test.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "3154b395bc7c32b1ca8fcf9735ec0220de55fa5a",
+          "sha256": "2b30b3d504f344ffc96b3e9433020b38b8305c301312a3aaf1710a5d88186b1f",
+          "checked_on": "2026-11-22",
+          "result": "完整读取UD 2.19测试集的5,157个句段及139,695个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
         }
       ],
       "osf_audit": null,

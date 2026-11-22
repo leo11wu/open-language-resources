@@ -1,0 +1,1728 @@
+{
+  "resource_id": "R201",
+  "checked_on": "2026-11-22",
+  "original": {
+    "version": "2024.03",
+    "record_url": "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/325",
+    "download_url": "https://repository.clarin.is/repository/xmlui/bitstream/handle/20.500.12537/325/icepahc-v2024.03.zip?isAllowed=y&sequence=5",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_paper_url": "https://opinvisindi.is/items/b506522b-368c-415d-b61f-71b3624a5858",
+    "bytes": 13025504,
+    "published_md5": "4b6fc35d53e1abc9fe76b0619c69f551",
+    "sha256": "fa58fc815767d5b6bb35062df38bd0118c65d07bd21fe3a3f6404933e7e7b454",
+    "md5_matches_release_record": true,
+    "zip_crc_check": "passed",
+    "texts": 61,
+    "first_last_year_from_filenames": [
+      1150,
+      2008
+    ],
+    "text_count_by_genre_code": {
+      "bio-aut": 2,
+      "bio-oth": 1,
+      "bio-tra": 2,
+      "law-law": 1,
+      "nar-fic": 15,
+      "nar-his": 1,
+      "nar-rel": 4,
+      "nar-sag": 20,
+      "rel-bib": 3,
+      "rel-oth": 3,
+      "rel-sag": 3,
+      "rel-ser": 4,
+      "sci-lin": 1,
+      "sci-nat": 1
+    },
+    "trees": 73051,
+    "trees_with_id": 73034,
+    "trees_without_id": 17,
+    "tagged_nonempty_rows_including_punctuation": 1017042,
+    "metadata_without_genre_field": [
+      "1861.orrusta.nar-fic"
+    ],
+    "text_statistics": {
+      "1150.firstgrammar.sci-lin": {
+        "original_file_stem": "1150.firstgrammar.sci-lin",
+        "year_in_filename": 1150,
+        "genre_code_in_filename": "sci-lin",
+        "parsed_trees": 183,
+        "top_level_labels": {
+          "FRAG": 3,
+          "IP-IMP": 2,
+          "IP-MAT": 156,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 14,
+          "QTP": 7
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 4485
+      },
+      "1150.homiliubok.rel-ser": {
+        "original_file_stem": "1150.homiliubok.rel-ser",
+        "year_in_filename": 1150,
+        "genre_code_in_filename": "rel-ser",
+        "parsed_trees": 2108,
+        "top_level_labels": {
+          ".": 5,
+          "CODE": 21,
+          "CP-EXL": 3,
+          "CP-QUE": 21,
+          "CP-QUE-SPE": 5,
+          "CP-THT": 1,
+          "FRAG": 14,
+          "INTJP": 3,
+          "IP-IMP": 98,
+          "IP-IMP-1": 1,
+          "IP-IMP-SPE": 21,
+          "IP-IMP-SPE-1": 1,
+          "IP-MAT": 1755,
+          "IP-MAT-1": 12,
+          "IP-MAT-SPE": 99,
+          "IP-MAT=1": 1,
+          "IP-SUB": 1,
+          "LATIN": 2,
+          "META": 26,
+          "QTP": 16,
+          "TRANSLATION": 2
+        },
+        "unnumbered_roots": {
+          ".": 5
+        },
+        "tagged_nonempty_rows": 40935
+      },
+      "1210.jartein.rel-sag": {
+        "original_file_stem": "1210.jartein.rel-sag",
+        "year_in_filename": 1210,
+        "genre_code_in_filename": "rel-sag",
+        "parsed_trees": 823,
+        "top_level_labels": {
+          "FRAG": 5,
+          "IP-IMP-SPE": 6,
+          "IP-MAT": 797,
+          "IP-MAT-1": 2,
+          "IP-MAT-KOMINN": 1,
+          "IP-MAT-SPE": 9,
+          "IP-MAT-SPE-1": 1,
+          "QTP": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 10619
+      },
+      "1210.thorlakur.rel-sag": {
+        "original_file_stem": "1210.thorlakur.rel-sag",
+        "year_in_filename": 1210,
+        "genre_code_in_filename": "rel-sag",
+        "parsed_trees": 540,
+        "top_level_labels": {
+          "CP-QUE-SPE": 1,
+          "IP-IMP-SPE": 7,
+          "IP-MAT": 502,
+          "IP-MAT-1": 3,
+          "IP-MAT-LFD": 1,
+          "IP-MAT-SPE": 24,
+          "QTP": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 10811
+      },
+      "1250.sturlunga.nar-sag": {
+        "original_file_stem": "1250.sturlunga.nar-sag",
+        "year_in_filename": 1250,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 2225,
+        "top_level_labels": {
+          "CP-QUE-SPE": 9,
+          "FRAG": 2,
+          "IP-IMP-SPE": 8,
+          "IP-MAT": 2074,
+          "IP-MAT-1": 2,
+          "IP-MAT-SPE": 122,
+          "QTP": 8
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 22829
+      },
+      "1250.thetubrot.nar-sag": {
+        "original_file_stem": "1250.thetubrot.nar-sag",
+        "year_in_filename": 1250,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 246,
+        "top_level_labels": {
+          "CODE": 1,
+          "CP-QUE-SPE": 4,
+          "FRAG": 4,
+          "IP-IMP-SPE": 8,
+          "IP-MAT": 170,
+          "IP-MAT-SPE": 56,
+          "IP-MAT-SPE-1": 1,
+          "META": 1,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 3483
+      },
+      "1260.jomsvikingar.nar-sag": {
+        "original_file_stem": "1260.jomsvikingar.nar-sag",
+        "year_in_filename": 1260,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1532,
+        "top_level_labels": {
+          "CP-QUE-SPE": 3,
+          "FRAG": 3,
+          "IP-IMP-SPE": 36,
+          "IP-MAT": 1301,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 169,
+          "IP-MAT-SPE-1": 1,
+          "IP-SUB": 2,
+          "META": 13,
+          "QTP": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21326
+      },
+      "1270.gragas.law-law": {
+        "original_file_stem": "1270.gragas.law-law",
+        "year_in_filename": 1270,
+        "genre_code_in_filename": "law-law",
+        "parsed_trees": 346,
+        "top_level_labels": {
+          "FRAG": 26,
+          "IP-INF": 1,
+          "IP-MAT": 283,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 10,
+          "META": 25
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 6138
+      },
+      "1275.morkin.nar-his": {
+        "original_file_stem": "1275.morkin.nar-his",
+        "year_in_filename": 1275,
+        "genre_code_in_filename": "nar-his",
+        "parsed_trees": 2190,
+        "top_level_labels": {
+          "\"": 1,
+          ".": 2,
+          "CODE": 4,
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 27,
+          "FRAG": 5,
+          "IP-IMP-SPE": 69,
+          "IP-MAT": 1577,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 471,
+          "IP-MAT-SPE-1": 1,
+          "META": 12,
+          "QTP": 16
+        },
+        "unnumbered_roots": {
+          "\"": 1,
+          ".": 2
+        },
+        "tagged_nonempty_rows": 24632
+      },
+      "1300.alexander.nar-sag": {
+        "original_file_stem": "1300.alexander.nar-sag",
+        "year_in_filename": 1300,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1383,
+        "top_level_labels": {
+          "CODE": 3,
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 18,
+          "FRAG": 3,
+          "IP-IMP": 7,
+          "IP-IMP-SPE": 45,
+          "IP-MAT": 1089,
+          "IP-MAT-1": 3,
+          "IP-MAT-SPE": 209,
+          "IP-MAT-SPE-1": 1,
+          "QTP": 4
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 23893
+      },
+      "1310.grettir.nar-sag": {
+        "original_file_stem": "1310.grettir.nar-sag",
+        "year_in_filename": 1310,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 2057,
+        "top_level_labels": {
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 27,
+          "FRAG": 1,
+          "IP-IMP-SPE": 13,
+          "IP-MAT": 1789,
+          "IP-MAT-SPE": 220,
+          "IP-SUB": 4,
+          "QTP": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20473
+      },
+      "1325.arni.nar-sag": {
+        "original_file_stem": "1325.arni.nar-sag",
+        "year_in_filename": 1325,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1125,
+        "top_level_labels": {
+          "CONJP": 1,
+          "CP-QUE-SPE": 1,
+          "FRAG": 15,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 1,
+          "IP-MAT": 1072,
+          "IP-MAT-1": 2,
+          "IP-MAT-SPE": 31,
+          "META": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20166
+      },
+      "1350.bandamennm.nar-sag": {
+        "original_file_stem": "1350.bandamennM.nar-sag",
+        "year_in_filename": 1350,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1223,
+        "top_level_labels": {
+          ".": 1,
+          "CODE": 15,
+          "CP-QUE-SPE": 54,
+          "IP-IMP-SPE": 21,
+          "IP-MAT": 765,
+          "IP-MAT-SPE": 344,
+          "META": 8,
+          "QTP": 15
+        },
+        "unnumbered_roots": {
+          ".": 1
+        },
+        "tagged_nonempty_rows": 13180
+      },
+      "1350.finnbogi.nar-sag": {
+        "original_file_stem": "1350.finnbogi.nar-sag",
+        "year_in_filename": 1350,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 2342,
+        "top_level_labels": {
+          "CP-QUE-SPE": 31,
+          "FRAG": 11,
+          "IP-IMP-SPE": 16,
+          "IP-MAT": 2031,
+          "IP-MAT-1": 2,
+          "IP-MAT-PRN": 2,
+          "IP-MAT-SMC": 1,
+          "IP-MAT-SPE": 243,
+          "IP-MAT-SPE-1": 1,
+          "IP-SUB": 1,
+          "QTP": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 22845
+      },
+      "1350.marta.rel-sag": {
+        "original_file_stem": "1350.marta.rel-sag",
+        "year_in_filename": 1350,
+        "genre_code_in_filename": "rel-sag",
+        "parsed_trees": 977,
+        "top_level_labels": {
+          "CP-QUE": 2,
+          "CP-QUE-SPE": 5,
+          "FRAG": 6,
+          "INTJP": 1,
+          "IP-IMP": 6,
+          "IP-IMP-SPE": 17,
+          "IP-MAT": 831,
+          "IP-MAT-SPE": 73,
+          "IP-SUB": 2,
+          "LATIN": 1,
+          "META": 22,
+          "QTP": 11
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 17329
+      },
+      "1400.gunnar.nar-sag": {
+        "original_file_stem": "1400.gunnar.nar-sag",
+        "year_in_filename": 1400,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 935,
+        "top_level_labels": {
+          "CP-QUE-SPE": 8,
+          "IP-IMP-SPE": 4,
+          "IP-MAT": 845,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 75,
+          "IP-SUB": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 8665
+      },
+      "1400.gunnar2.nar-sag": {
+        "original_file_stem": "1400.gunnar2.nar-sag",
+        "year_in_filename": 1400,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 340,
+        "top_level_labels": {
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 1,
+          "IP-MAT": 328,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 8,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 3188
+      },
+      "1400.viglundur.nar-sag": {
+        "original_file_stem": "1400.viglundur.nar-sag",
+        "year_in_filename": 1400,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1290,
+        "top_level_labels": {
+          "\"": 1,
+          ".": 1,
+          "CP-QUE": 3,
+          "CP-QUE-SPE": 4,
+          "INTJP": 1,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 11,
+          "IP-MAT": 1122,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 143,
+          "QTP": 2
+        },
+        "unnumbered_roots": {
+          "\"": 1,
+          ".": 1
+        },
+        "tagged_nonempty_rows": 13326
+      },
+      "1450.bandamenn.nar-sag": {
+        "original_file_stem": "1450.bandamenn.nar-sag",
+        "year_in_filename": 1450,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1034,
+        "top_level_labels": {
+          "CODE": 2,
+          "CP-QUE-SPE": 38,
+          "IP-IMP-SPE": 18,
+          "IP-MAT": 661,
+          "IP-MAT-1": 1,
+          "IP-MAT-SBJ": 2,
+          "IP-MAT-SPE": 295,
+          "IP-MAT-SPE-1": 3,
+          "QTP": 14
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 11179
+      },
+      "1450.ectorssaga.nar-sag": {
+        "original_file_stem": "1450.ectorssaga.nar-sag",
+        "year_in_filename": 1450,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1950,
+        "top_level_labels": {
+          "CP-QUE-SPE": 1,
+          "FRAG": 5,
+          "IP-IMP": 5,
+          "IP-IMP-SPE": 19,
+          "IP-MAT": 1623,
+          "IP-MAT-SPE": 296,
+          "IP-MAT=1": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21495
+      },
+      "1450.judit.rel-bib": {
+        "original_file_stem": "1450.judit.rel-bib",
+        "year_in_filename": 1450,
+        "genre_code_in_filename": "rel-bib",
+        "parsed_trees": 491,
+        "top_level_labels": {
+          "CP-QUE-SPE": 8,
+          "FRAG": 1,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 37,
+          "IP-MAT": 335,
+          "IP-MAT-SPE": 98,
+          "META": 11
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 6523
+      },
+      "1450.vilhjalmur.nar-sag": {
+        "original_file_stem": "1450.vilhjalmur.nar-sag",
+        "year_in_filename": 1450,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 2414,
+        "top_level_labels": {
+          "CODE": 3,
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 24,
+          "FRAG": 4,
+          "IP-IMP": 3,
+          "IP-IMP-SPE": 48,
+          "IP-MAT": 1924,
+          "IP-MAT-1": 1,
+          "IP-MAT-DIR": 1,
+          "IP-MAT-SPE": 397,
+          "IP-MAT-SPE-1": 1,
+          "LATIN": 1,
+          "QTP": 6
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 23338
+      },
+      "1475.aevintyri.nar-rel": {
+        "original_file_stem": "1475.aevintyri.nar-rel",
+        "year_in_filename": 1475,
+        "genre_code_in_filename": "nar-rel",
+        "parsed_trees": 1201,
+        "top_level_labels": {
+          "CODE": 2,
+          "CP-QUE-SPE": 17,
+          "FRAG": 7,
+          "INTJP": 1,
+          "IP-IMP": 4,
+          "IP-IMP-SPE": 30,
+          "IP-IMP-SPE-1": 1,
+          "IP-MAT": 934,
+          "IP-MAT-PRN": 1,
+          "IP-MAT-SPE": 145,
+          "IP-MAT-SPE-TTT": 1,
+          "IP-MAT-TTT": 1,
+          "IP-SUB": 2,
+          "META": 43,
+          "QTP": 12
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 17936
+      },
+      "1480.jarlmann.nar-sag": {
+        "original_file_stem": "1480.jarlmann.nar-sag",
+        "year_in_filename": 1480,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1282,
+        "top_level_labels": {
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 13,
+          "FRAG": 2,
+          "INTJP": 1,
+          "IP-IMP": 6,
+          "IP-IMP-SPE": 12,
+          "IP-MAT": 990,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 248,
+          "QTP": 8
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 14352
+      },
+      "1525.erasmus.nar-sag": {
+        "original_file_stem": "1525.erasmus.nar-sag",
+        "year_in_filename": 1525,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 462,
+        "top_level_labels": {
+          "CODE": 2,
+          "CP-QUE-SPE": 3,
+          "FRAG": 1,
+          "IP-IMP-SPE": 16,
+          "IP-MAT": 348,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 76,
+          "META": 7,
+          "QTP": 8
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 8614
+      },
+      "1525.georgius.nar-rel": {
+        "original_file_stem": "1525.georgius.nar-rel",
+        "year_in_filename": 1525,
+        "genre_code_in_filename": "nar-rel",
+        "parsed_trees": 1062,
+        "top_level_labels": {
+          "CONJP": 1,
+          "CP-EXL": 1,
+          "CP-EXL-SPE": 1,
+          "CP-QUE-SPE": 11,
+          "FRAG": 6,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 43,
+          "IP-IMP-SPE-1": 1,
+          "IP-MAT": 747,
+          "IP-MAT-KOMINN": 1,
+          "IP-MAT-SPE": 231,
+          "IP-MAT-SPE-1": 2,
+          "META": 15,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20592
+      },
+      "1540.ntacts.rel-bib": {
+        "original_file_stem": "1540.ntacts.rel-bib",
+        "year_in_filename": 1540,
+        "genre_code_in_filename": "rel-bib",
+        "parsed_trees": 1183,
+        "top_level_labels": {
+          "CODE": 19,
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 14,
+          "FRAG": 2,
+          "IP-IMP": 3,
+          "IP-IMP-SPE": 57,
+          "IP-MAT": 839,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 243,
+          "IP-MAT-SPE-1": 1,
+          "QTP": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 16821
+      },
+      "1540.ntjohn.rel-bib": {
+        "original_file_stem": "1540.ntjohn.rel-bib",
+        "year_in_filename": 1540,
+        "genre_code_in_filename": "rel-bib",
+        "parsed_trees": 1685,
+        "top_level_labels": {
+          "CODE": 21,
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 49,
+          "FRAG": 3,
+          "IP-IMP": 2,
+          "IP-IMP-SPE": 67,
+          "IP-MAT": 970,
+          "IP-MAT-SPE": 562,
+          "IP-MAT-SPE-1": 2,
+          "IP-MAT-SPE=1": 1,
+          "META": 2,
+          "QTP": 5
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21195
+      },
+      "1593.eintal.rel-oth": {
+        "original_file_stem": "1593.eintal.rel-oth",
+        "year_in_filename": 1593,
+        "genre_code_in_filename": "rel-oth",
+        "parsed_trees": 1553,
+        "top_level_labels": {
+          "CP-EXL": 3,
+          "CP-QUE": 60,
+          "CP-QUE-SPE": 8,
+          "FRAG": 6,
+          "INTJP": 35,
+          "IP-IMP": 323,
+          "IP-IMP-1": 2,
+          "IP-IMP-SPE": 27,
+          "IP-INF": 1,
+          "IP-MAT": 784,
+          "IP-MAT-1": 2,
+          "IP-MAT-SPE": 232,
+          "IP-SUB": 3,
+          "META": 57,
+          "QTP": 10
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 24049
+      },
+      "1611.okur.rel-oth": {
+        "original_file_stem": "1611.okur.rel-oth",
+        "year_in_filename": 1611,
+        "genre_code_in_filename": "rel-oth",
+        "parsed_trees": 629,
+        "top_level_labels": {
+          "CODE": 1,
+          "CP-EXL": 8,
+          "CP-QUE": 16,
+          "CP-QUE-SPE": 11,
+          "FRAG": 24,
+          "INTJP": 1,
+          "IP-IMP": 6,
+          "IP-IMP-SPE": 4,
+          "IP-MAT": 481,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 62,
+          "LATIN": 1,
+          "META": 7,
+          "PP": 1,
+          "QTP": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 15700
+      },
+      "1628.olafuregils.bio-tra": {
+        "original_file_stem": "1628.olafuregils.bio-tra",
+        "year_in_filename": 1628,
+        "genre_code_in_filename": "bio-tra",
+        "parsed_trees": 906,
+        "top_level_labels": {
+          "CODE": 3,
+          "CP-QUE": 2,
+          "CP-QUE-SPE": 3,
+          "FRAG": 13,
+          "IP-IMP": 6,
+          "IP-IMP-SPE": 4,
+          "IP-MAT": 794,
+          "IP-MAT-1": 10,
+          "IP-MAT-SPE": 4,
+          "META": 20,
+          "QTP": 47
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 17618
+      },
+      "1630.gerhard.rel-oth": {
+        "original_file_stem": "1630.gerhard.rel-oth",
+        "year_in_filename": 1630,
+        "genre_code_in_filename": "rel-oth",
+        "parsed_trees": 701,
+        "top_level_labels": {
+          "CONJP": 1,
+          "CP-EXL": 9,
+          "CP-QUE": 65,
+          "CP-QUE-SPE": 3,
+          "FRAG": 4,
+          "INTJP": 6,
+          "IP-IMP": 84,
+          "IP-IMP-SPE": 12,
+          "IP-MAT": 474,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 23,
+          "META": 13,
+          "QTP": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 13229
+      },
+      "1650.illugi.nar-sag": {
+        "original_file_stem": "1650.illugi.nar-sag",
+        "year_in_filename": 1650,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1929,
+        "top_level_labels": {
+          "CP-QUE": 2,
+          "CP-QUE-SPE": 5,
+          "FRAG": 5,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 6,
+          "IP-MAT": 1695,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 186,
+          "IP-SUB": 3,
+          "META": 24,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21031
+      },
+      "1659.pislarsaga.bio-aut": {
+        "original_file_stem": "1659.pislarsaga.bio-aut",
+        "year_in_filename": 1659,
+        "genre_code_in_filename": "bio-aut",
+        "parsed_trees": 324,
+        "top_level_labels": {
+          "CODE": 1,
+          "FRAG": 3,
+          "IP-MAT": 308,
+          "IP-MAT-1": 7,
+          "IP-MAT-SPE": 3,
+          "LATIN": 1,
+          "META": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 10186
+      },
+      "1661.indiafari.bio-tra": {
+        "original_file_stem": "1661.indiafari.bio-tra",
+        "year_in_filename": 1661,
+        "genre_code_in_filename": "bio-tra",
+        "parsed_trees": 1388,
+        "top_level_labels": {
+          "CODE": 18,
+          "CP-QUE-SPE": 2,
+          "FRAG": 10,
+          "IP-IMP-SPE": 1,
+          "IP-MAT": 1331,
+          "IP-MAT-1": 9,
+          "IP-MAT-SPE": 8,
+          "IP-SUB": 5,
+          "META": 1,
+          "QTP": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 23758
+      },
+      "1675.armann.nar-fic": {
+        "original_file_stem": "1675.armann.nar-fic",
+        "year_in_filename": 1675,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1018,
+        "top_level_labels": {
+          "CODE": 1,
+          "CP-QUE-SPE": 2,
+          "FRAG-TTT": 1,
+          "IP-IMP-SPE": 11,
+          "IP-MAT": 808,
+          "IP-MAT-SPE": 193,
+          "IP-SUB": 1,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 11409
+      },
+      "1675.magnus.bio-oth": {
+        "original_file_stem": "1675.magnus.bio-oth",
+        "year_in_filename": 1675,
+        "genre_code_in_filename": "bio-oth",
+        "parsed_trees": 204,
+        "top_level_labels": {
+          "CODE": 1,
+          "FRAG": 2,
+          "IP-MAT": 200,
+          "IP-MAT-1": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 3305
+      },
+      "1675.modars.nar-fic": {
+        "original_file_stem": "1675.modars.nar-fic",
+        "year_in_filename": 1675,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 373,
+        "top_level_labels": {
+          "CODE": 1,
+          "CP-QUE-SPE": 1,
+          "FRAG": 1,
+          "IP-MAT": 344,
+          "IP-MAT-SPE": 24,
+          "META": 2
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 3959
+      },
+      "1680.skalholt.nar-rel": {
+        "original_file_stem": "1680.skalholt.nar-rel",
+        "year_in_filename": 1680,
+        "genre_code_in_filename": "nar-rel",
+        "parsed_trees": 869,
+        "top_level_labels": {
+          "FRAG": 17,
+          "IP-MAT": 823,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 2,
+          "META": 25,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 10468
+      },
+      "1720.vidalin.rel-ser": {
+        "original_file_stem": "1720.vidalin.rel-ser",
+        "year_in_filename": 1720,
+        "genre_code_in_filename": "rel-ser",
+        "parsed_trees": 1112,
+        "top_level_labels": {
+          "CODE": 2,
+          "CP-DEG": 3,
+          "CP-EXL": 5,
+          "CP-QUE": 78,
+          "CP-QUE-SPE": 6,
+          "FRAG": 33,
+          "INTJP": 7,
+          "IP-IMP": 64,
+          "IP-IMP-SPE": 18,
+          "IP-MAT": 806,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 69,
+          "IP-SUB": 1,
+          "META": 15,
+          "QTP": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 23887
+      },
+      "1725.biskupasogur.nar-rel": {
+        "original_file_stem": "1725.biskupasogur.nar-rel",
+        "year_in_filename": 1725,
+        "genre_code_in_filename": "nar-rel",
+        "parsed_trees": 1105,
+        "top_level_labels": {
+          "CODE": 3,
+          "FRAG": 38,
+          "IP-MAT": 1035,
+          "IP-MAT-1": 9,
+          "IP-MAT-SPE": 2,
+          "IP-SUB": 1,
+          "META": 10,
+          "QTP": 7
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 22970
+      },
+      "1745.klim.nar-fic": {
+        "original_file_stem": "1745.klim.nar-fic",
+        "year_in_filename": 1745,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 874,
+        "top_level_labels": {
+          "\"": 1,
+          "CP-EXL": 1,
+          "CP-QUE": 4,
+          "CP-QUE-SPE": 1,
+          "FRAG": 3,
+          "IP-MAT": 837,
+          "IP-MAT-1": 3,
+          "IP-MAT-SPE": 14,
+          "META": 8,
+          "QTP": 2
+        },
+        "unnumbered_roots": {
+          "\"": 1
+        },
+        "tagged_nonempty_rows": 22629
+      },
+      "1790.fimmbraedra.nar-sag": {
+        "original_file_stem": "1790.fimmbraedra.nar-sag",
+        "year_in_filename": 1790,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1602,
+        "top_level_labels": {
+          "CODE": 1,
+          "CP-QUE-SPE": 17,
+          "IP-IMP": 5,
+          "IP-IMP-SPE": 19,
+          "IP-MAT": 1230,
+          "IP-MAT-1": 2,
+          "IP-MAT-SPE": 300,
+          "IP-MAT-SPE-1": 3,
+          "META": 12,
+          "QTP": 13
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 18938
+      },
+      "1791.jonsteingrims.bio-aut": {
+        "original_file_stem": "1791.jonsteingrims.bio-aut",
+        "year_in_filename": 1791,
+        "genre_code_in_filename": "bio-aut",
+        "parsed_trees": 1518,
+        "top_level_labels": {
+          "CODE": 16,
+          "CP-EXL": 1,
+          "CP-QUE-SPE": 2,
+          "FRAG": 7,
+          "IP-IMP": 3,
+          "IP-IMP-SPE": 8,
+          "IP-MAT": 1419,
+          "IP-MAT-1": 10,
+          "IP-MAT-SPE": 46,
+          "QTP": 6
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 22357
+      },
+      "1830.hellismenn.nar-sag": {
+        "original_file_stem": "1830.hellismenn.nar-sag",
+        "year_in_filename": 1830,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1411,
+        "top_level_labels": {
+          "CP-QUE-SPE": 3,
+          "FRAG": 2,
+          "IP-IMP-SPE": 5,
+          "IP-MAT": 1260,
+          "IP-MAT-SPE": 106,
+          "IP-SUB": 2,
+          "META": 33
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 15000
+      },
+      "1835.jonasedli.sci-nat": {
+        "original_file_stem": "1835.jonasedli.sci-nat",
+        "year_in_filename": 1835,
+        "genre_code_in_filename": "sci-nat",
+        "parsed_trees": 161,
+        "top_level_labels": {
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 2,
+          "IP-MAT": 148,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 8,
+          "META": 1
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 3469
+      },
+      "1850.piltur.nar-fic": {
+        "original_file_stem": "1850.piltur.nar-fic",
+        "year_in_filename": 1850,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1440,
+        "top_level_labels": {
+          "CODE": 4,
+          "CP-QUE": 8,
+          "CP-QUE-SPE": 50,
+          "FRAG": 3,
+          "IP-IMP-SPE": 29,
+          "IP-MAT": 984,
+          "IP-MAT-1": 1,
+          "IP-MAT-SPE": 339,
+          "QTP": 22
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 18532
+      },
+      "1859.hugvekjur.rel-ser": {
+        "original_file_stem": "1859.hugvekjur.rel-ser",
+        "year_in_filename": 1859,
+        "genre_code_in_filename": "rel-ser",
+        "parsed_trees": 1110,
+        "top_level_labels": {
+          "CP-CLF": 1,
+          "CP-DEG": 1,
+          "CP-EXL": 19,
+          "CP-QUE": 66,
+          "CP-QUE-SPE": 19,
+          "FRAG": 10,
+          "INTJP": 17,
+          "IP-IMP": 114,
+          "IP-IMP-SPE": 39,
+          "IP-MAT": 736,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 61,
+          "IP-SUB": 1,
+          "META": 16,
+          "QTP": 6
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20878
+      },
+      "1861.orrusta.nar-fic": {
+        "original_file_stem": "1861.orrusta.nar-fic",
+        "year_in_filename": 1861,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1804,
+        "top_level_labels": {
+          "CP-QUE": 2,
+          "CP-QUE-SPE": 30,
+          "FRAG": 8,
+          "IP-IMP": 2,
+          "IP-IMP-SPE": 23,
+          "IP-MAT": 1532,
+          "IP-MAT-SPE": 177,
+          "META": 10,
+          "QTP": 20
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20834
+      },
+      "1882.torfhildur.nar-fic": {
+        "original_file_stem": "1882.torfhildur.nar-fic",
+        "year_in_filename": 1882,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 2000,
+        "top_level_labels": {
+          "CODE": 8,
+          "CP-EXL": 2,
+          "CP-EXL-SPE": 2,
+          "CP-QUE": 5,
+          "CP-QUE-SPE": 114,
+          "FRAG": 10,
+          "IP-IMP": 3,
+          "IP-IMP-SPE": 46,
+          "IP-MAT": 1080,
+          "IP-MAT-1": 3,
+          "IP-MAT-SBJ": 2,
+          "IP-MAT-SPE": 654,
+          "META": 10,
+          "QTP": 61
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 26992
+      },
+      "1883.voggur.nar-fic": {
+        "original_file_stem": "1883.voggur.nar-fic",
+        "year_in_filename": 1883,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 130,
+        "top_level_labels": {
+          "FRAG": 1,
+          "IP-MAT": 126,
+          "IP-MAT-SPE": 3
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 2041
+      },
+      "1888.grimur.nar-fic": {
+        "original_file_stem": "1888.grimur.nar-fic",
+        "year_in_filename": 1888,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 625,
+        "top_level_labels": {
+          "CP-QUE": 1,
+          "CP-QUE-SPE": 18,
+          "FRAG": 1,
+          "IP-IMP-SPE": 8,
+          "IP-MAT": 488,
+          "IP-MAT-SPE": 75,
+          "QTP": 34
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 7378
+      },
+      "1888.vordraumur.nar-fic": {
+        "original_file_stem": "1888.vordraumur.nar-fic",
+        "year_in_filename": 1888,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 759,
+        "top_level_labels": {
+          ".": 1,
+          "CP-EXL": 21,
+          "CP-QUE": 17,
+          "CP-QUE-SPE": 16,
+          "IP-IMP-SPE": 15,
+          "IP-MAT": 528,
+          "IP-MAT-SPE": 138,
+          "IP-MAT-SPE-1": 3,
+          "META": 3,
+          "QTP": 17
+        },
+        "unnumbered_roots": {
+          ".": 1
+        },
+        "tagged_nonempty_rows": 11126
+      },
+      "1902.fossar.nar-fic": {
+        "original_file_stem": "1902.fossar.nar-fic",
+        "year_in_filename": 1902,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1659,
+        "top_level_labels": {
+          "CP-EXL": 3,
+          "CP-EXL-SPE": 1,
+          "CP-QUE": 21,
+          "CP-QUE-SPE": 14,
+          "FRAG": 33,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 8,
+          "IP-MAT": 1362,
+          "IP-MAT-1": 3,
+          "IP-MAT-SPE": 177,
+          "IP-MAT-SPE-1": 1,
+          "IP-SUB": 1,
+          "IP-SUB-SPE": 1,
+          "META": 10,
+          "QTP": 23
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21258
+      },
+      "1907.leysing.nar-fic": {
+        "original_file_stem": "1907.leysing.nar-fic",
+        "year_in_filename": 1907,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1521,
+        "top_level_labels": {
+          "CP-DEG-SPE": 1,
+          "CP-QUE": 10,
+          "CP-QUE-SPE": 7,
+          "FRAG": 3,
+          "INTJP": 5,
+          "IP-IMP": 3,
+          "IP-IMP-SPE": 7,
+          "IP-MAT": 1418,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 41,
+          "META": 7,
+          "QTP": 15
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21320
+      },
+      "1908.ofurefli.nar-fic": {
+        "original_file_stem": "1908.ofurefli.nar-fic",
+        "year_in_filename": 1908,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1743,
+        "top_level_labels": {
+          "CP-DEG": 1,
+          "CP-EXL": 1,
+          "CP-EXL-SPE": 3,
+          "CP-QUE": 50,
+          "CP-QUE-SPE": 116,
+          "FRAG": 36,
+          "IP-IMP": 2,
+          "IP-IMP-SPE": 28,
+          "IP-MAT": 960,
+          "IP-MAT-1": 3,
+          "IP-MAT-PRN": 1,
+          "IP-MAT-SPE": 454,
+          "IP-MAT-SPE-1": 1,
+          "META": 8,
+          "QTP": 79
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 20758
+      },
+      "1920.arin.rel-ser": {
+        "original_file_stem": "1920.arin.rel-ser",
+        "year_in_filename": 1920,
+        "genre_code_in_filename": "rel-ser",
+        "parsed_trees": 1149,
+        "top_level_labels": {
+          "CP-DEG": 1,
+          "CP-EXL": 10,
+          "CP-QUE": 67,
+          "CP-QUE-1": 1,
+          "CP-QUE-SPE": 3,
+          "FRAG": 7,
+          "IP-IMP": 49,
+          "IP-IMP-SPE": 13,
+          "IP-MAT": 952,
+          "IP-MAT-1": 4,
+          "IP-MAT-SPE": 29,
+          "META": 4,
+          "QTP": 9
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21909
+      },
+      "1985.margsaga.nar-fic": {
+        "original_file_stem": "1985.margsaga.nar-fic",
+        "year_in_filename": 1985,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1705,
+        "top_level_labels": {
+          "CP-DEG-SPE": 1,
+          "CP-QUE": 25,
+          "CP-QUE-SPE": 39,
+          "FRAG": 39,
+          "IP-IMP": 8,
+          "IP-IMP-SPE": 7,
+          "IP-INF-SPE": 1,
+          "IP-MAT": 1226,
+          "IP-MAT-SPE": 288,
+          "META": 20,
+          "QTP": 51
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 23119
+      },
+      "1985.sagan.nar-fic": {
+        "original_file_stem": "1985.sagan.nar-fic",
+        "year_in_filename": 1985,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 2045,
+        "top_level_labels": {
+          "CONJP": 1,
+          "CP-EXL": 3,
+          "CP-QUE": 38,
+          "CP-QUE-SPE": 97,
+          "FRAG": 201,
+          "INTJP": 3,
+          "IP-IMP": 5,
+          "IP-IMP-SPE": 15,
+          "IP-INF": 1,
+          "IP-MAT": 1211,
+          "IP-MAT-SPE": 273,
+          "IP-SUB": 2,
+          "META": 16,
+          "QTP": 179
+        },
+        "unnumbered_roots": {
+          "IP-MAT": 2,
+          "QTP": 1
+        },
+        "tagged_nonempty_rows": 22346
+      },
+      "2008.mamma.nar-fic": {
+        "original_file_stem": "2008.mamma.nar-fic",
+        "year_in_filename": 2008,
+        "genre_code_in_filename": "nar-fic",
+        "parsed_trees": 1845,
+        "top_level_labels": {
+          "CP-QUE": 30,
+          "CP-QUE-SPE": 68,
+          "FRAG": 40,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 25,
+          "IP-MAT": 1483,
+          "IP-MAT-1": 2,
+          "IP-MAT-SPE": 120,
+          "META": 1,
+          "QTP": 74,
+          "VAG": 1
+        },
+        "unnumbered_roots": {
+          "VAG": 1
+        },
+        "tagged_nonempty_rows": 22718
+      },
+      "2008.ofsi.nar-sag": {
+        "original_file_stem": "2008.ofsi.nar-sag",
+        "year_in_filename": 2008,
+        "genre_code_in_filename": "nar-sag",
+        "parsed_trees": 1210,
+        "top_level_labels": {
+          "CP-QUE": 20,
+          "CP-QUE-SPE": 10,
+          "FRAG": 27,
+          "IP-IMP": 1,
+          "IP-IMP-SPE": 4,
+          "IP-MAT": 1002,
+          "IP-MAT-1": 3,
+          "IP-MAT-SPE": 104,
+          "IP-MAT-SPE-1": 4,
+          "META": 18,
+          "QTP": 17
+        },
+        "unnumbered_roots": {},
+        "tagged_nonempty_rows": 21503
+      }
+    },
+    "check_scope": "完全读取61组psd、tagged、info与txt。检查括号、树ID、文件对应、词形/POS/词元三列与主要文本字段。约100万词沿用发布口径，tagged行数含标点。未逐树检查人工标注判断。"
+  },
+  "ud_conversion": {
+    "tag": "r2.19",
+    "commit": "3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6",
+    "documentation_url": "https://universaldependencies.org/treebanks/is_icepahc/index.html",
+    "tree_url": "https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6",
+    "tarball_sha256": "13548b86dd48156393b22cd940c162d90d1b861b675f81c8170756a8e04249ab",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/LICENSE.txt",
+    "conversion_paper_url": "https://aclanthology.org/2020.udw-1.3/",
+    "readme_cites_source_archive": "https://repository.clarin.is/repository/xmlui/handle/20.500.12537/62",
+    "text_ids": [
+      "1150.firstgrammar.sci-lin",
+      "1150.homiliubok.rel-ser",
+      "1210.jartein.rel-sag",
+      "1210.thorlakur.rel-sag",
+      "1250.sturlunga.nar-sag",
+      "1250.thetubrot.nar-sag",
+      "1260.jomsvikingar.nar-sag",
+      "1270.gragas.law-law",
+      "1275.morkin.nar-his",
+      "1300.alexander.nar-sag",
+      "1310.grettir.nar-sag",
+      "1325.arni.nar-sag",
+      "1350.bandamennm.nar-sag",
+      "1350.finnbogi.nar-sag",
+      "1350.marta.rel-sag",
+      "1400.gunnar.nar-sag",
+      "1400.gunnar2.nar-sag",
+      "1400.viglundur.nar-sag",
+      "1450.bandamenn.nar-sag",
+      "1450.ectorssaga.nar-sag",
+      "1450.judit.rel-bib",
+      "1450.vilhjalmur.nar-sag",
+      "1475.aevintyri.nar-rel",
+      "1480.jarlmann.nar-sag",
+      "1525.erasmus.nar-sag",
+      "1525.georgius.nar-rel",
+      "1540.ntacts.rel-bib",
+      "1540.ntjohn.rel-bib",
+      "1593.eintal.rel-oth",
+      "1611.okur.rel-oth",
+      "1628.olafuregils.bio-tra",
+      "1630.gerhard.rel-oth",
+      "1650.illugi.nar-sag",
+      "1659.pislarsaga.bio-aut",
+      "1661.indiafari.bio-tra",
+      "1675.armann.nar-fic",
+      "1675.magnus.bio-oth",
+      "1675.modars.nar-fic",
+      "1680.skalholt.nar-rel",
+      "1720.vidalin.rel-ser",
+      "1725.biskupasogur.nar-rel",
+      "1745.klim.nar-fic",
+      "1790.fimmbraedra.nar-sag",
+      "1791.jonsteingrims.bio-aut",
+      "1830.hellismenn.nar-sag",
+      "1835.jonasedli.sci-nat",
+      "1850.piltur.nar-fic",
+      "1859.hugvekjur.rel-ser",
+      "1861.orrusta.nar-fic",
+      "1882.torfhildur.nar-fic",
+      "1883.voggur.nar-fic",
+      "1888.grimur.nar-fic",
+      "1888.vordraumur.nar-fic",
+      "1902.fossar.nar-fic",
+      "1907.leysing.nar-fic",
+      "1908.ofurefli.nar-fic",
+      "1920.arin.rel-ser",
+      "1985.margsaga.nar-fic",
+      "1985.sagan.nar-fic",
+      "2008.mamma.nar-fic",
+      "2008.ofsi.nar-sag"
+    ],
+    "texts_by_split": {
+      "dev": 10,
+      "test": 10,
+      "train": 41
+    },
+    "texts_present_in_multiple_splits": {},
+    "ud_units": 44029,
+    "integer_word_rows": 985046,
+    "splits": {
+      "dev": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-dev.conllu",
+        "git_blob_sha": "a026dcb2bc8bc6fca5e2f90dae638bbbfe3d8d65",
+        "sha256": "1ea62344c94791c91f974bc243fab0b08a2c20febafa0b2a5146c9ad342ef68d",
+        "bytes": 11860801,
+        "integer_word_rows": 139604,
+        "upos_punct_rows": 15484,
+        "ud_units": 4865,
+        "multiword_token_headers": 221
+      },
+      "test": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-test.conllu",
+        "git_blob_sha": "3154b395bc7c32b1ca8fcf9735ec0220de55fa5a",
+        "sha256": "2b30b3d504f344ffc96b3e9433020b38b8305c301312a3aaf1710a5d88186b1f",
+        "bytes": 11900516,
+        "integer_word_rows": 139695,
+        "upos_punct_rows": 16433,
+        "ud_units": 5157,
+        "multiword_token_headers": 119
+      },
+      "train": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Icelandic-IcePaHC/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6/is_icepahc-ud-train.conllu",
+        "git_blob_sha": "8dcbab60f4250e3d2fb3509629e8e26a4b6468be",
+        "sha256": "8fd17bd56309bdd2d3ecb3945fb59fe1961ddc4826baebef2c24f1b81212911f",
+        "bytes": 61400737,
+        "integer_word_rows": 705747,
+        "upos_punct_rows": 82034,
+        "ud_units": 34007,
+        "multiword_token_headers": 1037
+      }
+    },
+    "source_id_comparison": {
+      "source_fields": [
+        "X_ID",
+        "X_IDs"
+      ],
+      "target_field": "ID",
+      "procedure": "去除字段两侧空白。X_IDs按分号拆开，按完整源树ID与2024.03的psd连接。将ID_MISSING单列为占位符。",
+      "ud_units_with_all_refs_found_in_2024": 43945,
+      "ud_units_with_only_some_refs_found_in_2024": 29,
+      "ud_units_with_no_ref_found_in_2024": 55,
+      "ud_units_with_multiple_refs_including_placeholder": 17503,
+      "placeholder_refs": 59,
+      "original_tree_ids_found_in_both": 72892,
+      "original_2024_tree_ids_not_referenced": 142,
+      "ud_non_placeholder_source_ids_not_found_in_2024": [
+        "1150.HOMILIUBOK.REL-SER,.1040",
+        "1150.HOMILIUBOK.REL-SER,.1044",
+        "1150.HOMILIUBOK.REL-SER,.1486",
+        "1150.HOMILIUBOK.REL-SER,.1572",
+        "1150.HOMILIUBOK.REL-SER,.697",
+        "1250.STURLUNGA.NAR-SAG,447.2063",
+        "1250.STURLUNGA.NAR-SAG,448.2117",
+        "1250.STURLUNGA.NAR-SAG,449.2165",
+        "1250.STURLUNGA.NAR-SAG,450.2208",
+        "1540.NTACTS.REL-BIB,269.958",
+        "1540.NTACTS.REL-BIB,270.977",
+        "1540.NTACTS.REL-BIB,271.1004",
+        "1540.NTACTS.REL-BIB,271.1005",
+        "1540.NTACTS.REL-BIB,271.1006",
+        "1540.NTACTS.REL-BIB,272.1038",
+        "1540.NTACTS.REL-BIB,272.1039",
+        "1540.NTACTS.REL-BIB,272.1040",
+        "1540.NTACTS.REL-BIB,273.1077",
+        "1540.NTACTS.REL-BIB,273.1078",
+        "1540.NTACTS.REL-BIB,273.1079",
+        "1540.NTACTS.REL-BIB,274.1104",
+        "1540.NTACTS.REL-BIB,274.1105",
+        "1540.NTACTS.REL-BIB,274.1106",
+        "1540.NTACTS.REL-BIB,275.1124",
+        "1540.NTACTS.REL-BIB,275.1125",
+        "1540.NTACTS.REL-BIB,276.1184",
+        "1835.JONASEDLI.SCI-NAT,.162",
+        "1985.SAGAN.NAR-FIC,.1502",
+        "1985.SAGAN.NAR-FIC,.1676",
+        "1985.SAGAN.NAR-FIC,.1951"
+      ],
+      "coverage_by_text": {
+        "1150.firstgrammar.sci-lin": {
+          "all": 120,
+          "none": 1
+        },
+        "1150.homiliubok.rel-ser": {
+          "all": 1546,
+          "none": 5,
+          "partial": 1
+        },
+        "1210.jartein.rel-sag": {
+          "all": 416,
+          "none": 1
+        },
+        "1210.thorlakur.rel-sag": {
+          "all": 325,
+          "none": 1
+        },
+        "1250.sturlunga.nar-sag": {
+          "all": 1382,
+          "partial": 4,
+          "none": 1
+        },
+        "1250.thetubrot.nar-sag": {
+          "all": 226
+        },
+        "1260.jomsvikingar.nar-sag": {
+          "all": 725,
+          "none": 1
+        },
+        "1270.gragas.law-law": {
+          "all": 235,
+          "none": 1
+        },
+        "1275.morkin.nar-his": {
+          "all": 1122,
+          "none": 1
+        },
+        "1300.alexander.nar-sag": {
+          "all": 1201,
+          "partial": 1
+        },
+        "1310.grettir.nar-sag": {
+          "all": 1403,
+          "none": 1
+        },
+        "1325.arni.nar-sag": {
+          "all": 723,
+          "none": 1
+        },
+        "1350.bandamennm.nar-sag": {
+          "all": 751,
+          "partial": 1,
+          "none": 1
+        },
+        "1350.finnbogi.nar-sag": {
+          "all": 1504,
+          "partial": 1
+        },
+        "1350.marta.rel-sag": {
+          "all": 626,
+          "none": 1
+        },
+        "1400.gunnar.nar-sag": {
+          "all": 640,
+          "none": 1
+        },
+        "1400.gunnar2.nar-sag": {
+          "all": 191,
+          "none": 1
+        },
+        "1400.viglundur.nar-sag": {
+          "all": 810,
+          "none": 1
+        },
+        "1450.bandamenn.nar-sag": {
+          "all": 646,
+          "none": 1
+        },
+        "1450.ectorssaga.nar-sag": {
+          "all": 1351,
+          "none": 1
+        },
+        "1450.judit.rel-bib": {
+          "all": 250,
+          "partial": 1
+        },
+        "1450.vilhjalmur.nar-sag": {
+          "all": 1092,
+          "none": 1
+        },
+        "1475.aevintyri.nar-rel": {
+          "all": 602
+        },
+        "1480.jarlmann.nar-sag": {
+          "all": 866,
+          "none": 1
+        },
+        "1525.erasmus.nar-sag": {
+          "all": 262,
+          "none": 1
+        },
+        "1525.georgius.nar-rel": {
+          "all": 557
+        },
+        "1540.ntacts.rel-bib": {
+          "all": 619,
+          "none": 8,
+          "partial": 6
+        },
+        "1540.ntjohn.rel-bib": {
+          "all": 1109,
+          "none": 1
+        },
+        "1593.eintal.rel-oth": {
+          "all": 1128,
+          "none": 1
+        },
+        "1611.okur.rel-oth": {
+          "all": 441
+        },
+        "1628.olafuregils.bio-tra": {
+          "all": 536,
+          "none": 1
+        },
+        "1630.gerhard.rel-oth": {
+          "all": 553,
+          "none": 1
+        },
+        "1650.illugi.nar-sag": {
+          "all": 1364,
+          "none": 1
+        },
+        "1659.pislarsaga.bio-aut": {
+          "all": 218,
+          "none": 1
+        },
+        "1661.indiafari.bio-tra": {
+          "all": 886,
+          "none": 1
+        },
+        "1675.armann.nar-fic": {
+          "all": 318,
+          "none": 1
+        },
+        "1675.magnus.bio-oth": {
+          "all": 86,
+          "none": 1
+        },
+        "1675.modars.nar-fic": {
+          "all": 168,
+          "partial": 1
+        },
+        "1680.skalholt.nar-rel": {
+          "all": 221,
+          "partial": 1,
+          "none": 1
+        },
+        "1720.vidalin.rel-ser": {
+          "all": 528,
+          "none": 1
+        },
+        "1725.biskupasogur.nar-rel": {
+          "all": 739,
+          "none": 1
+        },
+        "1745.klim.nar-fic": {
+          "all": 585,
+          "none": 1
+        },
+        "1790.fimmbraedra.nar-sag": {
+          "all": 831,
+          "partial": 1
+        },
+        "1791.jonsteingrims.bio-aut": {
+          "all": 947,
+          "partial": 1
+        },
+        "1830.hellismenn.nar-sag": {
+          "all": 963,
+          "partial": 1
+        },
+        "1835.jonasedli.sci-nat": {
+          "all": 75,
+          "none": 1
+        },
+        "1850.piltur.nar-fic": {
+          "all": 463,
+          "partial": 1
+        },
+        "1859.hugvekjur.rel-ser": {
+          "all": 608,
+          "none": 1
+        },
+        "1861.orrusta.nar-fic": {
+          "all": 575
+        },
+        "1882.torfhildur.nar-fic": {
+          "all": 1285,
+          "partial": 1
+        },
+        "1883.voggur.nar-fic": {
+          "all": 74,
+          "none": 1
+        },
+        "1888.grimur.nar-fic": {
+          "all": 299,
+          "none": 1
+        },
+        "1888.vordraumur.nar-fic": {
+          "all": 371,
+          "partial": 2
+        },
+        "1902.fossar.nar-fic": {
+          "all": 731,
+          "partial": 1
+        },
+        "1907.leysing.nar-fic": {
+          "all": 1220,
+          "none": 1
+        },
+        "1908.ofurefli.nar-fic": {
+          "all": 1490,
+          "none": 1
+        },
+        "1920.arin.rel-ser": {
+          "all": 932,
+          "none": 1
+        },
+        "1985.margsaga.nar-fic": {
+          "all": 1099,
+          "none": 1
+        },
+        "1985.sagan.nar-fic": {
+          "all": 1260,
+          "partial": 4
+        },
+        "2008.mamma.nar-fic": {
+          "all": 1115,
+          "none": 1
+        },
+        "2008.ofsi.nar-sag": {
+          "all": 536,
+          "none": 1
+        }
+      },
+      "multi_tree_examples": {
+        "1720.vidalin.rel-ser": {
+          "ud_sent_id": "1720.VIDALIN.REL-SER,4.2696",
+          "original_tree_ids": [
+            "1720.VIDALIN.REL-SER,.4",
+            "1720.VIDALIN.REL-SER,.5"
+          ]
+        },
+        "1150.firstgrammar.sci-lin": {
+          "ud_sent_id": "1150.FIRSTGRAMMAR.SCI-LIN,1.1",
+          "original_tree_ids": [
+            "1150.FIRSTGRAMMAR.SCI-LIN,.1",
+            "1150.FIRSTGRAMMAR.SCI-LIN,.2"
+          ]
+        },
+        "2008.mamma.nar-fic": {
+          "ud_sent_id": "2008.MAMMA.NAR-FIC,2.32893",
+          "original_tree_ids": [
+            "2008.MAMMA.NAR-FIC,.2",
+            "2008.MAMMA.NAR-FIC,.3",
+            "2008.MAMMA.NAR-FIC,.4"
+          ]
+        }
+      },
+      "interpretation": "结果证明编号级的来源连接及句段合并现象。引用的是同源文本。连接仍需区分版本的分词、断句和标注文本修订。"
+    }
+  },
+  "shared_text_count": 61,
+  "provenance_note": "UD官方说明为IcePaHC的自动转换，固定版README引用0.9归档。2024.03作者说明保留同批文本并修订标注。本次文本代号完全重合，源树编号有少量例外。"
+}

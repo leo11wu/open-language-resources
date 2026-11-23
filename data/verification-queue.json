@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-11-22",
-  "catalog_version": "2.5.22",
+  "generated_on": "2026-11-23",
+  "catalog_version": "2.5.23",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 201,
+    "main_resource_count": 202,
     "main_by_check_state": {
       "documentation_only": 98,
       "file_preview": 2,
-      "selected_file_checked": 88,
+      "selected_file_checked": 89,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 95,
+    "main_with_recorded_file_reads": 96,
     "main_without_recorded_file_reads": 106,
     "osf_associated_main_count": 74,
     "remaining_candidate_count": 11,
@@ -6994,6 +6994,36 @@
           "sha256": "2b30b3d504f344ffc96b3e9433020b38b8305c301312a3aaf1710a5d88186b1f",
           "checked_on": "2026-11-22",
           "result": "完整读取UD 2.19测试集的5,157个句段及139,695个整数ID行。对照GitHub文件SHA，并逐条核查X_ID与X_IDs源树编号。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R202",
+      "name": "MCVF + PPCHF（历史法语树库）",
+      "category": "diachronic-parallel-syntax",
+      "source_url": "https://github.com/beatrice57/mcvf-plus-ppchf",
+      "platforms": [
+        "github",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-23",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://codeload.github.com/beatrice57/mcvf-plus-ppchf/tar.gz/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3",
+          "read_scope": "archive_selected_members",
+          "file_role": "corpus_derived_data",
+          "sha256": "32c29c40588f731bb6a7dfb36e040c3e86229e95bc8820c763c4673af143521d",
+          "checked_on": "2026-11-23",
+          "result": "完整下载并核对两个新版目录的66份PSD，比较句法标签和终结节点序列。验证Cassidorus的4,590条括号记录可以顺序逐条对应，仅一处标签不同。"
         }
       ],
       "osf_audit": null,

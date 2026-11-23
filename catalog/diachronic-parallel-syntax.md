@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共8个入口。资料状态与文件验收范围分别记录。
+共9个入口。资料状态与文件验收范围分别记录。
 
 <a id="r056"></a>
 
@@ -287,4 +287,44 @@ CLARIN 2024.03固定版覆盖12至21世纪，约100万词。61组文件包含73,
 | 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
 | --- | --- | --- | --- | --- |
 | 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R201 → R059 | 限UD Icelandic-IcePaHC转换版作为UD发行集合成员。原始Penn树库的下载与许可见CLARIN。 | 说明核对，2026-11-22；UD官方列出IcePaHC的自动转换来源及发行信息。本次核对的是UD 2.19。 [来源1](https://universaldependencies.org/treebanks/is_icepahc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6) |
+
+<a id="r202"></a>
+
+## MCVF + PPCHF（历史法语树库）
+
+**R202** · 数据集 · 有数据发布说明
+
+发布方列MCVF 2.0为843,427词，PPCHF 1.0为762,814词，合计1,606,241词。MCVF 2.0修订1.0，合计中只计一个MCVF版本。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 古法语与中古法语书面文本。文件名日期从0842至158x，含韵文与散文。 |
+| 数据性质 | 形态句法标注语料。MCVF 2.0与PPCHF 1.0共享词性及Penn式成分树指南，提供UTF-8括号格式PSD；语料与标注 |
+| 获取方式 | 公开数据入口：可直接下载GitHub固定提交的语料包。28份MCVF 2.0及38份PPCHF 1.0的PSD已完整解析。 |
+| 许可 | 发布库LICENSE.rst标注CC BY-NC-SA 4.0，适用署名、非商业及相同方式共享条款。引用依版本README。 |
+| 使用边界 | 固定提交两套树文件均收录Cassidorus，词序相同且只相差一个句法标签，合并统计时计一次。Pseudo-Turpin两份来自同一底本的相邻选段，按作品分组。PPCHF总说明与逐篇来源表的词数相差7,241。年代比较需核对文本日期、底本和韵文及散文的分布。 |
+| 标签 | 法语、古法语、中古法语、历时、句法、词序、成分树库、Penn、体裁 |
+| 平台 | github, project_website |
+| 核对依据 | 作者仓库说明；2026-11-23 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 按固定提交核对文件指纹，完整解析两个新版目录的66份PSD。按来源清单将Cassidorus计一次，排除标点、空成分和元数据后有1,613,262个词位。PPCHF发布说明列762,814词，逐篇表合计770,055词。逐篇计数、重复文件和标注差异见data/mcvf-ppchf-file-check-2026-11-23.json。逐树标注准确性待查。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://github.com/beatrice57/mcvf-plus-ppchf)
+
+补充及核对来源：
+
+- [来源 1](https://github.com/beatrice57/mcvf-plus-ppchf/tree/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3)
+- [来源 2](https://codeload.github.com/beatrice57/mcvf-plus-ppchf/tar.gz/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3)
+- [来源 3](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/LICENSE.rst)
+- [来源 4](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/data/MCVF_2.0_2021/README_MCVF_2.0_2021.rst)
+- [来源 5](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/data/PPCHF_1.0_2021/README_PPCHF_1.0_2021.rst)
+- [来源 6](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/mcvf_sources_contents.html)
+- [来源 7](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/penn_sources_contents.html)
+- [来源 8](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/bfm_sources_contents.html)
+- [来源 9](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/annotation-french/index.html)
+- [来源 10](https://github.com/leo11wu/open-language-resources/blob/main/data/mcvf-ppchf-file-check-2026-11-23.json)
+- [来源 11](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/README.rst)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
 

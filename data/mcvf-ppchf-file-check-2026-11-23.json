@@ -1,0 +1,1165 @@
+{
+  "resource_id": "R202",
+  "checked_on": "2026-11-23",
+  "project_url": "https://github.com/beatrice57/mcvf-plus-ppchf",
+  "commit": "9ee148c0d2c326e1d0f7d07e5246de84c10f08c3",
+  "fixed_tree_url": "https://github.com/beatrice57/mcvf-plus-ppchf/tree/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3",
+  "download_url": "https://codeload.github.com/beatrice57/mcvf-plus-ppchf/tar.gz/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3",
+  "tarball_sha256": "32c29c40588f731bb6a7dfb36e040c3e86229e95bc8820c763c4673af143521d",
+  "tarball_size_bytes": 19801105,
+  "license_url": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/LICENSE.rst",
+  "license": "CC BY-NC-SA 4.0",
+  "source_docs": {
+    "readme": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/README.rst",
+    "release_readmes": {
+      "MCVF_1.0_2009": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/data/MCVF_1.0_2009/README_MCVF_1.0_2009.rst",
+      "MCVF_2.0_2021": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/data/MCVF_2.0_2021/README_MCVF_2.0_2021.rst",
+      "PPCHF_1.0_2021": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/data/PPCHF_1.0_2021/README_PPCHF_1.0_2021.rst"
+    },
+    "source_lists": {
+      "mcvf": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/mcvf_sources_contents.html",
+      "penn": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/penn_sources_contents.html",
+      "bfm": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/sources/bfm_sources_contents.html"
+    },
+    "annotation": "https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/doc/annotation-french/index.html"
+  },
+  "documented_word_counts": {
+    "readme_mcvf_1_0": 843427,
+    "readme_mcvf_2_0": 843427,
+    "readme_ppchf_1_0": 762814,
+    "readme_combined_with_mcvf_counted_once": 1606241,
+    "ppchf_readme_penn_component": 323040,
+    "ppchf_readme_bfm_component": 439774,
+    "detailed_sources_tables": {
+      "mcvf": {
+        "entries_with_word_count": 20,
+        "word_count_sum": 843427
+      },
+      "penn": {
+        "entries_with_word_count": 13,
+        "word_count_sum": 330281
+      },
+      "bfm": {
+        "entries_with_word_count": 25,
+        "word_count_sum": 439774
+      }
+    },
+    "ppchf_detailed_tables_combined": 770055,
+    "ppchf_penn_detail_minus_readme": 7241,
+    "count_scope": "作者的词数口径排除标点及元数据，依照项目分词规则。在逐篇来源表中，Cassidorus列于Penn部分。"
+  },
+  "archive_file_counts": {
+    "full_file_leaf_counts": {
+      "MCVF_2.0_2021": {
+        "psd_files": 28,
+        "trees": 80576,
+        "lexical_terminals": 895756,
+        "punctuation_terminals": 118135,
+        "empty_terminals": 83160,
+        "trees_with_id": 60894,
+        "tokens_under_other_markup": 0
+      },
+      "PPCHF_1.0_2021": {
+        "psd_files": 38,
+        "trees": 65146,
+        "lexical_terminals": 769859,
+        "punctuation_terminals": 110110,
+        "empty_terminals": 86252,
+        "trees_with_id": 61719,
+        "tokens_under_other_markup": 0
+      }
+    },
+    "count_method": "保留括号树的表层词项，排除CODE、ID、META子树与PON开头的标点词项，排除星号开头或等于0的空成分。每个剩余终结节点计一单位。",
+    "deduplication_method": "在MCVF 2.0统计中去掉Cassidorus副本，按逐篇来源清单将同篇计在PPCHF一次。程序计数与发布总表存在版本或口径差异，具体差异来源待查。",
+    "lexical_terminals_after_cassidorus_deduplication": 1613262,
+    "mcvf_2_0_lexical_terminals_after_deduplication": 843403
+  },
+  "within_project_relations": {
+    "mcvf_versions": {
+      "old_psd_inventory_count": 23,
+      "documentation": "2.0为1.0的修订版，含重新命名、拆分后的文本，并省去1.0的三篇古典期文本。已查1.0的路径和文件指纹，词数只使用2.0分组。"
+    },
+    "duplicated_cassidorus": {
+      "paths": [
+        "data/MCVF_2.0_2021/parsed-files/127x-cassidorus-penn-p.psd",
+        "data/PPCHF_1.0_2021/parsed-files/127x-cassidorus-penn-p.psd"
+      ],
+      "same_lexical_token_sequence": true,
+      "parsed_record_pairs": 4590,
+      "changed_annotation_atoms": [
+        {
+          "record_1_based": 2099,
+          "in_mcvf": "IP-PPL-ACC",
+          "in_ppchf": "IP-PPL"
+        }
+      ],
+      "lexical_terminals_of_each_copy": 52353,
+      "classification": "两份文件对应同一版文本，全部括号记录按顺序对应，仅一个句法标签不同。在语料合计中按PPCHF来源表计一次。"
+    },
+    "pseudo_turpin": {
+      "edition": "Auracher（1877）",
+      "mcvf_span_documented": "pp. 262–272，至第17行",
+      "ppchf_span_documented": "pp. 272–336，自272页第18行起",
+      "interpretation": "两库各收同一作品在同一底本的相邻选段，分析按作品和底本分组。"
+    }
+  },
+  "file_statistics": {
+    "data/MCVF_2.0_2021/parsed-files/1100-roland-mcvf-v.psd": {
+      "git_blob_sha": "45b5f4f7d4ea2bf7260a1fd3f8bd1da2c3c5d953",
+      "sha256": "7ae780106cc8474f2719785d07ee6d892880360678a834261296ae78a461594c",
+      "trees": 3976,
+      "lexical_terminals": 29846,
+      "punctuation_terminals": 6022,
+      "empty_terminals": 3816,
+      "trees_with_id": 3684,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "4f3625ce4c026ea6471067d6d2aa0ab086b478f185e76049fd96c224cff5018b"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1120-brendan-mcvf-r.psd": {
+      "git_blob_sha": "f0c0028293fc01a7afc6b49150a0ce76f0b82627",
+      "sha256": "8caf0feb5f7f936b09700f9e51db493fd0c07e0c2a37f7d40a114aa68a14d830",
+      "trees": 1325,
+      "lexical_terminals": 11017,
+      "punctuation_terminals": 1756,
+      "empty_terminals": 1971,
+      "trees_with_id": 1243,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "b59097588b0150f1dd345dec1746d5b91be6b4ae0da9961292c2bb484f7ec7a0"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1150-leis-willelme-mcvf-p.psd": {
+      "git_blob_sha": "b1394089b3a47e844237a99ced6e9515e0a42c19",
+      "sha256": "db4b5db052d8457e9e0815947785a23af3293c745017eff3620410e7ae62aba9",
+      "trees": 240,
+      "lexical_terminals": 3348,
+      "punctuation_terminals": 580,
+      "empty_terminals": 265,
+      "trees_with_id": 239,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "6c89595f6bd82955951f9710f781c9a94f65c5e23366d9d127e2c3d239788e13"
+    },
+    "data/MCVF_2.0_2021/parsed-files/116x-marie-de-france-mcvf-r.psd": {
+      "git_blob_sha": "59c218141be761c86ce765e17678c43ef998b59a",
+      "sha256": "6bdca447ed327028f177d0d6fd0a71995323356a05b76935add55288ee8d16cd",
+      "trees": 3910,
+      "lexical_terminals": 33489,
+      "punctuation_terminals": 5535,
+      "empty_terminals": 5151,
+      "trees_with_id": 3778,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "4313fa1b47b0f01838bb2a6dd5a03124d09c55fbc3b13164f64650bfd65c8737"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1177-yvain-mcvf-r.psd": {
+      "git_blob_sha": "3244fc27c54a394b271e60f2e36d462f0008865e",
+      "sha256": "7c4c1efda61bca08fe8af9cc5d10b373c87da6f1de3fc4f94d87e6302d86e727",
+      "trees": 7243,
+      "lexical_terminals": 42401,
+      "punctuation_terminals": 5936,
+      "empty_terminals": 5803,
+      "trees_with_id": 3531,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "387e3f70025bad68d7c0d11e98b26500c4b2ce242b6eb32d0b6aea1b95b920ec"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1194-chievres-mcvf-p.psd": {
+      "git_blob_sha": "11d935dd52c7fe5a8f70a9f41528d3b592e28f58",
+      "sha256": "10b6f5ba8297820c8b171cf92a1c50bee5f512083a45e90e40e086b9611c0365",
+      "trees": 86,
+      "lexical_terminals": 1306,
+      "punctuation_terminals": 110,
+      "empty_terminals": 75,
+      "trees_with_id": 51,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "0888f183c62d105d532d8564f1698058a291e12b0f0679e70b6e846c511c5054"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1205-clari-mcvf-p.psd": {
+      "git_blob_sha": "d1f9df71107023b0b0cace3c661ca1439a710145",
+      "sha256": "9eba177031cc73a8da0bc35d8b98b340b38990f6fe3beac781e5225658ae38ff",
+      "trees": 2721,
+      "lexical_terminals": 34531,
+      "punctuation_terminals": 4280,
+      "empty_terminals": 2955,
+      "trees_with_id": 2333,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "b458434113de42044eb78166c6b6007843e7ec07569ea878d64f32cbac68dc5c"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1225-queste-mcvf-p.psd": {
+      "git_blob_sha": "3d018f217e3c00d970a6630d104738d1db05423b",
+      "sha256": "7e056efd7d043df6aa7f70fe380456b269a70db3a15731ca35bce0faa66da174",
+      "trees": 3369,
+      "lexical_terminals": 36913,
+      "punctuation_terminals": 3981,
+      "empty_terminals": 3757,
+      "trees_with_id": 2563,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "680ad4f0a2215c2f4002e601c789bfc26b36b5bd71100b9fa966c623d4002114"
+    },
+    "data/MCVF_2.0_2021/parsed-files/122x-agnes-mcvf-p.psd": {
+      "git_blob_sha": "5ea072470af499e4e15921e88ecbba42c48eb001",
+      "sha256": "749899cf5bb179ce9d31757469d0616149ce0d9d5c7981f57316eeffbf528a4a",
+      "trees": 461,
+      "lexical_terminals": 4691,
+      "punctuation_terminals": 546,
+      "empty_terminals": 371,
+      "trees_with_id": 350,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "83aa9dce47f0799f5e43bf4806fa547b6e42a67619d6968f6455c518710fb6fd"
+    },
+    "data/MCVF_2.0_2021/parsed-files/122x-aucassin-mcvf-m.psd": {
+      "git_blob_sha": "75b62bfcd4b4238df3c30b593012ccc5f195ad46",
+      "sha256": "cb7b574f30a75c2bafa612bdddd1d1fd22283b3a85056ea5c18f4d7ec53ffc71",
+      "trees": 1037,
+      "lexical_terminals": 10201,
+      "punctuation_terminals": 1734,
+      "empty_terminals": 1038,
+      "trees_with_id": 994,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "a2ef023babd4280ba7ac5efe4759f744c88dc0085e388e838715e9859f10c945"
+    },
+    "data/MCVF_2.0_2021/parsed-files/122x-pseudo-turpin-mcvf-p.psd": {
+      "git_blob_sha": "21de9ec09986683a6dbdbf786a51b05d25bca47a",
+      "sha256": "79c9f3a2b622aef242d3fae39bedb821e6e2af4892eda2c12e49bda5c4d568fb",
+      "trees": 255,
+      "lexical_terminals": 3804,
+      "punctuation_terminals": 578,
+      "empty_terminals": 370,
+      "trees_with_id": 249,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "3ed65f1b55612afde03a9a637412215775663921f4dd81760d8c2cce65d6d215"
+    },
+    "data/MCVF_2.0_2021/parsed-files/127x-cassidorus-penn-p.psd": {
+      "git_blob_sha": "4e6653f36af9359961f5009d4ad63ecc32e5fdcc",
+      "sha256": "84a8a8658dabaaab95ddf635be2281062609ac95a8f75dd630a51c1a690a5903",
+      "trees": 4590,
+      "lexical_terminals": 52353,
+      "punctuation_terminals": 9438,
+      "empty_terminals": 5908,
+      "trees_with_id": 4350,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "74848c80847f9341a4a36ac921d5e09befbed5549e0d20bd6e64f0cda5daa199"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1283-livre-roisin-mcvf-p.psd": {
+      "git_blob_sha": "830e14f062b740ec3922e54b212210c61082e512",
+      "sha256": "4726ee5874cb265aaaf17a2786cdc7ce44bdbd9bf410be75b4e8011408f441cd",
+      "trees": 249,
+      "lexical_terminals": 5571,
+      "punctuation_terminals": 761,
+      "empty_terminals": 441,
+      "trees_with_id": 125,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "a9a46c833d7a0566d8df60996879363820511df63807463c4d327f418863e6ec"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1309-joinville-mcvf-p.psd": {
+      "git_blob_sha": "44d015bc4a42c1bb681c2c8b89324e2cc05b539e",
+      "sha256": "b5fba4b867219b059385258e0976cb92c9472b27cf33b583c7738d700a12bfca",
+      "trees": 5600,
+      "lexical_terminals": 76803,
+      "punctuation_terminals": 7840,
+      "empty_terminals": 5966,
+      "trees_with_id": 4302,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "f0e218df74c65bd3aea01b4b1a587723b8168478e0deb38ad36e55d9d81f1600"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1369-froissart-1-mcvf-p.psd": {
+      "git_blob_sha": "10a676f22289b75571b2c55c82fa6e15de339368",
+      "sha256": "6f30e31ad44f8cfdc12d28c8038527235ffad89174daf1f128f064bde7794909",
+      "trees": 2254,
+      "lexical_terminals": 27251,
+      "punctuation_terminals": 3143,
+      "empty_terminals": 1933,
+      "trees_with_id": 1584,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "e78f940b901ca3b662bd4c28d2bd89f5f2b5335431a37739a11ffdd4515df635"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1370-froissart-2-mcvf-p.psd": {
+      "git_blob_sha": "2ee256ac416358c27dc1f3b9b21ca71f2f886efd",
+      "sha256": "025f6a8e153b2ca931de411cb9a784eefdbd98add9c9094bf77ed2b08c6e6c39",
+      "trees": 2325,
+      "lexical_terminals": 27788,
+      "punctuation_terminals": 3256,
+      "empty_terminals": 1970,
+      "trees_with_id": 1634,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5aa82dd84d0a579bfb7823a2c6ddc9ce0a5c5e781fc063491a15a578a488cf3b"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1371-froissart-3-mcvf-p.psd": {
+      "git_blob_sha": "9374ac884ae3f87645ac775b18e2abf095aeb921",
+      "sha256": "5b1cf6129caa10ad85020cce574d63137d97bad85861cefe9749fac3d193d21c",
+      "trees": 2436,
+      "lexical_terminals": 27044,
+      "punctuation_terminals": 3032,
+      "empty_terminals": 1963,
+      "trees_with_id": 1715,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "ce320ef41f8e67b20d640cd9646e5df25f6d678fa5fa2461fcbdc0a12603b633"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1372-froissart-4-mcvf-p.psd": {
+      "git_blob_sha": "e4fab4576234100d70f9fe89265e82b16d9e9837",
+      "sha256": "66eb5dc7c582b866f33d7b8bd338cd9681fafe94afefac0b7d4ba4358b48b2db",
+      "trees": 2522,
+      "lexical_terminals": 27626,
+      "punctuation_terminals": 3106,
+      "empty_terminals": 1910,
+      "trees_with_id": 1792,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "37d1f02ef839eefaf3f45759eecaa244b4eefdb69d56b806407ab24b7b14482a"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1374-froissart-5-mcvf-p.psd": {
+      "git_blob_sha": "9da954428e489938154e12f03f90a1e63268fb4e",
+      "sha256": "d0490f0fd6debdcd43075ab4e72695bdc75dc7a975ee0546023a8b6c6ca23489",
+      "trees": 2529,
+      "lexical_terminals": 27279,
+      "punctuation_terminals": 3065,
+      "empty_terminals": 2071,
+      "trees_with_id": 1811,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "77df415546d6c75b99cf94b6eb2170c774f9f2b5b51703a0e81a79d012c6eb9c"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1375-froissart-6-mcvf-p.psd": {
+      "git_blob_sha": "4013936d792bc39bdb9356230c4c01ea3b90362b",
+      "sha256": "459d7fda06b8063495fc5c8de5da45b69642fa50bbea3f292ad299ca3bf18f7e",
+      "trees": 2592,
+      "lexical_terminals": 27886,
+      "punctuation_terminals": 3243,
+      "empty_terminals": 2146,
+      "trees_with_id": 1826,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "3dea62adcc94d0e41901863c50c894800d74e283f721f0e4dc0e946d05111122"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1376-froissart-7-mcvf-p.psd": {
+      "git_blob_sha": "7d418d141c007f33f1280a8e14c5ba34a06885e7",
+      "sha256": "a77c5ef1f49c5c310d75cce4a8bd24ea0bbc2790b4fc41dceb93790133101348",
+      "trees": 2587,
+      "lexical_terminals": 28128,
+      "punctuation_terminals": 3452,
+      "empty_terminals": 2080,
+      "trees_with_id": 1805,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "7507d9fab805fcec8fc09785fd48fe22079e367b8f3ef603bcca896c4aeae210"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1377-froissart-8-mcvf-p.psd": {
+      "git_blob_sha": "9edb62ae5c1c6a4a1432c4485b21301f24a3dbee",
+      "sha256": "a87fbedabb2da9ff720256bafcb0233ce431e3de233f4fc41242cc94c4751d73",
+      "trees": 2582,
+      "lexical_terminals": 28077,
+      "punctuation_terminals": 3130,
+      "empty_terminals": 2095,
+      "trees_with_id": 1751,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "c78cbee69e9136502ec49ad8ee5e393357e3f2179b307c29f339bf02c3b0030d"
+    },
+    "data/MCVF_2.0_2021/parsed-files/137x-prise-mcvf-r.psd": {
+      "git_blob_sha": "facaa8aea8c5df659f71e6c4cfafbe787af126d7",
+      "sha256": "a3d8474a67745b76e0154d18c61f95543680d3ef9e2a0672bbbc56fc213ceed9",
+      "trees": 4668,
+      "lexical_terminals": 53293,
+      "punctuation_terminals": 8297,
+      "empty_terminals": 5835,
+      "trees_with_id": 3780,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "460f68281698e85172ff563c535c5bbbc1b15dccd60cc1712c55386baffc8eac"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1427-morchesne-mcvf-p.psd": {
+      "git_blob_sha": "5478eca939cfad88da4e5b0b32b69f79ba64ddec",
+      "sha256": "3c5e9b004800cbb7d09399efb72ca94ba980c0d18f3da565dc5e329b9b01a8a5",
+      "trees": 351,
+      "lexical_terminals": 12000,
+      "punctuation_terminals": 1086,
+      "empty_terminals": 724,
+      "trees_with_id": 350,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "594b022249a1878c7dd9f3786b5de7a77289038487d663b237296cd9fb570a10"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1450-xv-joies-mcvf-p.psd": {
+      "git_blob_sha": "bb16c5ad5f8e61c881e67e69fcace7137df8e85a",
+      "sha256": "8929d4b9ff45c60549f7cfdc08bd8e07128da841a26e3a9ecca0df4582ae4ab6",
+      "trees": 3161,
+      "lexical_terminals": 34926,
+      "punctuation_terminals": 4168,
+      "empty_terminals": 3092,
+      "trees_with_id": 2440,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "9edaa5a3db4e8dfd7140bf989161d455c6c803717dd8ab8b12f70b12ad6f42c9"
+    },
+    "data/MCVF_2.0_2021/parsed-files/146x-cnna-mcvf-p.psd": {
+      "git_blob_sha": "269dc7ca92613bc21ef26f5206b4764a71f30ab6",
+      "sha256": "2adec2db2d1abcf632deb5d553a43b7aaa70db82937c4ac044af08de16fa1470",
+      "trees": 11800,
+      "lexical_terminals": 153543,
+      "punctuation_terminals": 21846,
+      "empty_terminals": 13542,
+      "trees_with_id": 9138,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "1abc60d45617bc9859989f06ff0f7ad44c4981a88319e5506cba4117d144e954"
+    },
+    "data/MCVF_2.0_2021/parsed-files/1498-commynes-mcvf-p.psd": {
+      "git_blob_sha": "22d3c9f97605239ab4f9e5affa402712bcc7f90c",
+      "sha256": "da8a8c3d5f7ab6e12f1a33334957ba1041bbf4246b4db58ebfcb249007ac7bc9",
+      "trees": 2458,
+      "lexical_terminals": 44612,
+      "punctuation_terminals": 4870,
+      "empty_terminals": 3494,
+      "trees_with_id": 2354,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "509afa26b47e33edd26eea5d326891c4fd5ff9fff00aadd4cce42b5b81222ad9"
+    },
+    "data/MCVF_2.0_2021/parsed-files/158x-valois-autograph-mcvf-p.psd": {
+      "git_blob_sha": "0435f406aab8483a9a74d39409943723797395b6",
+      "sha256": "db7a85de73c57b1d7a07a0ea0e387a980194198f7630ab2ca2f3757f5b1c64df",
+      "trees": 3249,
+      "lexical_terminals": 30029,
+      "punctuation_terminals": 3344,
+      "empty_terminals": 2418,
+      "trees_with_id": 1122,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "8988fe935a194ee3a8585f2233ce3edef3fedcbc9a8cf429bd5271de3ec1a827"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/0842-strasbBfm-bfm-p.psd": {
+      "git_blob_sha": "f406f9d0f1326feb96cf5e247937040f239b06ba",
+      "sha256": "120b4fd92845e8ebf91db8e29a0ccd0c3f51ce20c20dd3b9e79a9a6ad969ae86",
+      "trees": 6,
+      "lexical_terminals": 115,
+      "punctuation_terminals": 17,
+      "empty_terminals": 14,
+      "trees_with_id": 3,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "46fdb0bc484e8a75586a4bd95538b5e8bd230afd16c1679e6894decd1dd338ac"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/0885-eulaliBfm-bfm-p.psd": {
+      "git_blob_sha": "f5415b795072733357c8cd62ca803a03405a10cd",
+      "sha256": "c70c40c4e99b7c12006f37ae0d3e4e9d24693742805d9d87223659bd3bf02b6d",
+      "trees": 27,
+      "lexical_terminals": 189,
+      "punctuation_terminals": 23,
+      "empty_terminals": 33,
+      "trees_with_id": 21,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "b184066927d7eb74394cf8cbfe2a1d9160038f3a52d5582f7a821c57b28cbbab"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/0980-leger-penn-v.psd": {
+      "git_blob_sha": "f99d9cf9956f4296ba27920341c107149bf487b6",
+      "sha256": "9a7c3b80f3abd172201df4d728bff2cd01c8b431f2c9da050a89b78dca60f549",
+      "trees": 263,
+      "lexical_terminals": 1442,
+      "punctuation_terminals": 243,
+      "empty_terminals": 302,
+      "trees_with_id": 181,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "ec3e1d6294a8e62e6c585731c9af1977d652530572f8d4a3385329c894ea1fcd"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1000-passion-bfm-p.psd": {
+      "git_blob_sha": "bc0060afefb933d98206c4faf3047b0085e9f768",
+      "sha256": "b3b5702ca98cc6f9bec94bda119ecb5a35a855683831ce526cea20b25edc3022",
+      "trees": 394,
+      "lexical_terminals": 2889,
+      "punctuation_terminals": 557,
+      "empty_terminals": 462,
+      "trees_with_id": 362,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "bebd6cd48da7a4e9777b9a84174dd4877ab9974895709423fdf0aaf21d91dcea"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1050-alexis-penn-v.psd": {
+      "git_blob_sha": "e48763afab14969df75901235adf024f61ec2d59",
+      "sha256": "bc2073ce1e246cc50f0cee87329cb52c4534d99cef7b98e3477cd3b9544313b9",
+      "trees": 1133,
+      "lexical_terminals": 4997,
+      "punctuation_terminals": 933,
+      "empty_terminals": 842,
+      "trees_with_id": 546,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5184224198220ba79687eaa3bd05bb00ff64bc86fe7627ee1909d7f964b1eb9f"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1117-Lapidal-bfm-r.psd": {
+      "git_blob_sha": "3e93d7a86082dbd6d541b6b6737ee8537c085062",
+      "sha256": "c785c2879b4969f19b43e6ec33918c224adf802847ba61b546ef626cb0bc186d",
+      "trees": 1109,
+      "lexical_terminals": 9386,
+      "punctuation_terminals": 1405,
+      "empty_terminals": 1355,
+      "trees_with_id": 1064,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "73aeaa75815335ca06e73009ba49140bd4a5d46d6944e5dc41f4a507623a53ca"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1128-bestiaire-bfm-r.psd": {
+      "git_blob_sha": "ba2d0a02c7a1b49321ef633a9c9e7a3e3be6f5e9",
+      "sha256": "c4f504baf23590c4eb6fb5332298213f86364ed51bcce1b63691e8c2765636ab",
+      "trees": 1549,
+      "lexical_terminals": 13960,
+      "punctuation_terminals": 2124,
+      "empty_terminals": 2241,
+      "trees_with_id": 1488,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "2f121cc53f952ffe7c4bf9bfe0e3211862b17444a6423fbc16f4ae693fcb0f73"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1130-gormont-bfm-r.psd": {
+      "git_blob_sha": "cf2abad0be52c1618dd239e8cdea00a3e17bcc4d",
+      "sha256": "9d7d7ec50a9438021ffa3bdfb968e7777aa785706bc83438ea90de4b8623ce6e",
+      "trees": 427,
+      "lexical_terminals": 3887,
+      "punctuation_terminals": 808,
+      "empty_terminals": 476,
+      "trees_with_id": 406,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "082fd5f37d3838777ce81c7a18c432e84b7a73dd9b3897097b68c919c5d5c59f"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1138-Juise-bfm-r.psd": {
+      "git_blob_sha": "522c0880187481affb92a29690465309b4c6e9cb",
+      "sha256": "cdbf3d50a3613a14f574bcf6aa156851b943a587ef0e5dd98a32d49614cf36cf",
+      "trees": 408,
+      "lexical_terminals": 4342,
+      "punctuation_terminals": 621,
+      "empty_terminals": 570,
+      "trees_with_id": 389,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "20021e3a9bd88810c82a390c6e6680c955a274aea38a8a807ec79cfe5e0249bb"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1150-Lapidfp-bfm-p.psd": {
+      "git_blob_sha": "e7a01c534175e5b8b2f1c6729fe1d9d4adfa10e3",
+      "sha256": "0f9187f9d19164ce6311e2ca6c328f0c18b8fc375134ddfd2e293e69c4e39213",
+      "trees": 586,
+      "lexical_terminals": 4900,
+      "punctuation_terminals": 789,
+      "empty_terminals": 489,
+      "trees_with_id": 578,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5085693daa043055d8b00063b46fbf9293844ff6b0964ac65043199623cebce1"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1150-PsOrne-bfm-p.psd": {
+      "git_blob_sha": "b487608305cb65e750bf890f57aa9861974b7df3",
+      "sha256": "e8d5b3bc7523d728decfb437dde61ace85be7d13e128cdf88583531db19a3989",
+      "trees": 134,
+      "lexical_terminals": 782,
+      "punctuation_terminals": 139,
+      "empty_terminals": 60,
+      "trees_with_id": 126,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "6ccdef3e9346d27cb34bbe859140172bcac078f61f33b915d57a05ed42156576"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1150-qlr-bfm-p.psd": {
+      "git_blob_sha": "96a236b37c5f072e08b292899d864a330c500c25",
+      "sha256": "5584b70481d752318963a9b92baa5775c78fd771365f9c1b4f8a6023a214e503",
+      "trees": 4075,
+      "lexical_terminals": 44204,
+      "punctuation_terminals": 6446,
+      "empty_terminals": 4657,
+      "trees_with_id": 4050,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "61abffce2117e0b039cf32c2c5b052da6e0ebdf4e3b5207b5fb0acbe8ee8e20c"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1155-eneas1-bfm-r.psd": {
+      "git_blob_sha": "e14f97b5579782f09996ddfdc7340897a7651b8a",
+      "sha256": "460146a89c0c2cbc6c3a6c62dcf2e73a85b25629934288e29b04cdd7e5fdea30",
+      "trees": 4080,
+      "lexical_terminals": 35506,
+      "punctuation_terminals": 5651,
+      "empty_terminals": 5312,
+      "trees_with_id": 3971,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "c03c636c8d62a1816c53a45b1871bb5e6af600d062fb3fdf2701e522101cc3ed"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1155-eneas2-bfm-r.psd": {
+      "git_blob_sha": "82b43222f4a9a63d8978e74ea2fe92be83a1dd24",
+      "sha256": "2f924e1759c8fbabe357b31c06a805975046069d105b08e90b94b4be10d3c61b",
+      "trees": 2941,
+      "lexical_terminals": 25022,
+      "punctuation_terminals": 4244,
+      "empty_terminals": 3873,
+      "trees_with_id": 2861,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "15180d928a1eaea1d0ec00110c2a03e18ec518e2f8993c13327eb36408117777"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1165-ProvSerlo-bfm-p.psd": {
+      "git_blob_sha": "48a9636d6e4a6c3e712cb41252a76fe61a50cc4c",
+      "sha256": "f3a0107deb643ab824c7ea0d88102ac4b5e1a496710d711cc23a1141c53c8489",
+      "trees": 256,
+      "lexical_terminals": 670,
+      "punctuation_terminals": 129,
+      "empty_terminals": 95,
+      "trees_with_id": 98,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5aa82a03b966ba87d232b3689489c820f7157ad2a2548cdb910d5c3cbe04d007"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1173-becket-bfm-r.psd": {
+      "git_blob_sha": "4de8d1e9a8182fa8b58ab5f5bd62b58aa04b0c0e",
+      "sha256": "559c42ddbb7cce7fe8a03acd2452a1b34e5c940713c1de1862ae0c36bde2147c",
+      "trees": 4759,
+      "lexical_terminals": 55195,
+      "punctuation_terminals": 8917,
+      "empty_terminals": 7498,
+      "trees_with_id": 4636,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5032314564d92caeb6bde271f3a6f0a66f86ba87bf1ed75509b46b869237fcac"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1174-BenDuc1b-bfm-r.psd": {
+      "git_blob_sha": "0b577360298ea863c9fb53075076c6c121a97cba",
+      "sha256": "5dc44b33c801c9657bedc012444329019a7b7ae145a6ce382f0fc7ca939af599",
+      "trees": 2044,
+      "lexical_terminals": 25420,
+      "punctuation_terminals": 3496,
+      "empty_terminals": 3453,
+      "trees_with_id": 1989,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "a0e1e822a9796c6e58634e898d94c4da8c9505d91aaa78b217566e37e7f2ceb9"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1175-Fantosme-bfm-r.psd": {
+      "git_blob_sha": "fbfa0e2ca3cb5578839a84b712052f8f00bb0645",
+      "sha256": "1ba503bee2721dd29a83d725d3c481ae6a9301e8f228eeba52235ed4fb4e2c70",
+      "trees": 1726,
+      "lexical_terminals": 17978,
+      "punctuation_terminals": 3099,
+      "empty_terminals": 2056,
+      "trees_with_id": 1652,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "4979cdc552d51519fc242579e450f49f15beb36432cd8c8b8c093bca41e4d870"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1175-MirNDOrl-bfm-r.psd": {
+      "git_blob_sha": "3a4b6efa7b1c70ecca2507f5484df039b68c5b87",
+      "sha256": "87be932f3e892f0430203511093fd4211f73c50452219807439e6c7b3ba3ae3d",
+      "trees": 98,
+      "lexical_terminals": 966,
+      "punctuation_terminals": 175,
+      "empty_terminals": 130,
+      "trees_with_id": 87,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "535ae474cd746de7994040a17c9f40e1a7c845e6b65c1f7011768855618d4f56"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1183-adgar-bfm-r.psd": {
+      "git_blob_sha": "7964177a7c199a5ee82d78e7a7f6b0407557ae3e",
+      "sha256": "fd6fe8378cbc33ab2f740bcae6b853380100b099f47ea5608372c4dabf900467",
+      "trees": 4607,
+      "lexical_terminals": 49603,
+      "punctuation_terminals": 7946,
+      "empty_terminals": 7433,
+      "trees_with_id": 4375,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "0a683239a90342111667d047c84a9f578e3303bc1724b9fb1ff42c6173bab1b9"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1185-cobe-bfm-r.psd": {
+      "git_blob_sha": "7e8892306c8d88949a1b17af957aead6a072d477",
+      "sha256": "f8ed39c33b209fd3e5a7cb4bc5068aa869403f165648518836816342f79aa9af",
+      "trees": 229,
+      "lexical_terminals": 2675,
+      "punctuation_terminals": 355,
+      "empty_terminals": 371,
+      "trees_with_id": 200,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5b61bc2da8c8f6b5e74036ea4540480aac9155e4f90445ca6f3d4a50f5cda976"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1190-BlondNesle-bfm-r.psd": {
+      "git_blob_sha": "e0e4c2eee5208d74d2c935453fd6ca12c6533630",
+      "sha256": "c66a6646c5437f2c507735afa9c8a5bb8c12cfb3f65fe978713187df5106d955",
+      "trees": 546,
+      "lexical_terminals": 5328,
+      "punctuation_terminals": 745,
+      "empty_terminals": 827,
+      "trees_with_id": 431,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "6d65613a2f44a6603170e743988a76a0ac7fe5287534da68ddef23aec7a29ff9"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1190-DialGreg1-bfm-p.psd": {
+      "git_blob_sha": "34e01be5798c184ea302b0ecc21f84cf0a3d3bd3",
+      "sha256": "1af52f745972d95eb5653faac482d7a0e21b55555d2d57ca517cb432e3d94cc7",
+      "trees": 979,
+      "lexical_terminals": 15632,
+      "punctuation_terminals": 1776,
+      "empty_terminals": 1275,
+      "trees_with_id": 954,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "6b491976fdb2c6c584bb07096a2973e9ac964af19f3d396d49935d970d2bec2a"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1190-DialGreg2-bfm-p.psd": {
+      "git_blob_sha": "18f1ec4ca7bcfc0e871c0dcbb05b9615031cad7a",
+      "sha256": "a4702de3917abbf2659c29d6d18c8d2d60d1d61c9f23ffb867f6ed2385177746",
+      "trees": 1107,
+      "lexical_terminals": 17336,
+      "punctuation_terminals": 1932,
+      "empty_terminals": 1347,
+      "trees_with_id": 1053,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5edba027c138962db643df86c07f9f22002b80bee2ea6f7104867d05607124a0"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1190-SBernAn-bfm-p.psd": {
+      "git_blob_sha": "081b3d0fa8f2843d334bad145169dcb2fca5226a",
+      "sha256": "763b8f7fed8c420addda9425b1ba9af650cabc74a470bc07afba5ce246bfb423",
+      "trees": 5976,
+      "lexical_terminals": 92442,
+      "punctuation_terminals": 10262,
+      "empty_terminals": 8162,
+      "trees_with_id": 5901,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "e8ed2c29266f3edeb083fbf78b0bba0ee995f6611542978fcebe7377e749a374"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1190-boron-penn-r.psd": {
+      "git_blob_sha": "d57cbee51fe9890c6393a5b14b1ac3e5a93d8bd7",
+      "sha256": "4350b0476434d1668722154995573318877c67afe1b881a75c0f1bf6ebaf89c2",
+      "trees": 1890,
+      "lexical_terminals": 20826,
+      "punctuation_terminals": 3306,
+      "empty_terminals": 3364,
+      "trees_with_id": 1824,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "722f5e79003d37fd197569447e3d85862ad0cde34ac29a0a4e7aebaecd2fede4"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1200-DialAme-bfm-p.psd": {
+      "git_blob_sha": "d0199daf9b5c0cff5c0395292e73f6afa8d912ef",
+      "sha256": "507d806a63fc3ad1295a78a5b72c6c3337090e95015ac0a8ad076729c457b496",
+      "trees": 1107,
+      "lexical_terminals": 8948,
+      "punctuation_terminals": 1515,
+      "empty_terminals": 759,
+      "trees_with_id": 1077,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "cb80158a77edb7edfec6c9f0b0a0d5e31da9fdba7fcc506110a76698d2415f81"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1200-SermMadn-bfm-p.psd": {
+      "git_blob_sha": "74d97e7ccbe3b81f66e584b546347cf859ba8c4e",
+      "sha256": "8d34a2bf207ee37cda70692edacb0deaec289a4af2c66e6ffac72a1a705d980f",
+      "trees": 146,
+      "lexical_terminals": 2243,
+      "punctuation_terminals": 269,
+      "empty_terminals": 185,
+      "trees_with_id": 143,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "43c526180fcd09e2557306932e8f9942ed965fd9c4a89b649b2c6200fd7e0ed3"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1210-boron-penn-p.psd": {
+      "git_blob_sha": "41742f681692452fc9ef907705c7f3768c4bae54",
+      "sha256": "979fbd2adc9af09d12b3d8673cc77ff1cafbcee60d7aad31518eb8cb57906caf",
+      "trees": 1418,
+      "lexical_terminals": 17439,
+      "punctuation_terminals": 2562,
+      "empty_terminals": 1931,
+      "trees_with_id": 1311,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "2761a978d3913ae0454c153433ff7dfa6aebf09ec647016812be4322232ab84d"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1212-eustace-fisher-penn-r.psd": {
+      "git_blob_sha": "325e87556ab4020a3c235d0704834c3d034b423c",
+      "sha256": "a9c5a46c1b192e599d9035ec80c37d8a8774d86c3d51dea5cd3bfa861e78ed72",
+      "trees": 846,
+      "lexical_terminals": 9946,
+      "punctuation_terminals": 1431,
+      "empty_terminals": 1563,
+      "trees_with_id": 823,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5ca6a4d3528e0a4a63f4f243442ededd10e449eb72120d96a563be1626cc6b43"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/122x-eustace-murray-penn-p.psd": {
+      "git_blob_sha": "850cf8aea081007937f0e1636538986b14a89588",
+      "sha256": "5a08896346995cd95635cd2266353f3b22a6813b128a41b5561045e8c44c4443",
+      "trees": 621,
+      "lexical_terminals": 7209,
+      "punctuation_terminals": 999,
+      "empty_terminals": 613,
+      "trees_with_id": 603,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "f415be940fdf4ee652738d324d3338717d7e8f769287e24ec33d98aa298e1a8c"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/122x-eustace-petersen-penn-r.psd": {
+      "git_blob_sha": "b34dd1ca557f58423f83dcc483fe19aa353da807",
+      "sha256": "7923e6980053d90d36523059fae9c03d947379edb04bce926f8ff9e5b0d5fc58",
+      "trees": 968,
+      "lexical_terminals": 11885,
+      "punctuation_terminals": 1672,
+      "empty_terminals": 1771,
+      "trees_with_id": 934,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "d93e2325a6f520565e428889ad6fbd2a89d801462c3cda2ee1d1ca76eeb31ea4"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/122x-pseudo-turpin-penn-p.psd": {
+      "git_blob_sha": "d65ae1b2503cc695718d571477ff8e2c36c9c4f6",
+      "sha256": "520f6c1e9c76f448a10c1a1d7592245dccca59329250bbe493e69b9b08d9d04d",
+      "trees": 1911,
+      "lexical_terminals": 22774,
+      "punctuation_terminals": 3088,
+      "empty_terminals": 2272,
+      "trees_with_id": 1859,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "3ccee35b9bab3b5fbc8c4fe159d9dfb6768a821817b9871c919d30db0cfc4c1e"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1279-somme-royal-penn-p.psd": {
+      "git_blob_sha": "5a3c404c6fbd5211ed866fab5c3d2f6bb9adda27",
+      "sha256": "1ae1c7d2eaa518e6c4768db52fd06be514dc1122f0ea25c97e5d8485a15ff140",
+      "trees": 2793,
+      "lexical_terminals": 35180,
+      "punctuation_terminals": 4013,
+      "empty_terminals": 3103,
+      "trees_with_id": 2062,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "5bed1caed093a378634b2cb391ddf88a638f86fc8922bab9057595c22a49c6b7"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/127x-cassidorus-penn-p.psd": {
+      "git_blob_sha": "a44d3ce8247a90328580f40236a8c6b7a2a4cc43",
+      "sha256": "ba141e9cc9727a2152250e9ace01e4044f81084102b3c6cbb4af7151f640f2dc",
+      "trees": 4590,
+      "lexical_terminals": 52353,
+      "punctuation_terminals": 9438,
+      "empty_terminals": 5908,
+      "trees_with_id": 4350,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "74848c80847f9341a4a36ac921d5e09befbed5549e0d20bd6e64f0cda5daa199"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/133x-perceforest-penn-p.psd": {
+      "git_blob_sha": "bf2f0bf85936a3faeef6177f0a775350da094e0b",
+      "sha256": "b2494793767a50ef5115301a5743a3e5511bb53b7f3e877a1fc7fc1f05ca1655",
+      "trees": 3430,
+      "lexical_terminals": 53461,
+      "punctuation_terminals": 6024,
+      "empty_terminals": 4228,
+      "trees_with_id": 3403,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "ab213474d48d665fc9c140ae4cda9682c9dbe934cf161b75581f72b604bde0e7"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1523-nouveau-testament-penn-p.psd": {
+      "git_blob_sha": "86ff023a0fb336eff55cce4a6b8e9c2e6e8141e4",
+      "sha256": "9c1d5d3f12b5814e508c7e215164ee871ce6b4b43e8caca597f04aecfd3f357a",
+      "trees": 2879,
+      "lexical_terminals": 34772,
+      "punctuation_terminals": 5138,
+      "empty_terminals": 2318,
+      "trees_with_id": 2848,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "4741ae98c16ee723a8025f2ca2ddcbdf24533b5313b090261f11e1b9686a95eb"
+    },
+    "data/PPCHF_1.0_2021/parsed-files/1527-bayart-penn-p.psd": {
+      "git_blob_sha": "338388689e99224137d9c70ee64f4332f17b4f36",
+      "sha256": "8a5309ccdaa39e130e23c5a1d17e8e5c1d5ba68c8e2645cc21f90471570d9122",
+      "trees": 3088,
+      "lexical_terminals": 57957,
+      "punctuation_terminals": 7823,
+      "empty_terminals": 4904,
+      "trees_with_id": 3060,
+      "tokens_under_other_markup": 0,
+      "observed_structure_labels": [
+        "IP-MAT",
+        "IP-SUB",
+        "NP-SBJ"
+      ],
+      "lexical_sequence_sha256": "d8e8c6b5f8f77c0958700d1bea33228f816bfd04dc1fa17517da96549126e470"
+    }
+  },
+  "scope": "按固定提交的文件指纹核验，完整解析28份MCVF 2.0和38份PPCHF 1.0的PSD。抽查共用的成分树标签。未逐树评估人工标注准确性。"
+}

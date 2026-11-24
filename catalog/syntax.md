@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共39个入口。资料状态与文件验收范围分别记录。
+共40个入口。资料状态与文件验收范围分别记录。
 
 <a id="r059"></a>
 
@@ -42,6 +42,7 @@ CoNLL-U格式的跨语言标注树库，适合依存关系、句法分布和标�
 | 包含子集 | [R199 Rhapsodie（法语口语句法与韵律树库）](../catalog/syntax.md#r199) | R199 → R059 | 限UD French Rhapsodie转换版作为UD发行集合成员。原项目音频及原标注另按原版使用。 | 说明核对，2026-11-20；UD项目页记录该树库自UD 2.2纳入发行。本次核对的是UD 2.19。 [来源1](https://universaldependencies.org/treebanks/fr_rhapsodie/) [来源2](https://github.com/UniversalDependencies/UD_French-Rhapsodie/tree/328d59578edb570e3f4992dc173bf575e68084a0) |
 | 包含子集 | [R200 SST（斯洛文尼亚语口语依存树库）](../catalog/syntax.md#r200) | R200 → R059 | UD发行集合中的斯洛文尼亚语SST树库。 | 说明核对，2026-11-21；UD项目公布SST独立树库页面和CoNLL-U发布。本次核对2.18与2.19两个固定版本。 [来源1](https://universaldependencies.org/treebanks/sl_sst/) [来源2](https://github.com/UniversalDependencies/UD_Slovenian-SST/tree/19c9e106e1704b9ad3a89b81cef40d9371d9e668) |
 | 包含子集 | [R201 IcePaHC（冰岛语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r201) | R201 → R059 | 限UD Icelandic-IcePaHC转换版作为UD发行集合成员。原始Penn树库的下载与许可见CLARIN。 | 说明核对，2026-11-22；UD官方列出IcePaHC的自动转换来源及发行信息。本次核对的是UD 2.19。 [来源1](https://universaldependencies.org/treebanks/is_icepahc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6) |
+| 包含子集 | [R203 KIParla Forest（意大利语会话依存树库）](../catalog/syntax.md#r203) | R203 → R059 | UD发行集合中的意大利语KIParla Forest树库。 | 说明核对，2026-11-24；UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。 [来源1](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html) [来源2](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599) |
 
 待核实关联：[R002 CHILDES（附childes-db接口）](../catalog/child-language.md#r002)、[R045 WALS](../catalog/crossling-cultural.md#r045)、[R046 Grambank](../catalog/crossling-cultural.md#r046)、[R062 CHILDES Treebank / Pearl–Sprouse（成分句法）](../catalog/syntax.md#r062)、[R194 Indiana Parsed Corpus of Historical High German（IPCHG，高地德语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r194)、[R195 BHSA（希伯来圣经形态句法语料库）](../catalog/syntax.md#r195)。仅保留原目录线索，未确认五类关系或具体文件可连接。
 
@@ -1158,4 +1159,47 @@ ETCBC在Biblia Hebraica Stuttgartensia文本上提供形态句法标注。2021�
 | 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
 | --- | --- | --- | --- | --- |
 | 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R200 → R059 | UD发行集合中的斯洛文尼亚语SST树库。 | 说明核对，2026-11-21；UD项目公布SST独立树库页面和CoNLL-U发布。本次核对2.18与2.19两个固定版本。 [来源1](https://universaldependencies.org/treebanks/sl_sst/) [来源2](https://github.com/UniversalDependencies/UD_Slovenian-SST/tree/19c9e106e1704b9ad3a89b81cef40d9371d9e668) |
+
+<a id="r203"></a>
+
+## KIParla Forest（意大利语会话依存树库）
+
+**R203** · 数据集 · 有数据发布说明
+
+UD 2.19含7段口语记录、2,481个句段、23,943个表层词元和24,704个句法词。语料取自KIParla既有录音和转写。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 意大利语口语。原KIParla的KIP模块6段和ParlaBO模块1段，含自由对话、答疑、半结构访谈和讲授。 |
+| 数据性质 | 人工UD依存标注的CoNLL-U，含会话和说话人字段、原转写词元编号KID、转写单元边界及互动关系标签；语料与标注 |
+| 获取方式 | 公开数据入口：公开下载固定版的训练、开发、测试CoNLL-U。可通过会话号与KID回查原KIParla公开转写表。 |
+| 许可 | 树库许可证为CC BY-NC-SA 4.0，适用署名、非商业及相同方式共享条款。引用原KIParla资料时注明相应模块。 |
+| 使用边界 | 原KIParla和树库共享口语材料。UD三个分集按会话划分，开发集与测试集有一个共同的说话人编号。原转写对照中58个树库表层词元的编号未定位，另有423个编号对应但词形字符串有差异。语体覆盖限实际抽取的七段。做说话人独立评估或比较会话类型时按来源分组。 |
+| 标签 | 意大利语、口语、会话、句法、依存树库、修复、反馈语、跨话轮、UD |
+| 平台 | project_website, github |
+| 核对依据 | 作者仓库说明；2026-11-24 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 完整读取UD三个分集及原KIParla七份转写表。23,943个表层词元中23,885个能按会话和KID定位。另核对154条Coconstruct与243条Backchannel，目标词均可定位。词形差异、分集和词元匹配结果见data/kiparlaforest-file-check-2026-11-24.json。逐句标注准确性及音频待查。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html)
+
+补充及核对来源：
+
+- [来源 1](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599)
+- [来源 2](https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/LICENSE.txt)
+- [来源 3](https://kiparla.it/)
+- [来源 4](https://github.com/KIParla/KIP/tree/1f9cb537036784f19335b57e14b44a799d7040fa)
+- [来源 5](https://github.com/KIParla/ParlaBO/tree/aca3a2963bbd403f100f9f0d293e040464f49eca)
+- [来源 6](https://aclanthology.org/2025.depling-1.5/)
+- [来源 7](https://aclanthology.org/2026.udw-1.4/)
+- [来源 8](https://github.com/leo11wu/open-language-resources/blob/main/data/kiparlaforest-file-check-2026-11-24.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
+
+资源关系（有依据）：
+
+| 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
+| --- | --- | --- | --- | --- |
+| 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R203 → R059 | UD发行集合中的意大利语KIParla Forest树库。 | 说明核对，2026-11-24；UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。 [来源1](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html) [来源2](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599) |
 

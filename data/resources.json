@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.23",
-  "updated_on": "2026-11-23",
+  "catalog_version": "2.5.24",
+  "updated_on": "2026-11-24",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 202,
+  "resource_count": 203,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -197,6 +197,11 @@
           "resource_id": "R202",
           "use_for": "依据共享的主句、从句和主语成分标注，按日期与韵文或散文分组比较历史法语词序。",
           "check_before_use": "按文本和底本分组，区别主从句与显性主语。合并MCVF 2.0和PPCHF 1.0时只计一次Cassidorus。Pseudo-Turpin两个选段在同一底本中相邻。"
+        },
+        {
+          "resource_id": "R203",
+          "use_for": "研究真实会话的句内依存、修复与跨话轮结构。用Coconstruct和Backchannel查目标词，借原转写追踪话轮及重叠。",
+          "check_before_use": "按会话及说话人分组比较。区分表层词元、句法词和跨句段的互动关系。开发集与测试集有一个共同的说话人编号。"
         }
       ]
     },
@@ -13235,6 +13240,178 @@
           }
         ]
       }
+    },
+    {
+      "id": "R203",
+      "name": "KIParla Forest（意大利语会话依存树库）",
+      "category": "syntax",
+      "entry_type": "dataset",
+      "language_scope": "意大利语口语。原KIParla的KIP模块6段和ParlaBO模块1段，含自由对话、答疑、半结构访谈和讲授。",
+      "language_codes": [
+        "it"
+      ],
+      "data_type": "人工UD依存标注的CoNLL-U，含会话和说话人字段、原转写词元编号KID、转写单元边界及互动关系标签",
+      "description": "UD 2.19含7段口语记录、2,481个句段、23,943个表层词元和24,704个句法词。语料取自KIParla既有录音和转写。",
+      "access_mode": "open_data",
+      "access_notes": "公开下载固定版的训练、开发、测试CoNLL-U。可通过会话号与KID回查原KIParla公开转写表。",
+      "license_note": "树库许可证为CC BY-NC-SA 4.0，适用署名、非商业及相同方式共享条款。引用原KIParla资料时注明相应模块。",
+      "limitations": "原KIParla和树库共享口语材料。UD三个分集按会话划分，开发集与测试集有一个共同的说话人编号。原转写对照中58个树库表层词元的编号未定位，另有423个编号对应但词形字符串有差异。语体覆盖限实际抽取的七段。做说话人独立评估或比较会话类型时按来源分组。",
+      "source_url": "https://universaldependencies.org/treebanks/it_kiparlaforest/index.html",
+      "additional_urls": [
+        "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599",
+        "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/LICENSE.txt",
+        "https://kiparla.it/",
+        "https://github.com/KIParla/KIP/tree/1f9cb537036784f19335b57e14b44a799d7040fa",
+        "https://github.com/KIParla/ParlaBO/tree/aca3a2963bbd403f100f9f0d293e040464f49eca",
+        "https://aclanthology.org/2025.depling-1.5/",
+        "https://aclanthology.org/2026.udw-1.4/",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/kiparlaforest-file-check-2026-11-24.json"
+      ],
+      "tags": [
+        "意大利语",
+        "口语",
+        "会话",
+        "句法",
+        "依存树库",
+        "修复",
+        "反馈语",
+        "跨话轮",
+        "UD"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-11-24",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://universaldependencies.org/treebanks/it_kiparlaforest/index.html",
+          "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599",
+          "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/LICENSE.txt",
+          "https://aclanthology.org/2025.depling-1.5/",
+          "https://aclanthology.org/2026.udw-1.4/",
+          "https://github.com/KIParla/KIP/tree/1f9cb537036784f19335b57e14b44a799d7040fa",
+          "https://github.com/KIParla/ParlaBO/tree/aca3a2963bbd403f100f9f0d293e040464f49eca"
+        ],
+        "note": "完整读取UD三个分集及原KIParla七份转写表。23,943个表层词元中23,885个能按会话和KID定位。另核对154条Coconstruct与243条Backchannel，目标词均可定位。词形差异、分集和词元匹配结果见data/kiparlaforest-file-check-2026-11-24.json。逐句标注准确性及音频待查。",
+        "file_checks": [
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-train.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "3d2a5422c36973d66fbdfdb248efbcfe4f78f556",
+            "sha256": "518d6411d4038fe03f5bd85b2b4f010fc6d1cf21002c8816825e4e76095b8f38",
+            "checked_on": "2026-11-24",
+            "result": "完整解析训练集，含2个会话文件、1,211个句段和12,698个表层词元。核对基本依存树、说话人字段与源转写引用。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-dev.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "f65f02beb60edcdd2a22da0c957b04155e980c54",
+            "sha256": "a39a3c50ea98b52b513ca786bd5d7c1b78cdaebd5784b6c009572200410f5c36",
+            "checked_on": "2026-11-24",
+            "result": "完整解析开发集，含1个会话文件、141个句段和1,312个表层词元。核对基本依存树、说话人字段与源转写引用。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-test.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "c91b798bab5a13832870bada717034c92f3f7f6f",
+            "sha256": "304eca5c2e1b731ef2039ee6354534132cd658b93c1a71f774a8e3e518e60bfc",
+            "checked_on": "2026-11-24",
+            "result": "完整解析测试集，含4个会话文件、1,129个句段和9,933个表层词元。核对基本依存树、说话人字段与源转写引用。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1003.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "d30d62a44e451b6e05e0e014e52f2acfe981a821",
+            "sha256": "892c3faba7967b7dbcf26f7771d86e5918eaece69a112a14b4d211b3bd69ac71",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块BOA1003转写表的410行。树库405个表层词元中，404个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1008.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "40af7006435363142c522228f296f763c98b566a",
+            "sha256": "15f5ecf07223a5b5649242f895d804b5501b102f05eb919bb9bec1eac5f6a320",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块BOA1008转写表的402行。树库392个表层词元中，392个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1009.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "f7a063dde163af015c877638a8c2e5fe41afcc7d",
+            "sha256": "022fa4064c74068f02bee81faf9215b4f8f0fbe1594b3a95186d38eb6f0933a0",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块BOA1009转写表的1,327行。树库1,312个表层词元中，1,310个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA3017.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "96e71823f4c0c2421b81f6c71e8b3c3622af5638",
+            "sha256": "75a6c5b10e855dfc7b8ae040129e7470ab783675af68ee871d87bf8632dcec2b",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块BOA3017转写表的4,921行。树库4,479个表层词元中，4,471个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOD2018.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "84df1a8e57f8dd75fcd99b32d796ce114cf9696d",
+            "sha256": "591a5290ed23d5ff9eea28853d4ee8d963936325a4fd6ec431184031c88524ce",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块BOD2018转写表的4,665行。树库4,657个表层词元中，4,657个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/ParlaBO/aca3a2963bbd403f100f9f0d293e040464f49eca/tsv/PBB004.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "32b1712dd17e1445e8eb070d7cae91e59148d918",
+            "sha256": "6e3e9da0228108cf7c5ebe9db7ecc1205a5a006c981f447d099d302a1f810069",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla ParlaBO模块PBB004转写表的6,117行。树库5,888个表层词元中，5,880个能按会话号与KID定位。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/TOD1005bis.vert.tsv",
+            "read_scope": "complete_delimited_table",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "d90b569deb809f2e35647a70d6459d3300305ca4",
+            "sha256": "27a197c083e173ce0928744bbb484533e40243a7b7bf50cf6e498495d787a54c",
+            "checked_on": "2026-11-24",
+            "result": "完整读取原KIParla KIP模块TOD1005bis转写表的6,973行。树库6,810个表层词元中，6,771个能按会话号与KID定位。"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "subset_of",
+          "target_id": "R059",
+          "direction": "source_to_target",
+          "scope": "UD发行集合中的意大利语KIParla Forest树库。",
+          "evidence": {
+            "basis": "documentation",
+            "checked_on": "2026-11-24",
+            "summary": "UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。",
+            "urls": [
+              "https://universaldependencies.org/treebanks/it_kiparlaforest/index.html",
+              "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

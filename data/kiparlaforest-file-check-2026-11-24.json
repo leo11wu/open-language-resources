@@ -1,0 +1,277 @@
+{
+  "resource_id": "R203",
+  "checked_on": "2026-11-24",
+  "project_url": "https://universaldependencies.org/treebanks/it_kiparlaforest/index.html",
+  "original_corpus_project_url": "https://kiparla.it/",
+  "project_paper_url": "https://aclanthology.org/2025.depling-1.5/",
+  "interactional_annotation_paper_url": "https://aclanthology.org/2026.udw-1.4/",
+  "ud": {
+    "version": "r2.19",
+    "tree_url": "https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599",
+    "commit": "5ec004b52d531b8860afee03345bf73fdbf48599",
+    "license_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/LICENSE.txt",
+    "license": "CC BY-NC-SA 4.0",
+    "download_url": "https://codeload.github.com/UniversalDependencies/UD_Italian-KIParlaForest/tar.gz/5ec004b52d531b8860afee03345bf73fdbf48599",
+    "tarball_sha256": "fec11620b38584d1a7b3b5a476677948be41a5720c3ca37172efa903c7c6925c",
+    "utterances": 2481,
+    "surface_tokens": 23943,
+    "syntactic_words": 24704,
+    "multiword_headers": 757,
+    "empty_nodes": 0,
+    "basic_graph_issues": 0,
+    "source_documents": 7,
+    "document_metadata": {
+      "BOA1009": {
+        "split": "dev",
+        "genre": "conversation",
+        "context": "professional",
+        "number_of_participants": "dialogic",
+        "setting": "face-to-face"
+      },
+      "BOA3017": {
+        "split": "test",
+        "genre": "conversation",
+        "context": "private",
+        "number_of_participants": "multi-party",
+        "setting": "face-to-face"
+      },
+      "BOD2018": {
+        "split": "test",
+        "genre": "interview",
+        "context": "private",
+        "number_of_participants": "dialogic",
+        "setting": "face-to-face"
+      },
+      "BOA1003": {
+        "split": "test",
+        "genre": "conversation",
+        "context": "professional",
+        "number_of_participants": "dialogic",
+        "setting": "face-to-face"
+      },
+      "BOA1008": {
+        "split": "test",
+        "genre": "conversation",
+        "context": "professional",
+        "number_of_participants": "dialogic",
+        "setting": "face-to-face"
+      },
+      "PBB004": {
+        "split": "train",
+        "genre": "interview",
+        "context": "private",
+        "number_of_participants": "multi-party",
+        "setting": "face-to-face"
+      },
+      "TOD1005bis": {
+        "split": "train",
+        "genre": "lecture",
+        "context": "professional",
+        "number_of_participants": "monologic",
+        "setting": "face-to-face"
+      }
+    },
+    "speaker_ids_observed": 14,
+    "speaker_ids_in_multiple_splits": {
+      "BO026": [
+        "dev",
+        "test"
+      ]
+    },
+    "interactional_annotations": {
+      "Coconstruct": {
+        "references": 154,
+        "target_found": 154,
+        "same_document_targets": 154,
+        "targets_with_both_speaker_ids": 150,
+        "different_speaker_ids": 120
+      },
+      "Backchannel": {
+        "references": 243,
+        "target_found": 243,
+        "same_document_targets": 243,
+        "targets_with_both_speaker_ids": 242,
+        "different_speaker_ids": 239
+      }
+    },
+    "splits": {
+      "dev": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-dev.conllu",
+        "git_blob_sha": "f65f02beb60edcdd2a22da0c957b04155e980c54",
+        "sha256": "a39a3c50ea98b52b513ca786bd5d7c1b78cdaebd5784b6c009572200410f5c36",
+        "documents": 1,
+        "utterances": 141,
+        "syntactic_words": 1388,
+        "multiword_headers": 76,
+        "empty_nodes": 0,
+        "basic_graph_issues": 0,
+        "surface_tokens": 1312,
+        "discourse:filler": 16,
+        "reparandum": 25,
+        "Coconstruct": 8,
+        "Backchannel": 26
+      },
+      "test": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-test.conllu",
+        "git_blob_sha": "c91b798bab5a13832870bada717034c92f3f7f6f",
+        "sha256": "304eca5c2e1b731ef2039ee6354534132cd658b93c1a71f774a8e3e518e60bfc",
+        "documents": 4,
+        "utterances": 1129,
+        "syntactic_words": 10169,
+        "multiword_headers": 235,
+        "empty_nodes": 0,
+        "basic_graph_issues": 0,
+        "surface_tokens": 9933,
+        "reparandum": 200,
+        "Backchannel": 123,
+        "Coconstruct": 73,
+        "discourse:filler": 82
+      },
+      "train": {
+        "file_url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Italian-KIParlaForest/5ec004b52d531b8860afee03345bf73fdbf48599/it_kiparlaforest-ud-train.conllu",
+        "git_blob_sha": "3d2a5422c36973d66fbdfdb248efbcfe4f78f556",
+        "sha256": "518d6411d4038fe03f5bd85b2b4f010fc6d1cf21002c8816825e4e76095b8f38",
+        "documents": 2,
+        "utterances": 1211,
+        "syntactic_words": 13147,
+        "multiword_headers": 446,
+        "empty_nodes": 0,
+        "basic_graph_issues": 0,
+        "surface_tokens": 12698,
+        "Coconstruct": 73,
+        "Backchannel": 94,
+        "reparandum": 307,
+        "discourse:filler": 136,
+        "utterances_without_resolved_speaker_id": 27
+      }
+    }
+  },
+  "provenance": {
+    "procedure": "用document_id匹配源会话。CoNLL-U读取多词词元表层行和各自覆盖范围之外的词行，排除空节点。把这些行的KID同一会话原转写TSV的token_id逐个精确匹配，并比较表层form原字符串。",
+    "source_transcripts": {
+      "BOA1003": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/BOA1003.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1003.vert.tsv",
+        "git_blob_sha": "d30d62a44e451b6e05e0e014e52f2acfe981a821",
+        "sha256": "892c3faba7967b7dbcf26f7771d86e5918eaece69a112a14b4d211b3bd69ac71",
+        "source_table_rows": 410
+      },
+      "BOA1008": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/BOA1008.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1008.vert.tsv",
+        "git_blob_sha": "40af7006435363142c522228f296f763c98b566a",
+        "sha256": "15f5ecf07223a5b5649242f895d804b5501b102f05eb919bb9bec1eac5f6a320",
+        "source_table_rows": 402
+      },
+      "BOA1009": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/BOA1009.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA1009.vert.tsv",
+        "git_blob_sha": "f7a063dde163af015c877638a8c2e5fe41afcc7d",
+        "sha256": "022fa4064c74068f02bee81faf9215b4f8f0fbe1594b3a95186d38eb6f0933a0",
+        "source_table_rows": 1327
+      },
+      "BOA3017": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/BOA3017.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOA3017.vert.tsv",
+        "git_blob_sha": "96e71823f4c0c2421b81f6c71e8b3c3622af5638",
+        "sha256": "75a6c5b10e855dfc7b8ae040129e7470ab783675af68ee871d87bf8632dcec2b",
+        "source_table_rows": 4921
+      },
+      "BOD2018": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/BOD2018.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/BOD2018.vert.tsv",
+        "git_blob_sha": "84df1a8e57f8dd75fcd99b32d796ce114cf9696d",
+        "sha256": "591a5290ed23d5ff9eea28853d4ee8d963936325a4fd6ec431184031c88524ce",
+        "source_table_rows": 4665
+      },
+      "TOD1005bis": {
+        "module": "KIP",
+        "commit": "1f9cb537036784f19335b57e14b44a799d7040fa",
+        "path": "tsv/TOD1005bis.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/KIP/1f9cb537036784f19335b57e14b44a799d7040fa/tsv/TOD1005bis.vert.tsv",
+        "git_blob_sha": "d90b569deb809f2e35647a70d6459d3300305ca4",
+        "sha256": "27a197c083e173ce0928744bbb484533e40243a7b7bf50cf6e498495d787a54c",
+        "source_table_rows": 6973
+      },
+      "PBB004": {
+        "module": "ParlaBO",
+        "commit": "aca3a2963bbd403f100f9f0d293e040464f49eca",
+        "path": "tsv/PBB004.vert.tsv",
+        "file_url": "https://raw.githubusercontent.com/KIParla/ParlaBO/aca3a2963bbd403f100f9f0d293e040464f49eca/tsv/PBB004.vert.tsv",
+        "git_blob_sha": "32b1712dd17e1445e8eb070d7cae91e59148d918",
+        "sha256": "6e3e9da0228108cf7c5ebe9db7ecc1205a5a006c981f447d099d302a1f810069",
+        "source_table_rows": 6117
+      }
+    },
+    "match_counts_by_document": {
+      "BOA1009": {
+        "surface_rows": 1312,
+        "matched_by_id": 1310,
+        "matched_same_form": 1294,
+        "matched_id_different_form": 16,
+        "repeated_surface_kid": 1,
+        "kid_not_in_source": 2
+      },
+      "BOA3017": {
+        "surface_rows": 4479,
+        "matched_by_id": 4471,
+        "matched_same_form": 4375,
+        "matched_id_different_form": 96,
+        "kid_not_in_source": 8
+      },
+      "BOD2018": {
+        "surface_rows": 4657,
+        "matched_by_id": 4657,
+        "matched_same_form": 4609,
+        "matched_id_different_form": 48
+      },
+      "BOA1003": {
+        "surface_rows": 405,
+        "matched_by_id": 404,
+        "matched_same_form": 398,
+        "matched_id_different_form": 6,
+        "kid_not_in_source": 1
+      },
+      "BOA1008": {
+        "surface_rows": 392,
+        "matched_by_id": 392,
+        "matched_same_form": 392
+      },
+      "PBB004": {
+        "surface_rows": 5888,
+        "matched_by_id": 5880,
+        "matched_same_form": 5838,
+        "matched_id_different_form": 42,
+        "kid_not_in_source": 8,
+        "repeated_surface_kid": 5
+      },
+      "TOD1005bis": {
+        "surface_rows": 6810,
+        "matched_by_id": 6771,
+        "matched_same_form": 6556,
+        "matched_id_different_form": 215,
+        "kid_not_in_source": 39
+      }
+    },
+    "match_counts": {
+      "surface_rows": 23943,
+      "matched_by_id": 23885,
+      "matched_same_form": 23462,
+      "matched_id_different_form": 423,
+      "repeated_surface_kid": 6,
+      "kid_not_in_source": 58
+    },
+    "note": "不同转写单位可以合并或切分为UD句段。键用于回查同源转写。按字面比较词形时包括拼写、符号和编辑差异。音频与人工标注准确性需另检。"
+  },
+  "scope": "固定发布的三个CoNLL-U分集及相应七份公开垂直转写表均按文件指纹核验完整读取。核对会话、词元、基本依存图和部分互动字段关系。未比对完整原KIParla语料中的其他会话。"
+}

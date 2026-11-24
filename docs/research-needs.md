@@ -44,6 +44,7 @@
 | [R200 SST（斯洛文尼亚语口语依存树库）](../catalog/syntax.md#r200) | 固定同一批弧的两端，比较删去被替换项与填充音后，哪些依存关系的词位距离变短。文件内事件元数据支持区分私人语境和议会会议。 | 统一标点、分词及修复片段的删除口径。按事件分组并保留相同的弧作分母。议会子集实查6个事件，组间结果需考虑来源与语体构成。 | 已完整检查选定文件；全库未验收 |
 | [R201 IcePaHC（冰岛语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r201) | 从Penn式主从句与主语标注提取冰岛语词序，按年代和可比体裁统计。UD的源树编号可辅助核对转换结果。 | 区分显性主语和空位。选定底本与拼写口径，按文本分组。跨格式先看X_ID与X_IDs，因为多个原树可合为一个UD句段。 | 已完整检查选定文件；全库未验收 |
 | [R202 MCVF + PPCHF（历史法语树库）](../catalog/diachronic-parallel-syntax.md#r202) | 依据共享的主句、从句和主语成分标注，按日期与韵文或散文分组比较历史法语词序。 | 按文本和底本分组，区别主从句与显性主语。合并MCVF 2.0和PPCHF 1.0时只计一次Cassidorus。Pseudo-Turpin两个选段在同一底本中相邻。 | 已完整检查选定文件；全库未验收 |
+| [R203 KIParla Forest（意大利语会话依存树库）](../catalog/syntax.md#r203) | 研究真实会话的句内依存、修复与跨话轮结构。用Coconstruct和Backchannel查目标词，借原转写追踪话轮及重叠。 | 按会话及说话人分组比较。区分表层词元、句法词和跨句段的互动关系。开发集与测试集有一个共同的说话人编号。 | 已完整检查选定文件；全库未验收 |
 
 ```sh
 python3 scripts/query.py --need structural-distribution
@@ -136,7 +137,7 @@ python3 scripts/query.py --need diachronic-mechanisms
 | 派生自（`derived_from`） | 4 |
 | 同一批被试（`same_participants`） | 0 |
 | 同一套材料（`same_materials`） | 1 |
-| 子集（`subset_of`） | 4 |
+| 子集（`subset_of`） | 5 |
 | 已验证可连接（`verified_join`） | 0 |
 
 0表示尚未记录有充分依据的关系，不表示已证明不存在。“已验证可连接”必须另外记录两个文件的版本、完整文件哈希、连接键、匹配诊断和实际检查报告；仅共享词形、语言标识或提示词不能满足这个条件。定义与维护方法见[字段说明](data-dictionary.md#资源关系)。

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-11-24",
-  "catalog_version": "2.5.24",
+  "generated_on": "2026-11-25",
+  "catalog_version": "2.5.25",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 203,
+    "main_resource_count": 204,
     "main_by_check_state": {
       "documentation_only": 98,
       "file_preview": 2,
-      "selected_file_checked": 90,
+      "selected_file_checked": 91,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 97,
+    "main_with_recorded_file_reads": 98,
     "main_without_recorded_file_reads": 106,
     "osf_associated_main_count": 74,
     "remaining_candidate_count": 11,
@@ -7136,6 +7136,52 @@
           "sha256": "27a197c083e173ce0928744bbb484533e40243a7b7bf50cf6e498495d787a54c",
           "checked_on": "2026-11-24",
           "result": "完整读取原KIParla KIP模块TOD1005bis转写表的6,973行。树库6,810个表层词元中，6,771个能按会话号与KID定位。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R204",
+      "name": "PDTSC 2.0（捷克语自发对话依存树库）",
+      "category": "syntax",
+      "source_url": "https://ufal.mff.cuni.cz/pdtsc2.0",
+      "platforms": [
+        "project_website",
+        "institutional_repository"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+          "read_scope": "archive_selected_members",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "2dbd3f520b16fd8c1f790709c4aa0f43310a3bd7c0d41571d18fd57b131e33e1",
+          "checked_on": "2026-11-25",
+          "result": "下列SHA-256对应包内成员pdtsc_146.ogg。完整解码此Ogg成员（2,071秒，双声道）。同批也完整解码了pdtsc_016.ogg。"
+        },
+        {
+          "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+          "read_scope": "archive_selected_members",
+          "file_role": "corpus_derived_data",
+          "sha256": "d44d013747b9b1cd3f432bcf7cad51b8183dd2ab1446de320d4cc69e5cdf5650",
+          "checked_on": "2026-11-25",
+          "result": "下列SHA-256对应包内成员ak_146.00.t.gz。核对t到a的217条词汇节点引用，并经a、m、w、z定位到pdtsc_146.ogg的2.60–2.89秒。两份录音样本的4,295条w→z引用均可定位到时标。"
+        },
+        {
+          "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+          "read_scope": "archive_selected_members",
+          "file_role": "corpus_derived_data",
+          "sha256": "1f52dcf66da29a27d82ccf0baa72bb4fd4db26babf09fccbd69d5db255d85436",
+          "checked_on": "2026-11-25",
+          "result": "下列SHA-256对应包内成员pdtsc_023.wdata.gz。配对解析官方列出的7份w/z文件，均存在失效引用，合计32,225/36,919条找不到z层目标ID。此成员有4,633/4,637条失效引用。"
         }
       ],
       "osf_audit": null,

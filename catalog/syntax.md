@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共40个入口。资料状态与文件验收范围分别记录。
+共41个入口。资料状态与文件验收范围分别记录。
 
 <a id="r059"></a>
 
@@ -1202,4 +1202,41 @@ UD 2.19含7段口语记录、2,481个句段、23,943个表层词元和24,704个�
 | 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
 | --- | --- | --- | --- | --- |
 | 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R203 → R059 | UD发行集合中的意大利语KIParla Forest树库。 | 说明核对，2026-11-24；UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。 [来源1](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html) [来源2](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599) |
+
+<a id="r204"></a>
+
+## PDTSC 2.0（捷克语自发对话依存树库）
+
+**R204** · 数据集 · 有数据发布说明
+
+发布版报告742,316词元、73,835句和7,324分钟录音。对整理后的文本自动做表层依存分析；人工深层标注包括语义角色、论元结构和共指。保留原转写的口误和非话语事件。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 捷克语口语。Malach口述访谈和Companions的照片回忆对话，后者由人工远程操控的虚拟头像提问。 |
+| 数据性质 | 原始Ogg音频、带时标的自动识别、人工逐词转写、人工整理文本、自动表层依存、人工深层句法语义标注。文本层为PML XML。；语料与标注 |
+| 获取方式 | 公开数据入口：LINDAT/CLARIAH-CZ提供原始ZIP公开下载，实测支持匿名HTTP分段读取。固定发布以Handle 11234/1-3189定位。包内附PML格式说明及配价词典PDT-Vallex 4.0。 |
+| 许可 | 项目及发布记录标为CC BY-NC-SA 4.0，适用署名、非商业及相同方式共享条款。 |
+| 使用边界 | 表层依存的分析单位来自人工整理和断句的m层。研究口误或修复时须回查w层，中间可能有删除、改写和增补。官方列出的7份转写实查均有w→z目标ID无法定位，做时标分析前核对引用与覆盖率。两类录制任务的体裁和说话方式不同。PDT-C及其UD Czech-PDTC转换继承PDTSC口语材料，重复文本只计一次。 |
+| 标签 | 捷克语、口语、会话、句法、依存树库、音频对齐、共指、论元结构、修复 |
+| 平台 | project_website, institutional_repository |
+| 核对依据 | 作者仓库说明；2026-11-25 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 匿名分段读取原ZIP，校验37个选定成员并完整解码两份音频。实查一条深层句法→表层→转写→音频时标的完整链，逐一核对官方列出的7份断链文档。成员、引用计数及定位示例见data/pdtsc2-file-check-2026-11-25.json。全包和全库标注准确性待查。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://ufal.mff.cuni.cz/pdtsc2.0)
+
+补充及核对来源：
+
+- [来源 1](https://ufal.mff.cuni.cz/pdtsc2.0/data)
+- [来源 2](https://ufal.mff.cuni.cz/pdtsc2.0/licence)
+- [来源 3](https://hdl.handle.net/11234/1-3189)
+- [来源 4](https://lindat.mff.cuni.cz/repository/items/f5b8e35c-60cc-4faf-8a5f-e865fb3c67f8)
+- [来源 5](https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download)
+- [来源 6](https://ufal.mff.cuni.cz/pdt-c2.0/data)
+- [来源 7](https://universaldependencies.org/treebanks/cs_pdtc/index.html)
+- [来源 8](https://github.com/leo11wu/open-language-resources/blob/main/data/pdtsc2-file-check-2026-11-25.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
 

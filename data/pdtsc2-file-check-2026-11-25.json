@@ -1,0 +1,513 @@
+{
+  "resource_id": "R204",
+  "resource": "Prague Dependency Treebank of Spoken Czech 2.0",
+  "checked_on": "2026-11-25",
+  "source_urls": {
+    "release": "https://ufal.mff.cuni.cz/pdtsc2.0",
+    "data": "https://ufal.mff.cuni.cz/pdtsc2.0/data",
+    "licence": "https://ufal.mff.cuni.cz/pdtsc2.0/licence",
+    "persistent_id": "https://hdl.handle.net/11234/1-3189",
+    "lindat_item": "https://lindat.mff.cuni.cz/repository/items/f5b8e35c-60cc-4faf-8a5f-e865fb3c67f8",
+    "pdt_c_2_data": "https://ufal.mff.cuni.cz/pdt-c2.0/data",
+    "ud_czech_pdtc": "https://universaldependencies.org/treebanks/cs_pdtc/index.html"
+  },
+  "release_metadata": {
+    "released": 2017,
+    "tokens": 742316,
+    "sentences": 73835,
+    "audio_minutes": 7324,
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "annotation": {
+    "audio": "Ogg Vorbis",
+    "z": "带时间戳的自动语音识别",
+    "w": "人工逐词转写，保留失误及非话语事件",
+    "m": "人工整理与断句，自动词形和词元标注",
+    "a": "对整理后文本执行自动表层依存分析",
+    "t": "人工深层句法语义标注，含语义角色、论元结构及共指"
+  },
+  "sample_provenance": {
+    "original": "Malach捷克语访谈及Companions照片回忆对话。后者的头像由另一房间的人操控。",
+    "derived": "PDT-C重用PDTSC口语材料，含重新标注的形态和其他格式。UD Czech-PDTC经PDT-C 2.0继承这批口语材料。以共享文本来源处理，标注对应关系另行核对。"
+  },
+  "scope": "读取完整ZIP中央目录，匿名分段下载抽中的成员并核对CRC与SHA-256。解析所取gzip PML文件，完整解码两份音频。核对两份转写与ASR的ID、时标范围，追踪一条完整深层标注链，并检查官网列明的七份断链文档。未下载整包、复听录音或验收全库标注。",
+  "conventions": [
+    "引用数按出现次数计，允许重复目标。w到z连接以声明的目标文件中的token ID核对；ID存在只说明可查表，不能证明音频和词语对齐正确。",
+    "a到m节点数针对所抽的a分片；多份a/t分片可指向同一m文件。多套文件不能直接当独立录音计数。",
+    "时间范围允许文件四舍五入的0.01秒误差。发布时间和规模照录发布记录，音频总时长未复算。"
+  ],
+  "archive": {
+    "filename": "PDTSC-2.0.zip",
+    "download_url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+    "archive_size_bytes": 1968476336,
+    "etag": "\"1e0e032c4ecfbc7b2954a9eda27af395\"",
+    "http_status_for_member_ranges": 206,
+    "anonymous_range_requests": true,
+    "zip_central_directory_entries_including_directories": 4006,
+    "data_members_by_extension": {
+      ".a.gz": 1553,
+      ".mdata.gz": 408,
+      ".ogg": 148,
+      ".t.gz": 1553,
+      ".wdata.gz": 148,
+      ".xml": 5,
+      ".zdata.gz": 148
+    },
+    "selected_members": {
+      "ak_046.01.a.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_046.01.a.gz",
+        "size_bytes": 4576,
+        "crc32": "3441d9aa",
+        "sha256": "1c613d951753606ca38cb45dc1b7cea780f6fbe7b8b0a7a4089b227c0e3510d4"
+      },
+      "ak_046.01.t.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_046.01.t.gz",
+        "size_bytes": 9012,
+        "crc32": "0eac0c6d",
+        "sha256": "b9cab94aac26ee2befbb2745f11c805d3bbb62b48939c6cc549e5646ebb0c2d7"
+      },
+      "ak_145.00.a.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_145.00.a.gz",
+        "size_bytes": 4845,
+        "crc32": "ef80e34b",
+        "sha256": "df0e3cffc718220209c95d4ee5259b5d3ef6781c2e0b70d17e68a245c7bfb1ec"
+      },
+      "ak_145.00.t.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_145.00.t.gz",
+        "size_bytes": 9106,
+        "crc32": "3110b265",
+        "sha256": "056a6b406f494047ff9ebd70511f23be30665f3edee43e5f882be2ef233c1329"
+      },
+      "ak_146.00.a.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_146.00.a.gz",
+        "size_bytes": 4894,
+        "crc32": "377320dd",
+        "sha256": "606077cf56d17a5673426b992ca31835dd04ee74c97fe3484c9b85447cb8026d"
+      },
+      "ak_146.00.t.gz": {
+        "zip_path": "PDTSC-2.0/data/ak_146.00.t.gz",
+        "size_bytes": 9257,
+        "crc32": "e7f55cb9",
+        "sha256": "d44d013747b9b1cd3f432bcf7cad51b8183dd2ab1446de320d4cc69e5cdf5650"
+      },
+      "data.html": {
+        "zip_path": "PDTSC-2.0/data.html",
+        "size_bytes": 10253,
+        "crc32": "ef33cfc7",
+        "sha256": "e740a5f3afa3c88a8a7791b9fdd05630fbaacbf3e4711e8f49bb0959a76d0605"
+      },
+      "hs_002.00.a.gz": {
+        "zip_path": "PDTSC-2.0/data/hs_002.00.a.gz",
+        "size_bytes": 8732,
+        "crc32": "85955858",
+        "sha256": "b42dd40169e066224be3c3acc2d72ccee6ef398b578dbe4984d45355544d9d02"
+      },
+      "hs_002.00.t.gz": {
+        "zip_path": "PDTSC-2.0/data/hs_002.00.t.gz",
+        "size_bytes": 16517,
+        "crc32": "fb104688",
+        "sha256": "41a0de4f109c0488b162932951d4be394bec07b8e7d83d193a88eb6f73fb10a2"
+      },
+      "index.html": {
+        "zip_path": "PDTSC-2.0/index.html",
+        "size_bytes": 10091,
+        "crc32": "00f90e61",
+        "sha256": "74cfe96c7aab6e1c381f102d6cde0bae2b0d1915deecde4c6e8717441836dfba"
+      },
+      "licence.html": {
+        "zip_path": "PDTSC-2.0/licence.html",
+        "size_bytes": 5628,
+        "crc32": "eae0178d",
+        "sha256": "fb80c3e10c7dd85a0bfea5ef62b9e9304efdb0b7ca40357e9bfd3fb8b4502b65"
+      },
+      "ml_029.00.a.gz": {
+        "zip_path": "PDTSC-2.0/data/ml_029.00.a.gz",
+        "size_bytes": 4858,
+        "crc32": "33cb23f6",
+        "sha256": "8faec5307f161c0f67bb011471c2c6b06d1f42915484575d3598794aa969229b"
+      },
+      "ml_029.00.t.gz": {
+        "zip_path": "PDTSC-2.0/data/ml_029.00.t.gz",
+        "size_bytes": 9544,
+        "crc32": "d7aa40c7",
+        "sha256": "22ceaa9eff2b01049ee744271954412157f42aa211f629edbba218dd4f193ff6"
+      },
+      "pdtsc_016.ogg": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_016.ogg",
+        "size_bytes": 3042520,
+        "crc32": "38d3ab96",
+        "sha256": "2c69c788f077c369aab075a01cd796439456d4b25a250c0328db96d4516759e1"
+      },
+      "pdtsc_016.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_016.wdata.gz",
+        "size_bytes": 16798,
+        "crc32": "4ad670a8",
+        "sha256": "d1485de4edeaf5cae9db5c460751b1ec2d35e7095121f30f9aa1f40c88179387"
+      },
+      "pdtsc_016.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_016.zdata.gz",
+        "size_bytes": 20113,
+        "crc32": "8dd48af0",
+        "sha256": "616779debdd2d821673a2b6be94f91fa570120ddce31b29f99eacfaa555516dd"
+      },
+      "pdtsc_016_1.mdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_016_1.mdata.gz",
+        "size_bytes": 12568,
+        "crc32": "c6a5b2b4",
+        "sha256": "77f2c89a4ba432431e59d2eba6340885a58f75301d52c69b9c99a7fcff91035d"
+      },
+      "pdtsc_016_2.mdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_016_2.mdata.gz",
+        "size_bytes": 12693,
+        "crc32": "f70df28c",
+        "sha256": "bf05aa90b712042ca1ca327809f94aaaaba6cf92c8313db664c4441f9f5d00c8"
+      },
+      "pdtsc_023.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_023.wdata.gz",
+        "size_bytes": 72723,
+        "crc32": "ef2df06b",
+        "sha256": "1f52dcf66da29a27d82ccf0baa72bb4fd4db26babf09fccbd69d5db255d85436"
+      },
+      "pdtsc_023.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_023.zdata.gz",
+        "size_bytes": 65762,
+        "crc32": "04e4d58c",
+        "sha256": "ffe93ee45e89032bafe36e100836e0ed2e2b2c0dd2cac74198712e06521e5658"
+      },
+      "pdtsc_023_3.mdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_023_3.mdata.gz",
+        "size_bytes": 61734,
+        "crc32": "544fddc5",
+        "sha256": "7858f7401af94d7292c5c2a116dd5500f9120401a9eb5f16a181f3ed5f7cd6cc"
+      },
+      "pdtsc_046.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_046.wdata.gz",
+        "size_bytes": 61328,
+        "crc32": "b868ff9e",
+        "sha256": "bb2aa4bbf2d9e1ae2a9e821b1b24e66efa9097ed763b28c8db9cc7946de8d050"
+      },
+      "pdtsc_046.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_046.zdata.gz",
+        "size_bytes": 54031,
+        "crc32": "198e806d",
+        "sha256": "1332b616ea5f3b36153b34d9bc373f0d7345ef082b99c4c4c553f7252bad882f"
+      },
+      "pdtsc_067.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_067.wdata.gz",
+        "size_bytes": 83941,
+        "crc32": "454968dd",
+        "sha256": "ef0a3bebbf9a0cc8e7c01f828cfaafbd70a101cbd963ea90398ec03628645cf3"
+      },
+      "pdtsc_067.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_067.zdata.gz",
+        "size_bytes": 69255,
+        "crc32": "001e1b0e",
+        "sha256": "7060c675a428ec4d671b9f007f8749cb7b5837932aadba4a9c4caaa6fb5f25a4"
+      },
+      "pdtsc_081.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_081.wdata.gz",
+        "size_bytes": 78815,
+        "crc32": "2fd7bbdc",
+        "sha256": "a3a295acaa4c07ab45fa9c2b0c106cf0d8a8ac9fc101781f326f040e42045fbb"
+      },
+      "pdtsc_081.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_081.zdata.gz",
+        "size_bytes": 73143,
+        "crc32": "af177edd",
+        "sha256": "2fe9c028573c44259eeb7b65bfe8cf45acd8bb7164db3ddd60af4767ac82886f"
+      },
+      "pdtsc_142.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_142.wdata.gz",
+        "size_bytes": 84504,
+        "crc32": "ff43485f",
+        "sha256": "630bb41e1fa8e10ebc2cb9c973104d7e774ca96fb48dc7317a9ab3d09b65393e"
+      },
+      "pdtsc_142.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_142.zdata.gz",
+        "size_bytes": 80422,
+        "crc32": "610f2cc1",
+        "sha256": "6a6ac2fce622a4f110662a732b632925474edf0b9813d5f927a5f53903429d27"
+      },
+      "pdtsc_144.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_144.wdata.gz",
+        "size_bytes": 55885,
+        "crc32": "4a1e231d",
+        "sha256": "0f2ad0813df0479b2d1d3af27e6e2da7b712575bbdacc472b254289d26441d26"
+      },
+      "pdtsc_144.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_144.zdata.gz",
+        "size_bytes": 47929,
+        "crc32": "a27ff177",
+        "sha256": "378f752897aa251563f705adb8c1750a0319a44073f45e63cb25900f78751f69"
+      },
+      "pdtsc_146.ogg": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_146.ogg",
+        "size_bytes": 8616426,
+        "crc32": "b2e00492",
+        "sha256": "2dbd3f520b16fd8c1f790709c4aa0f43310a3bd7c0d41571d18fd57b131e33e1"
+      },
+      "pdtsc_146.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_146.wdata.gz",
+        "size_bytes": 49240,
+        "crc32": "da98ec6f",
+        "sha256": "5f059dac11e21f76bf09b76df3304d41caf763e68cb724e906b6735e9c247244"
+      },
+      "pdtsc_146.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_146.zdata.gz",
+        "size_bytes": 43949,
+        "crc32": "2cd711be",
+        "sha256": "9877ffb39cab0fff84489cb4cbb003771d8594a01100421387930e54ed36574a"
+      },
+      "pdtsc_146_2.mdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_146_2.mdata.gz",
+        "size_bytes": 40480,
+        "crc32": "c986de5e",
+        "sha256": "c5fe666f3d34d1097165d9988bdc95579b63f7d2c22c0cb2cf6f953ec5715511"
+      },
+      "pdtsc_148.wdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_148.wdata.gz",
+        "size_bytes": 57546,
+        "crc32": "f6ddd6f1",
+        "sha256": "d88c3a33078ffb3b365b97aaf2d55e8c1f518051a4cc0618aacaa0d7fb9722cc"
+      },
+      "pdtsc_148.zdata.gz": {
+        "zip_path": "PDTSC-2.0/data/pdtsc_148.zdata.gz",
+        "size_bytes": 55334,
+        "crc32": "d217f529",
+        "sha256": "c53b3f3d2f13eee25debd3dafc935004c0600247f1808be8032ea9282d9352eb"
+      }
+    }
+  },
+  "regular_samples": {
+    "pdtsc_016": {
+      "w_word_elements": 1082,
+      "z_token_ids": 1044,
+      "w_to_z_references": {
+        "provided": 985,
+        "resolved_by_id": 985,
+        "unresolved_by_id": 0
+      },
+      "distinct_w_to_z_target_ids": 961,
+      "audio": {
+        "file": "pdtsc_016.ogg",
+        "container": "ogg",
+        "codec": "vorbis",
+        "channels": 2,
+        "sample_rate_hz": 16000,
+        "duration_seconds": 715.049813,
+        "decode_errors": 0
+      },
+      "w_to_z_time_checks": {
+        "valid_time_pair": 985
+      },
+      "m_layers": [
+        {
+          "file": "pdtsc_016_1.mdata.gz",
+          "sentences": 89,
+          "reconstructed_tokens": 1026,
+          "tokens_with_w_references": 780,
+          "m_to_w_references": {
+            "provided": 786,
+            "resolved_by_id": 786,
+            "unresolved_by_id": 0
+          }
+        },
+        {
+          "file": "pdtsc_016_2.mdata.gz",
+          "sentences": 89,
+          "reconstructed_tokens": 1021,
+          "tokens_with_w_references": 814,
+          "m_to_w_references": {
+            "provided": 824,
+            "resolved_by_id": 824,
+            "unresolved_by_id": 0
+          }
+        }
+      ]
+    },
+    "pdtsc_146": {
+      "w_word_elements": 3324,
+      "z_token_ids": 3349,
+      "w_to_z_references": {
+        "provided": 3310,
+        "resolved_by_id": 3310,
+        "unresolved_by_id": 0
+      },
+      "distinct_w_to_z_target_ids": 3265,
+      "audio": {
+        "file": "pdtsc_146.ogg",
+        "container": "ogg",
+        "codec": "vorbis",
+        "channels": 2,
+        "sample_rate_hz": 16000,
+        "duration_seconds": 2071.0,
+        "decode_errors": 0
+      },
+      "w_to_z_time_checks": {
+        "valid_time_pair": 3310
+      },
+      "m_layers": [
+        {
+          "file": "pdtsc_146_2.mdata.gz",
+          "sentences": 437,
+          "reconstructed_tokens": 3259,
+          "tokens_with_w_references": 2611,
+          "m_to_w_references": {
+            "provided": 2623,
+            "resolved_by_id": 2623,
+            "unresolved_by_id": 0
+          }
+        }
+      ],
+      "upper_layers": {
+        "t_file": "ak_146.00.t.gz",
+        "a_file": "ak_146.00.a.gz",
+        "m_file": "pdtsc_146_2.mdata.gz",
+        "a_to_m_word_references": {
+          "provided": 331,
+          "resolved_by_id": 331,
+          "unresolved_by_id": 0
+        },
+        "a_to_m_word_references_are_unique": true,
+        "a_to_m_sentence_references": {
+          "provided": 50,
+          "resolved_by_id": 50,
+          "unresolved_by_id": 0
+        },
+        "t_to_a_lexical_references": {
+          "provided": 217,
+          "resolved_by_id": 217,
+          "unresolved_by_id": 0
+        },
+        "functor_values": 264,
+        "grammatical_coreference_references": 5,
+        "textual_coreference_target_references": 65,
+        "example_full_trace": {
+          "t_node_id": "ak_146.00-SCzechT-m-d1t11-2",
+          "a_node_id": "ak_146.00-SCzechA-m-d1t11-2",
+          "m_token_id": "m146-d1t11-2",
+          "w_token_id": "d1t11-2",
+          "z_token_id": "d146s2z3",
+          "audio_seconds": [
+            2.6,
+            2.89
+          ]
+        }
+      }
+    }
+  },
+  "documented_w_to_z_gaps": {
+    "pdtsc_023": {
+      "upper_prefix": "hs_002",
+      "w_word_elements": 5061,
+      "z_token_ids": 5070,
+      "w_to_z_references": {
+        "provided": 4637,
+        "resolved_by_id": 4,
+        "unresolved_by_id": 4633
+      },
+      "distinct_w_to_z_target_ids": 4575,
+      "m_layer": {
+        "file": "pdtsc_023_3.mdata.gz",
+        "sentences": 404,
+        "reconstructed_tokens": 5261,
+        "tokens_with_w_references": 4303,
+        "m_to_w_references": {
+          "provided": 4339,
+          "resolved_by_id": 4339,
+          "unresolved_by_id": 0
+        }
+      },
+      "upper_layers": {
+        "t_file": "hs_002.00.t.gz",
+        "a_file": "hs_002.00.a.gz",
+        "m_file": "pdtsc_023_3.mdata.gz",
+        "a_to_m_word_references": {
+          "provided": 555,
+          "resolved_by_id": 555,
+          "unresolved_by_id": 0
+        },
+        "a_to_m_word_references_are_unique": true,
+        "a_to_m_sentence_references": {
+          "provided": 50,
+          "resolved_by_id": 50,
+          "unresolved_by_id": 0
+        },
+        "t_to_a_lexical_references": {
+          "provided": 388,
+          "resolved_by_id": 388,
+          "unresolved_by_id": 0
+        },
+        "functor_values": 442,
+        "grammatical_coreference_references": 9,
+        "textual_coreference_target_references": 109
+      }
+    },
+    "pdtsc_046": {
+      "upper_prefix": "lk_016",
+      "w_word_elements": 3632,
+      "z_token_ids": 4018,
+      "w_to_z_references": {
+        "provided": 3435,
+        "resolved_by_id": 0,
+        "unresolved_by_id": 3435
+      },
+      "distinct_w_to_z_target_ids": 3365
+    },
+    "pdtsc_067": {
+      "upper_prefix": "ak_001",
+      "w_word_elements": 5033,
+      "z_token_ids": 4900,
+      "w_to_z_references": {
+        "provided": 9170,
+        "resolved_by_id": 4585,
+        "unresolved_by_id": 4585
+      },
+      "distinct_w_to_z_target_ids": 9058
+    },
+    "pdtsc_081": {
+      "upper_prefix": "dk_110",
+      "w_word_elements": 5490,
+      "z_token_ids": 5405,
+      "w_to_z_references": {
+        "provided": 5479,
+        "resolved_by_id": 24,
+        "unresolved_by_id": 5455
+      },
+      "distinct_w_to_z_target_ids": 5462
+    },
+    "pdtsc_142": {
+      "upper_prefix": "dk_111",
+      "w_word_elements": 6398,
+      "z_token_ids": 6273,
+      "w_to_z_references": {
+        "provided": 6359,
+        "resolved_by_id": 35,
+        "unresolved_by_id": 6324
+      },
+      "distinct_w_to_z_target_ids": 6352
+    },
+    "pdtsc_144": {
+      "upper_prefix": "dk_102",
+      "w_word_elements": 3552,
+      "z_token_ids": 3475,
+      "w_to_z_references": {
+        "provided": 3534,
+        "resolved_by_id": 22,
+        "unresolved_by_id": 3512
+      },
+      "distinct_w_to_z_target_ids": 3528
+    },
+    "pdtsc_148": {
+      "upper_prefix": "dk_103",
+      "w_word_elements": 4310,
+      "z_token_ids": 4224,
+      "w_to_z_references": {
+        "provided": 4305,
+        "resolved_by_id": 24,
+        "unresolved_by_id": 4281
+      },
+      "distinct_w_to_z_target_ids": 4300
+    }
+  }
+}

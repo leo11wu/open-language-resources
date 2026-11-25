@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.24",
-  "updated_on": "2026-11-24",
+  "catalog_version": "2.5.25",
+  "updated_on": "2026-11-25",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 203,
+  "resource_count": 204,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -202,6 +202,11 @@
           "resource_id": "R203",
           "use_for": "研究真实会话的句内依存、修复与跨话轮结构。用Coconstruct和Backchannel查目标词，借原转写追踪话轮及重叠。",
           "check_before_use": "按会话及说话人分组比较。区分表层词元、句法词和跨句段的互动关系。开发集与测试集有一个共同的说话人编号。"
+        },
+        {
+          "resource_id": "R204",
+          "use_for": "在同一段捷克语口语内对照逐词转写和人工整理文本，研究传统断句及口语修复如何改变可观察的结构分布。借深层标注追踪语义角色和共指。",
+          "check_before_use": "a层依存来自整理后文本。按访谈来源和说话人分组，检查w、z对齐缺失，合并PDT-C或UD前按共享来源去重。"
         }
       ]
     },
@@ -13412,6 +13417,94 @@
           }
         }
       ]
+    },
+    {
+      "id": "R204",
+      "name": "PDTSC 2.0（捷克语自发对话依存树库）",
+      "category": "syntax",
+      "entry_type": "dataset",
+      "language_scope": "捷克语口语。Malach口述访谈和Companions的照片回忆对话，后者由人工远程操控的虚拟头像提问。",
+      "language_codes": [
+        "cs"
+      ],
+      "data_type": "原始Ogg音频、带时标的自动识别、人工逐词转写、人工整理文本、自动表层依存、人工深层句法语义标注。文本层为PML XML。",
+      "description": "发布版报告742,316词元、73,835句和7,324分钟录音。对整理后的文本自动做表层依存分析；人工深层标注包括语义角色、论元结构和共指。保留原转写的口误和非话语事件。",
+      "access_mode": "open_data",
+      "access_notes": "LINDAT/CLARIAH-CZ提供原始ZIP公开下载，实测支持匿名HTTP分段读取。固定发布以Handle 11234/1-3189定位。包内附PML格式说明及配价词典PDT-Vallex 4.0。",
+      "license_note": "项目及发布记录标为CC BY-NC-SA 4.0，适用署名、非商业及相同方式共享条款。",
+      "limitations": "表层依存的分析单位来自人工整理和断句的m层。研究口误或修复时须回查w层，中间可能有删除、改写和增补。官方列出的7份转写实查均有w→z目标ID无法定位，做时标分析前核对引用与覆盖率。两类录制任务的体裁和说话方式不同。PDT-C及其UD Czech-PDTC转换继承PDTSC口语材料，重复文本只计一次。",
+      "source_url": "https://ufal.mff.cuni.cz/pdtsc2.0",
+      "additional_urls": [
+        "https://ufal.mff.cuni.cz/pdtsc2.0/data",
+        "https://ufal.mff.cuni.cz/pdtsc2.0/licence",
+        "https://hdl.handle.net/11234/1-3189",
+        "https://lindat.mff.cuni.cz/repository/items/f5b8e35c-60cc-4faf-8a5f-e865fb3c67f8",
+        "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+        "https://ufal.mff.cuni.cz/pdt-c2.0/data",
+        "https://universaldependencies.org/treebanks/cs_pdtc/index.html",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/pdtsc2-file-check-2026-11-25.json"
+      ],
+      "tags": [
+        "捷克语",
+        "口语",
+        "会话",
+        "句法",
+        "依存树库",
+        "音频对齐",
+        "共指",
+        "论元结构",
+        "修复"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "project_website",
+        "institutional_repository"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-11-25",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://ufal.mff.cuni.cz/pdtsc2.0",
+          "https://ufal.mff.cuni.cz/pdtsc2.0/data",
+          "https://ufal.mff.cuni.cz/pdtsc2.0/licence",
+          "https://lindat.mff.cuni.cz/repository/items/f5b8e35c-60cc-4faf-8a5f-e865fb3c67f8",
+          "https://ufal.mff.cuni.cz/pdt-c2.0/data",
+          "https://universaldependencies.org/treebanks/cs_pdtc/index.html"
+        ],
+        "note": "匿名分段读取原ZIP，校验37个选定成员并完整解码两份音频。实查一条深层句法→表层→转写→音频时标的完整链，逐一核对官方列出的7份断链文档。成员、引用计数及定位示例见data/pdtsc2-file-check-2026-11-25.json。全包和全库标注准确性待查。",
+        "file_checks": [
+          {
+            "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+            "read_scope": "archive_selected_members",
+            "file_role": "empirical_or_norm_data",
+            "sha256": "2dbd3f520b16fd8c1f790709c4aa0f43310a3bd7c0d41571d18fd57b131e33e1",
+            "checked_on": "2026-11-25",
+            "result": "下列SHA-256对应包内成员pdtsc_146.ogg。完整解码此Ogg成员（2,071秒，双声道）。同批也完整解码了pdtsc_016.ogg。"
+          },
+          {
+            "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+            "read_scope": "archive_selected_members",
+            "file_role": "corpus_derived_data",
+            "sha256": "d44d013747b9b1cd3f432bcf7cad51b8183dd2ab1446de320d4cc69e5cdf5650",
+            "checked_on": "2026-11-25",
+            "result": "下列SHA-256对应包内成员ak_146.00.t.gz。核对t到a的217条词汇节点引用，并经a、m、w、z定位到pdtsc_146.ogg的2.60–2.89秒。两份录音样本的4,295条w→z引用均可定位到时标。"
+          },
+          {
+            "url": "https://lindat.mff.cuni.cz/repository/bitstreams/fe0fd1c1-8722-4c68-8bba-4c6fa723e84c/download",
+            "read_scope": "archive_selected_members",
+            "file_role": "corpus_derived_data",
+            "sha256": "1f52dcf66da29a27d82ccf0baa72bb4fd4db26babf09fccbd69d5db255d85436",
+            "checked_on": "2026-11-25",
+            "result": "下列SHA-256对应包内成员pdtsc_023.wdata.gz。配对解析官方列出的7份w/z文件，均存在失效引用，合计32,225/36,919条找不到z层目标ID。此成员有4,633/4,637条失效引用。"
+          }
+        ]
+      }
     }
   ]
 }

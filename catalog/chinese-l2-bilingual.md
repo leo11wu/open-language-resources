@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共19个入口。资料状态与文件验收范围分别记录。
+共20个入口。资料状态与文件验收范围分别记录。
 
 <a id="r031"></a>
 
@@ -519,4 +519,36 @@ TalkBank的二语习得语料板块，提供学习者语言转写、媒体和数
 补充及核对来源：
 
 - [来源 1](https://talkbank.org/)
+
+<a id="r207"></a>
+
+## 中英双语语言切换与规则切换fMRI（ds005455）
+
+**R207** · 数据集 · 有数据发布说明
+
+语言条件标出两种语言的切换／重复，规则任务有对应的切换条件。可作个体内的语言与一般认知控制比较。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 77名中英双语成人，同一批人完成语言切换与规则切换。 |
+| 数据性质 | BIDS结构与功能像、试次条件和部分行为、语言熟练度与认知指标；人类行为或生理观测 |
+| 获取方式 | 公开数据入口：OpenNeuro 1.1.6公开下载，并有固定GitHub镜像。 |
+| 许可 | 固定版本的dataset_description.json标为CC0。 |
+| 使用边界 | 抽查的语言切换事件表含条件和刺激，无逐试次命名反应时列。两个规则表的行为字段也有区别，分析前先查各运行覆盖。 |
+| 标签 | 中英双语、语码转换、语言控制、规则切换、fMRI |
+| 平台 | openneuro, github |
+| 核对依据 | 作者仓库说明；2026-11-25 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 在固定版核对77份参与者记录和同一人的4个运行，每表80行。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://openneuro.org/datasets/ds005455/versions/1.1.6)
+
+补充及核对来源：
+
+- [来源 1](https://www.nature.com/articles/s41597-025-05245-9)
+- [来源 2](https://github.com/OpenNeuroDatasets/ds005455/blob/6398868be48d5307344755661a5e1b6251f06bc9/dataset_description.json)
+- [来源 3](https://github.com/leo11wu/open-language-resources/blob/main/docs/scientific-data-neuroscience-2026-11-25.md)
+
+研究入口：[加工证据](../docs/research-needs.md#processing-evidence)。
 

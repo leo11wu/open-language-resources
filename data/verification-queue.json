@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "generated_on": "2026-11-25",
-  "catalog_version": "2.5.25",
+  "catalog_version": "2.5.26",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,18 +12,18 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 204,
+    "main_resource_count": 215,
     "main_by_check_state": {
-      "documentation_only": 98,
+      "documentation_only": 100,
       "file_preview": 2,
-      "selected_file_checked": 91,
+      "selected_file_checked": 100,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 98,
-    "main_without_recorded_file_reads": 106,
-    "osf_associated_main_count": 74,
+    "main_with_recorded_file_reads": 107,
+    "main_without_recorded_file_reads": 108,
+    "osf_associated_main_count": 77,
     "remaining_candidate_count": 11,
     "norare_source_record_count": 182,
     "norare_original_files_checked_count": 0
@@ -7182,6 +7182,452 @@
           "sha256": "1f52dcf66da29a27d82ccf0baa72bb4fd4db26babf09fccbd69d5db255d85436",
           "checked_on": "2026-11-25",
           "result": "下列SHA-256对应包内成员pdtsc_023.wdata.gz。配对解析官方列出的7份w/z文件，均存在失效引用，合计32,225/36,919条找不到z层目标ID。此成员有4,633/4,637条失效引用。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R205",
+      "name": "CIRE（普通话韵律与言语意图EEG）",
+      "category": "reading-neuro",
+      "source_url": "https://doi.org/10.57760/sciencedb.23372",
+      "platforms": [
+        "sciencedb",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://china.scidb.cn/download?fileId=103b970f465a2c50bbe62e2cc9026500",
+          "read_scope": "complete_csv",
+          "file_role": "documentation_or_materials",
+          "sha256": "98fe870be854ba90ef23ea2a8651d65c082d5495d169eabe4269a5b39b44dc40",
+          "checked_on": "2026-11-25",
+          "result": "完整读取240行，去重后120个句子各有两种标签，MD5与ScienceDB一致。"
+        },
+        {
+          "url": "https://china.scidb.cn/download?fileId=aa9f75a079619fd54cf69db61bd5185d",
+          "read_scope": "complete_csv",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "625ac675ce1de050fb57ea2547f231a92467c79ebef278e6f790f74d7e978907",
+          "checked_on": "2026-11-25",
+          "result": "完整读取240个刺激×38个听者，9,020个二值判断和100个空白单元，MD5与ScienceDB一致。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R206",
+      "name": "汉语口语产出的音节与音段编码（行为与EEG）",
+      "category": "reading-neuro",
+      "source_url": "https://doi.org/10.17605/OSF.IO/NMKE5",
+      "platforms": [
+        "osf"
+      ],
+      "osf_ids": [
+        "nmke5"
+      ],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://osf.io/download/n9sdq/",
+          "read_scope": "complete_csv",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "44a89d2eb3ab03d18951ff8efe8d45d65996958ed243a08ffb004294766e9876",
+          "checked_on": "2026-11-25",
+          "result": "完整解析26,478条试次。复核条件、刺激、反应时与ERP_Mark字段。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "按实际研究用途核对所需OSF文件、子组件和版本，区分观测数据、刺激、代码与统计输出。",
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R207",
+      "name": "中英双语语言切换与规则切换fMRI（ds005455）",
+      "category": "chinese-l2-bilingual",
+      "source_url": "https://openneuro.org/datasets/ds005455/versions/1.1.6",
+      "platforms": [
+        "openneuro",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005455/blob/6398868be48d5307344755661a5e1b6251f06bc9/sub-001/func/sub-001_task-LanguageControl_run-01_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "e446cee60ef8227e1d2916327422e7432ed4425f0abdcbaf76c850e3bf022b2a",
+          "checked_on": "2026-11-25",
+          "result": "完整读取80条试次，核对任务、条件和行为字段。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005455/blob/6398868be48d5307344755661a5e1b6251f06bc9/sub-001/func/sub-001_task-LanguageControl_run-02_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "a56f72ede27f9c31112eda50a70047bb91f4c2c553fca4e76ebb0d3c2a05143b",
+          "checked_on": "2026-11-25",
+          "result": "完整读取80条试次，核对任务、条件和行为字段。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005455/blob/6398868be48d5307344755661a5e1b6251f06bc9/sub-001/func/sub-001_task-CognitiveControl_run-01_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "d0eb4cb075f64b46d84cab60e27a10a477e4ad6f5fd5d10a7899775705a5bff0",
+          "checked_on": "2026-11-25",
+          "result": "完整读取80条试次，核对任务、条件和行为字段。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005455/blob/6398868be48d5307344755661a5e1b6251f06bc9/sub-001/func/sub-001_task-CognitiveControl_run-02_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "e81a9544f2b10c8c946c15671b5ccc210ea78e10072677838bd0d38d59e6d347",
+          "checked_on": "2026-11-25",
+          "result": "完整读取80条试次，核对任务、条件和行为字段。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R208",
+      "name": "外表话题自然对话与fNIRS（Hu等）",
+      "category": "social-interaction",
+      "source_url": "https://doi.org/10.17605/OSF.IO/HMVSU",
+      "platforms": [
+        "osf"
+      ],
+      "osf_ids": [
+        "hmvsu"
+      ],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://osf.io/download/680634becb53174c38fe2f58/",
+          "read_scope": "complete_text",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "6bde7fb31e0c816ced986627552b6b667dfacc67cb1e48f08437cd17f6663f35",
+          "checked_on": "2026-11-25",
+          "result": "读取全部前测转写，含26个时间戳。"
+        },
+        {
+          "url": "https://osf.io/download/680634bf2fa6628d0fd562f3/",
+          "read_scope": "complete_text",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "a9bb392ccdf0d6b44f540e9955039c49d502907037461c28a0a30fbe62ad8f08",
+          "checked_on": "2026-11-25",
+          "result": "完整读取同号译文，时间戳与中文一致。"
+        },
+        {
+          "url": "https://osf.io/download/680634b7691ef35cd5c10cc8/",
+          "read_scope": "complete_text",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "4921aebe9b89d9323249c3c6cc52ba8a942efb73007e312db76e662a583ec844",
+          "checked_on": "2026-11-25",
+          "result": "读取外表话题原文，含27个时间戳。"
+        },
+        {
+          "url": "https://osf.io/download/68006ab876f38ce137cc4699/",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "ea95bdc1fa8c1a193afd93174c8984834ae34df4df861567b0beb426929eaeec",
+          "checked_on": "2026-11-25",
+          "result": "完整读取同号前测行为文件的7,367行数值。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "按实际研究用途核对所需OSF文件、子组件和版本，区分观测数据、刺激、代码与统计输出。",
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R209",
+      "name": "杏仁核与海马的语言任务单神经元数据（Wang等）",
+      "category": "reading-neuro",
+      "source_url": "https://doi.org/10.17605/OSF.IO/26SGQ",
+      "platforms": [
+        "osf"
+      ],
+      "osf_ids": [
+        "26sgq"
+      ],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://osf.io/download/34qud/",
+          "read_scope": "complete_csv",
+          "file_role": "documentation_or_materials",
+          "sha256": "095d400d0805a221e5752e2e144ccbff713f6dc03e64cfa43260c48e33e8d76b",
+          "checked_on": "2026-11-25",
+          "result": "完整读取10,256行word、zone和item数据。"
+        },
+        {
+          "url": "https://osf.io/download/krq2w/",
+          "read_scope": "complete_mat_variables",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "ff88dc7bbc5439859128833a485dbfcb8f68eab22bda0a8660508fe835a661b4",
+          "checked_on": "2026-11-25",
+          "result": "HDF5方式完整读取所选发放率文件中的数据集，包括115行的vKeep。"
+        },
+        {
+          "url": "https://osf.io/download/wa84u/",
+          "read_scope": "complete_mat_variables",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "b2e0de6617cd4228c224158d8c9191ec1b3b84d29afe3e849767c36da1a5dfee",
+          "checked_on": "2026-11-25",
+          "result": "读取所选事件时间文件，periods矩阵为3×128。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "按实际研究用途核对所需OSF文件、子组件和版本，区分观测数据、刺激、代码与统计输出。",
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R210",
+      "name": "Spacetop（听读叙事子任务，ds005256）",
+      "category": "reading-neuro",
+      "source_url": "https://openneuro.org/datasets/ds005256/versions/1.1.0",
+      "platforms": [
+        "openneuro",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005256/blob/3740e41a98f5d8b1c6721e995b7dbc5a33974ecd/sub-0001/ses-02/func/sub-0001_ses-02_task-narratives_acq-mb8_run-01_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "012456c7ec15769ea0d1bd041770f0358018f32a496d773378c19b721a121d35",
+          "checked_on": "2026-11-25",
+          "result": "完整读取事件表，18个叙事呈现均能在固定版刺激目录定位。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005256/blob/3740e41a98f5d8b1c6721e995b7dbc5a33974ecd/sub-0001/ses-02/func/sub-0001_ses-02_task-narratives_acq-mb8_run-02_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "a7d50b94bd22ad181d941ecfcad7ae4abfe1d57388a8d3965dedfa094716bea5",
+          "checked_on": "2026-11-25",
+          "result": "完整读取事件表，18个叙事呈现均能在固定版刺激目录定位。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005256/blob/3740e41a98f5d8b1c6721e995b7dbc5a33974ecd/sub-0001/ses-02/func/sub-0001_ses-02_task-narratives_acq-mb8_run-03_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "ac85af319a9c67c9b5e50fa89284e1dafe8566200f779a8ed9686d80488612cd",
+          "checked_on": "2026-11-25",
+          "result": "完整读取事件表，18个叙事呈现均能在固定版刺激目录定位。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005256/blob/3740e41a98f5d8b1c6721e995b7dbc5a33974ecd/stimuli/task-narratives/Narrative3Situation1.txt",
+          "read_scope": "complete_text",
+          "file_role": "documentation_or_materials",
+          "sha256": "d062a4e78ab984d0107f2fc7d18942818b5fbbe25b0e8044c419a2c0a0aceff2",
+          "checked_on": "2026-11-25",
+          "result": "读取第3轮所引用的完整文本。内容接口以UTF-8呈现，经Windows-1252还原后与固定Git blob一致。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R211",
+      "name": "中文社会生活新闻正文、判断与fMRI（ds005875）",
+      "category": "reading-neuro",
+      "source_url": "https://openneuro.org/datasets/ds005875/versions/1.0.2",
+      "platforms": [
+        "openneuro",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://openneuro.org/crn/datasets/ds005875/snapshots/1.0.2/files/derivatives:NEWSCONTENT.xlsx",
+          "read_scope": "complete_xlsx_workbook",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "165c5ef57eb9faee1229a45ecde2706cc074a2e4e0043fbe492dbbbc3cb1607a",
+          "checked_on": "2026-11-25",
+          "result": "读取两张表，并以发布镜像中的归档SHA-256核对实文件。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005875/blob/96276e6130b1234904d246fc7003d8e27a6d7c3a/sub-01/func/sub-01_task-run1_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "47bb8a4f2b5d27e59b21310218a00c827d27c2a11a0450b8442d7bc78f4a1075",
+          "checked_on": "2026-11-25",
+          "result": "完整读取一轮新闻事件及评分。核对新闻编号、轮次和时间戳。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005875/blob/96276e6130b1234904d246fc7003d8e27a6d7c3a/sub-01/func/sub-01_task-run2_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "75d8475af9f989942f57ffea64eb7220f599663ce89e13ec7086b986438ed4a3",
+          "checked_on": "2026-11-25",
+          "result": "完整读取一轮新闻事件及评分。核对新闻编号、轮次和时间戳。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R212",
+      "name": "一席演讲观看与fMRI（ds005920）",
+      "category": "reading-neuro",
+      "source_url": "https://openneuro.org/datasets/ds005920/versions/1.0.6",
+      "platforms": [
+        "openneuro",
+        "github",
+        "figshare"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005920/blob/cd166df7551331763ec097821164d7f1bbc0c37c/sub-001/func/sub-001_task-movie_acq-TR1000_run-01_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "documentation_or_materials",
+          "sha256": "af8ebb6e2728a9c0433c2068a6f3e4f199782206e0143c69473a507845c9f438",
+          "checked_on": "2026-11-25",
+          "result": "读取视频／黑屏整段级的事件表。"
+        },
+        {
+          "url": "https://github.com/OpenNeuroDatasets/ds005920/blob/cd166df7551331763ec097821164d7f1bbc0c37c/sub-001/func/sub-001_task-movie_acq-TR1000_run-02_events.tsv",
+          "read_scope": "complete_delimited_table",
+          "file_role": "documentation_or_materials",
+          "sha256": "0967c8987062798e6be11d6a3bfa35ef6120d1c567c7c49852c7dcf25bf62fbe",
+          "checked_on": "2026-11-25",
+          "result": "读取视频／黑屏整段级的事件表。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R213",
+      "name": "101 Dalmatians（电影字幕、语义标注与fMRI）",
+      "category": "reading-neuro",
+      "source_url": "https://doi.org/10.6084/m9.figshare.28264178",
+      "platforms": [
+        "figshare"
+      ],
+      "osf_ids": [],
+      "check_state": "documentation_only",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": false,
+      "data_files_validated": false,
+      "recorded_file_checks": [],
+      "osf_audit": null,
+      "next_steps": [
+        "定位并读取代表性数据文件，记录格式、行列或样本单位、变量和读取范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R214",
+      "name": "REELMO（电影字幕、意大利语复述与情绪报告）",
+      "category": "reading-neuro",
+      "source_url": "https://doi.org/10.6084/m9.figshare.28255745",
+      "platforms": [
+        "figshare",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "documentation_only",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": false,
+      "data_files_validated": false,
+      "recorded_file_checks": [],
+      "osf_audit": null,
+      "next_steps": [
+        "定位并读取代表性数据文件，记录格式、行列或样本单位、变量和读取范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R215",
+      "name": "BBBD（教育视频观看、理解测验与多模态记录）",
+      "category": "reading-neuro",
+      "source_url": "https://zenodo.org/records/19241964",
+      "platforms": [
+        "zenodo",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-25",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://zenodo.org/api/records/19241964/files/experiment1.zip/content",
+          "read_scope": "archive_selected_members",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "5d23b83958b4430145180ce7ee94ca0d92ec0d0d296cb8e3f1fe46bd1b602690",
+          "checked_on": "2026-11-25",
+          "result": "抽取并校验成员phenotype/stimuli_questionnaire.tsv，读取3,286条问题作答及正误记录。"
+        },
+        {
+          "url": "https://zenodo.org/api/records/19241964/files/experiment1.zip/content",
+          "read_scope": "archive_selected_members",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "4c284e6f0df5d23fda03fe57cbe91c6aa688dfdf55be6494effc86bd672c68a5",
+          "checked_on": "2026-11-25",
+          "result": "抽取并校验成员phenotype/stimuli_questionnaire_scores.tsv，读取155条参与者×视频评分。"
         }
       ],
       "osf_audit": null,

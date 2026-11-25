@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共18个入口。资料状态与文件验收范围分别记录。
+共19个入口。资料状态与文件验收范围分别记录。
 
 <a id="r016"></a>
 
@@ -504,6 +504,38 @@ Scientific Reports的数据声明明确公开因果、情态和否定触发的�
 - [来源 9](https://www.paradisec.org.au/deposit/how-to-administer-your-account/)
 - [来源 10](https://researchdata.edu.au/soccog-jpn01-social-1-kyoto/1697715)
 - [来源 11](https://api.osf.io/v2/nodes/gh69y/files/osfstorage/)
+
+研究入口：[交际调整](../docs/research-needs.md#communicative-adjustment)。
+
+<a id="r208"></a>
+
+## 外表话题自然对话与fNIRS（Hu等）
+
+**R208** · 数据集 · 有数据发布说明
+
+每人依次完成基线、身体外表和后测对话。外表话题固定在中间，前后采用平衡次序的其他话题。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 31名参与者在实验中与同一角色的合作者交谈。原文为中文，档案另附英语译文。 |
+| 数据性质 | 带时间戳的三阶段转写、行为序列、问卷和多通道fNIRS；人类行为或生理观测 |
+| 获取方式 | 公开数据入口：OSF公开提供数据及分析。可按参与者号和阶段定位转写、行为与fNIRS。 |
+| 许可 | OSF项目许可为CC BY 4.0。 |
+| 使用边界 | 外表话题和固定中段同时变化。对话由合作者提问，语境与角色均有约束。转写时间戳适合定位片段，句词级对齐须另核。 |
+| 标签 | 中文、对话、社会互动、话题、转写、fNIRS |
+| 平台 | osf |
+| 核对依据 | 作者仓库说明；2026-11-25 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 抽读参与者01的前测原文、译文、外表话题原文和同号前测行为表。前测原文和译文26个时间戳完全对应。 |
+| 下一步 | 按实际研究用途核对所需OSF文件、子组件和版本，区分观测数据、刺激、代码与统计输出；已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://doi.org/10.17605/OSF.IO/HMVSU)
+
+补充及核对来源：
+
+- [来源 1](https://www.nature.com/articles/s41597-025-05574-9)
+- [来源 2](https://api.osf.io/v2/licenses/563c1cf88c5e4a3877f9e96a/)
+- [来源 3](https://github.com/leo11wu/open-language-resources/blob/main/docs/scientific-data-neuroscience-2026-11-25.md)
 
 研究入口：[交际调整](../docs/research-needs.md#communicative-adjustment)。
 

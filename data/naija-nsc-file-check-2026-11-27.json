@@ -1,0 +1,353 @@
+{
+  "resource_id": "R216",
+  "resource": "UD Naija NSC",
+  "checked_on": "2026-11-27",
+  "release": {
+    "version": "UD 2.19",
+    "git_commit": "48ce3c740a4a582168472ce9436c23c39487317c",
+    "release_url": "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c",
+    "archive_url": "https://codeload.github.com/UniversalDependencies/UD_Naija-NSC/tar.gz/48ce3c740a4a582168472ce9436c23c39487317c",
+    "archive_sha256": "12638cd87878f1c8798f0228cf59635d4ef848cd7034f71fd6d61a8ab4573854",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/LICENSE.txt",
+    "stats_url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/stats.xml",
+    "official_treebank_url": "https://universaldependencies.org/treebanks/pcm_nsc/index.html"
+  },
+  "release_summary": {
+    "segments": 9241,
+    "surface_tokens": 140837,
+    "syntactic_words": 140837,
+    "official_introduction_sentences": 9242,
+    "official_introduction_tokens": 140729,
+    "read_scope": "完整解析UD 2.19三个分集以及同提交按录音拆分的original_split文件，并与固定stats.xml逐分集核对。",
+    "recording_id_count": 88,
+    "recording_id_suffixes": {
+      "MG": 80,
+      "DG": 8
+    },
+    "recordings_appearing_in_multiple_splits": 0,
+    "unique_sound_urls": 88,
+    "unique_speaker_ids": 87,
+    "time_field_status_by_punct": {
+      "PUNCT": {
+        "positive_duration": 16328,
+        "reversed": 5,
+        "zero_duration": 23369
+      },
+      "other_UPOS": {
+        "positive_duration": 101131,
+        "zero_duration": 4
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "file": "pcm_nsc-ud-train.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-train.conllu",
+      "bytes": 15230727,
+      "git_blob_sha": "13016a06419c3eca7b713707d33235f7d8e695f4",
+      "sha256": "a0332cdd17c24e812739683cfbd7eaab4d6c8f1efcb94aa9bc886b1f7c25aa27",
+      "segments": 7279,
+      "surface_tokens": 111916,
+      "syntactic_words": 111916,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "recording_count_from_ids": 69,
+      "distinct_sound_urls": 69,
+      "speaker_ids": 67,
+      "duration_status_by_punct": {
+        "PUNCT": {
+          "positive_duration": 12856,
+          "reversed": 5,
+          "zero_duration": 18237
+        },
+        "other_UPOS": {
+          "positive_duration": 80814,
+          "zero_duration": 4
+        }
+      },
+      "upos_counts": {
+        "ADJ": 2841,
+        "ADP": 5608,
+        "ADV": 4866,
+        "AUX": 10938,
+        "CCONJ": 1368,
+        "DET": 4531,
+        "INTJ": 1682,
+        "NOUN": 11873,
+        "NUM": 1100,
+        "PART": 1088,
+        "PRON": 14524,
+        "PROPN": 1753,
+        "PUNCT": 31098,
+        "SCONJ": 4038,
+        "VERB": 14180,
+        "X": 428
+      },
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 7279
+      },
+      "nonempty_sentence_metadata": {
+        "text_en": 7279,
+        "text_orthographic": 7278,
+        "sound_url": 7279,
+        "speaker_id": 7279
+      },
+      "example_linked_arc": {
+        "sent_id": "ABJ_GWA_02_Market-Food-Church_DG__3",
+        "head_id": "3",
+        "dependent_id": "2",
+        "relation": "nsubj",
+        "head_ms": [
+          4725,
+          4872
+        ],
+        "dependent_ms": [
+          4578,
+          4725
+        ],
+        "absolute_word_distance": 1,
+        "absolute_onset_difference_ms": 147
+      }
+    },
+    "dev": {
+      "file": "pcm_nsc-ud-dev.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-dev.conllu",
+      "bytes": 2001622,
+      "git_blob_sha": "4136240f501a908f52201b71396f37be81d2ea2d",
+      "sha256": "58464c52306947943e2481d78bd726ab10aafd7d33a41124b04a88c88de6138f",
+      "segments": 990,
+      "surface_tokens": 14571,
+      "syntactic_words": 14571,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "recording_count_from_ids": 9,
+      "distinct_sound_urls": 9,
+      "speaker_ids": 10,
+      "duration_status_by_punct": {
+        "PUNCT": {
+          "positive_duration": 1733,
+          "zero_duration": 2534
+        },
+        "other_UPOS": {
+          "positive_duration": 10304
+        }
+      },
+      "upos_counts": {
+        "ADJ": 341,
+        "ADP": 666,
+        "ADV": 663,
+        "AUX": 1438,
+        "CCONJ": 130,
+        "DET": 568,
+        "INTJ": 291,
+        "NOUN": 1454,
+        "NUM": 130,
+        "PART": 148,
+        "PRON": 1940,
+        "PROPN": 233,
+        "PUNCT": 4267,
+        "SCONJ": 446,
+        "VERB": 1809,
+        "X": 47
+      },
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 990
+      },
+      "nonempty_sentence_metadata": {
+        "text_en": 990,
+        "text_orthographic": 990,
+        "sound_url": 990,
+        "speaker_id": 990
+      },
+      "example_linked_arc": {
+        "sent_id": "ABJ_GWA_08_David-Lifestory_MG__1",
+        "head_id": "7",
+        "dependent_id": "6",
+        "relation": "nsubj",
+        "head_ms": [
+          2960,
+          3150
+        ],
+        "dependent_ms": [
+          2845,
+          2960
+        ],
+        "absolute_word_distance": 1,
+        "absolute_onset_difference_ms": 115
+      }
+    },
+    "test": {
+      "file": "pcm_nsc-ud-test.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-test.conllu",
+      "bytes": 1969749,
+      "git_blob_sha": "dd1cd78b3c827d1c67e660890857ca9412da6a09",
+      "sha256": "a34ab2014316f799ea64a898adf0cd4c7cc409db836d5e9e1e5a3fdd402f6f4c",
+      "segments": 972,
+      "surface_tokens": 14350,
+      "syntactic_words": 14350,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "recording_count_from_ids": 10,
+      "distinct_sound_urls": 10,
+      "speaker_ids": 11,
+      "duration_status_by_punct": {
+        "PUNCT": {
+          "positive_duration": 1739,
+          "zero_duration": 2598
+        },
+        "other_UPOS": {
+          "positive_duration": 10013
+        }
+      },
+      "upos_counts": {
+        "ADJ": 364,
+        "ADP": 657,
+        "ADV": 631,
+        "AUX": 1345,
+        "CCONJ": 179,
+        "DET": 473,
+        "INTJ": 287,
+        "NOUN": 1420,
+        "NUM": 137,
+        "PART": 129,
+        "PRON": 1902,
+        "PROPN": 201,
+        "PUNCT": 4337,
+        "SCONJ": 446,
+        "VERB": 1773,
+        "X": 69
+      },
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 972
+      },
+      "nonempty_sentence_metadata": {
+        "text_en": 972,
+        "text_orthographic": 972,
+        "sound_url": 972,
+        "speaker_id": 972
+      },
+      "example_linked_arc": {
+        "sent_id": "ABJ_GWA_14_Mary-Lifestory_MG__3",
+        "head_id": "4",
+        "dependent_id": "3",
+        "relation": "nsubj",
+        "head_ms": [
+          5690,
+          5940
+        ],
+        "dependent_ms": [
+          5520,
+          5690
+        ],
+        "absolute_word_distance": 1,
+        "absolute_onset_difference_ms": 170
+      }
+    }
+  },
+  "timing_fields": {
+    "misc": [
+      "WordAlignmentBegin",
+      "WordAlignmentEnd"
+    ],
+    "unit": "ms",
+    "metadata": "以固定CoNLL-U实际字段名为准。README简写为AlignBegin和AlignEnd。句段的sound_url指向录音。"
+  },
+  "source_overlap": {
+    "sud": "https://github.com/surfacesyntacticud/SUD_Naija-NSC",
+    "parent_project": "https://www.ifra-nigeria.org/research/former-projects/183-naijasyncor-a-corpus-based-macro-syntactic-study-of-naija-nigerian-pidgin",
+    "same_commit_per_recording": {
+      "tree": "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c/not-to-release/original_split",
+      "files_parsed": 88,
+      "source_segment_ids": 9241,
+      "common_segment_ids": 9241,
+      "only_in_release_count": 0,
+      "only_in_source_count": 0,
+      "english_translation_exact": 9241,
+      "same_token_ids_and_forms": 9241,
+      "sound_url_exact": 9241,
+      "word_rows_with_changed_head": 0,
+      "word_rows_with_changed_relation_label": 0,
+      "word_rows_with_same_ids_and_forms": 140837,
+      "word_rows_with_same_word_alignment_fields": 140837,
+      "different_segment_examples": {}
+    },
+    "sud_2_18": {
+      "git_commit": "e247d2c84d3f4b4a88eb4cf757e6f38de18041a1",
+      "tree": "https://github.com/surfacesyntacticud/SUD_Naija-NSC/tree/e247d2c84d3f4b4a88eb4cf757e6f38de18041a1",
+      "recording_files_parsed": 88,
+      "alignment_fields": [
+        "AlignBegin",
+        "AlignEnd"
+      ],
+      "scope": "比较已发布SUD 2.18和UD 2.19。SUD总压缩包传输中断，88个所需CoNLL-U成员均已读全并逐文件匹配固定Git blob。两套字段按毫秒起止对应。关系变化可来自格式转换和版本更新。",
+      "source_segment_ids": 9241,
+      "common_segment_ids": 9241,
+      "only_in_release_count": 0,
+      "only_in_source_count": 0,
+      "english_translation_exact": 9241,
+      "same_token_ids_and_forms": 9241,
+      "sound_url_exact": 9241,
+      "word_rows_with_changed_head": 79227,
+      "word_rows_with_changed_relation_label": 81776,
+      "word_rows_with_same_ids_and_forms": 140837,
+      "word_rows_with_same_word_alignment_fields": 140837,
+      "different_segment_examples": {}
+    }
+  },
+  "audio_links_for_short_samples": {
+    "DG": [
+      {
+        "doc_id": "ENU_13_School-Life_DG",
+        "url": "https://naijasyncor.huma-num.fr/carte/mp3/ENU_13_School-Life_DG.mp3",
+        "max_end_ms": 143100
+      },
+      {
+        "doc_id": "ENU_17_Buying-Grocery_DG",
+        "url": "https://naijasyncor.huma-num.fr/carte/mp3/ENU_17_Buying-Grocery_DG.mp3",
+        "max_end_ms": 235911
+      }
+    ],
+    "MG": [
+      {
+        "doc_id": "BEN_34_Tale_MG",
+        "url": "https://naijasyncor.huma-num.fr/carte/mp3/BEN_34_Tale_MG.mp3",
+        "max_end_ms": 134720
+      },
+      {
+        "doc_id": "IBA_40_Christ-Passion-Prologue_MG",
+        "url": "https://naijasyncor.huma-num.fr/carte/mp3/IBA_40_Christ-Passion-Prologue_MG.mp3",
+        "max_end_ms": 146906
+      }
+    ]
+  },
+  "audio_sample_checks": {
+    "DG": {
+      "doc_id": "ENU_13_School-Life_DG",
+      "url": "https://naijasyncor.huma-num.fr/carte/mp3/ENU_13_School-Life_DG.mp3",
+      "max_end_ms": 143100,
+      "file": "ENU_13_School-Life_DG.mp3",
+      "http_status": 200,
+      "size_bytes": 2319255,
+      "sha256": "c9c4ae8315524559bedf7be372cfe2cce3e234b29e9aadee28f5d271be9988d4",
+      "codec": "mp3",
+      "duration_seconds": 144.953438,
+      "decoded_to_end_without_errors": true,
+      "latest_aligned_end_within_duration": true
+    },
+    "MG": {
+      "doc_id": "BEN_34_Tale_MG",
+      "url": "https://naijasyncor.huma-num.fr/carte/mp3/BEN_34_Tale_MG.mp3",
+      "max_end_ms": 134720,
+      "file": "BEN_34_Tale_MG.mp3",
+      "http_status": 200,
+      "size_bytes": 2193449,
+      "sha256": "d9c2ba50fd1601deb81c707213cb23873b484eaddae747d9ab8a8efa67e241cd",
+      "codec": "mp3",
+      "duration_seconds": 137.090563,
+      "decoded_to_end_without_errors": true,
+      "latest_aligned_end_within_duration": true
+    }
+  },
+  "verification_boundary": "完整检查CoNLL-U的结构和词级时标字段。抽检两份链接录音的文件完整性与时标范围；转写精度、参考录音的逐词对齐和标注判断需另核。"
+}

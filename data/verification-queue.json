@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-11-25",
-  "catalog_version": "2.5.26",
+  "generated_on": "2026-11-27",
+  "catalog_version": "2.5.27",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 215,
+    "main_resource_count": 216,
     "main_by_check_state": {
       "documentation_only": 100,
       "file_preview": 2,
-      "selected_file_checked": 100,
+      "selected_file_checked": 101,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 107,
+    "main_with_recorded_file_reads": 108,
     "main_without_recorded_file_reads": 108,
     "osf_associated_main_count": 77,
     "remaining_candidate_count": 11,
@@ -7628,6 +7628,71 @@
           "sha256": "4c284e6f0df5d23fda03fe57cbe91c6aa688dfdf55be6494effc86bd672c68a5",
           "checked_on": "2026-11-25",
           "result": "抽取并校验成员phenotype/stimuli_questionnaire_scores.tsv，读取155条参与者×视频评分。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R216",
+      "name": "UD Naija NSC（尼日利亚皮钦语口语依存树库）",
+      "category": "syntax",
+      "source_url": "https://universaldependencies.org/treebanks/pcm_nsc/index.html",
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-27",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-train.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "13016a06419c3eca7b713707d33235f7d8e695f4",
+          "sha256": "a0332cdd17c24e812739683cfbd7eaab4d6c8f1efcb94aa9bc886b1f7c25aa27",
+          "checked_on": "2026-11-27",
+          "result": "完整解析训练集，含7,279个句段和111,916个词元。核对基本依存树、词级时标与录音引用。"
+        },
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-dev.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "4136240f501a908f52201b71396f37be81d2ea2d",
+          "sha256": "58464c52306947943e2481d78bd726ab10aafd7d33a41124b04a88c88de6138f",
+          "checked_on": "2026-11-27",
+          "result": "完整解析开发集，含990个句段和14,571个词元。核对基本依存树、词级时标与录音引用。"
+        },
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-test.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "blob_sha": "dd1cd78b3c827d1c67e660890857ca9412da6a09",
+          "sha256": "a34ab2014316f799ea64a898adf0cd4c7cc409db836d5e9e1e5a3fdd402f6f4c",
+          "checked_on": "2026-11-27",
+          "result": "完整解析测试集，含972个句段和14,350个词元。核对基本依存树、词级时标与录音引用。"
+        },
+        {
+          "url": "https://naijasyncor.huma-num.fr/carte/mp3/ENU_13_School-Life_DG.mp3",
+          "read_scope": "complete_audio_frames",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "c9c4ae8315524559bedf7be372cfe2cce3e234b29e9aadee28f5d271be9988d4",
+          "checked_on": "2026-11-27",
+          "result": "完整解码对话MP3。音频144.953秒，最晚词元终点143.100秒。"
+        },
+        {
+          "url": "https://naijasyncor.huma-num.fr/carte/mp3/BEN_34_Tale_MG.mp3",
+          "read_scope": "complete_audio_frames",
+          "file_role": "empirical_or_norm_data",
+          "sha256": "d9c2ba50fd1601deb81c707213cb23873b484eaddae747d9ab8a8efa67e241cd",
+          "checked_on": "2026-11-27",
+          "result": "完整解码独白MP3。音频137.091秒，最晚词元终点134.720秒。"
         }
       ],
       "osf_audit": null,

@@ -46,6 +46,7 @@
 | [R202 MCVF + PPCHF（历史法语树库）](../catalog/diachronic-parallel-syntax.md#r202) | 依据共享的主句、从句和主语成分标注，按日期与韵文或散文分组比较历史法语词序。 | 按文本和底本分组，区别主从句与显性主语。合并MCVF 2.0和PPCHF 1.0时只计一次Cassidorus。Pseudo-Turpin两个选段在同一底本中相邻。 | 已完整检查选定文件；全库未验收 |
 | [R203 KIParla Forest（意大利语会话依存树库）](../catalog/syntax.md#r203) | 研究真实会话的句内依存、修复与跨话轮结构。用Coconstruct和Backchannel查目标词，借原转写追踪话轮及重叠。 | 按会话及说话人分组比较。区分表层词元、句法词和跨句段的互动关系。开发集与测试集有一个共同的说话人编号。 | 已完整检查选定文件；全库未验收 |
 | [R204 PDTSC 2.0（捷克语自发对话依存树库）](../catalog/syntax.md#r204) | 在同一段捷克语口语内对照逐词转写和人工整理文本，研究传统断句及口语修复如何改变可观察的结构分布。借深层标注追踪语义角色和共指。 | a层依存来自整理后文本。按访谈来源和说话人分组，检查w、z对齐缺失，合并PDT-C或UD前按共享来源去重。 | 已完整检查选定文件；全库未验收 |
+| [R216 UD Naija NSC（尼日利亚皮钦语口语依存树库）](../catalog/syntax.md#r216) | 从同一依存弧提取词位距离和两端起点的毫秒差。可按对话、独白与关系类型比较两种距离指标。 | 指定是否把宏句法标记计入词位，筛选有效的端点时标，按录音和说话人分组。SUD与UD按同一批语料处理。 | 已完整检查选定文件；全库未验收 |
 
 ```sh
 python3 scripts/query.py --need structural-distribution
@@ -150,7 +151,7 @@ python3 scripts/query.py --need diachronic-mechanisms
 | 派生自（`derived_from`） | 4 |
 | 同一批被试（`same_participants`） | 0 |
 | 同一套材料（`same_materials`） | 1 |
-| 子集（`subset_of`） | 5 |
+| 子集（`subset_of`） | 6 |
 | 已验证可连接（`verified_join`） | 0 |
 
 0表示尚未记录有充分依据的关系，不表示已证明不存在。“已验证可连接”必须另外记录两个文件的版本、完整文件哈希、连接键、匹配诊断和实际检查报告；仅共享词形、语言标识或提示词不能满足这个条件。定义与维护方法见[字段说明](data-dictionary.md#资源关系)。

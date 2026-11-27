@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.26",
-  "updated_on": "2026-11-25",
+  "catalog_version": "2.5.27",
+  "updated_on": "2026-11-27",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 215,
+  "resource_count": 216,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -207,6 +207,11 @@
           "resource_id": "R204",
           "use_for": "在同一段捷克语口语内对照逐词转写和人工整理文本，研究传统断句及口语修复如何改变可观察的结构分布。借深层标注追踪语义角色和共指。",
           "check_before_use": "a层依存来自整理后文本。按访谈来源和说话人分组，检查w、z对齐缺失，合并PDT-C或UD前按共享来源去重。"
+        },
+        {
+          "resource_id": "R216",
+          "use_for": "从同一依存弧提取词位距离和两端起点的毫秒差。可按对话、独白与关系类型比较两种距离指标。",
+          "check_before_use": "指定是否把宏句法标记计入词位，筛选有效的端点时标，按录音和说话人分组。SUD与UD按同一批语料处理。"
         }
       ]
     },
@@ -14357,6 +14362,127 @@
           }
         ]
       }
+    },
+    {
+      "id": "R216",
+      "name": "UD Naija NSC（尼日利亚皮钦语口语依存树库）",
+      "category": "syntax",
+      "entry_type": "dataset",
+      "language_scope": "尼日利亚皮钦语口语。记录编号区分8份对话和80份独白，句段有英语译文。",
+      "language_codes": [
+        "pcm"
+      ],
+      "data_type": "UD CoNLL-U，含人工依存标注的UD转换、录音链接与说话人字段。同一词元行的MISC含WordAlignmentBegin和WordAlignmentEnd毫秒时标。",
+      "description": "UD 2.19固定版有9,241个句段、140,837个词元和88个录音编号。词元数包含标点与宏句法边界标记。依存标注由NaijaSynCor的SUD转换后发布。",
+      "access_mode": "open_data",
+      "access_notes": "训练、开发和测试集可匿名下载。句段的sound_url指向项目站MP3，已抽检一段对话和一段独白。",
+      "license_note": "固定版树库标为CC BY-SA 4.0，适用署名与相同方式共享。录音复用条件需按原项目核对。",
+      "limitations": "时标覆盖全体词元，其中4个非标点词元时长为零，5个标点时标逆序。分析句法距离与录音间隔时区分标点、非标点和宏句法边界。对话与独白样本量不均。SUD 2.18共享全部句段、词元、译文和录音时标，合并时按同一材料去重。",
+      "source_url": "https://universaldependencies.org/treebanks/pcm_nsc/index.html",
+      "additional_urls": [
+        "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c",
+        "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/stats.xml",
+        "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/LICENSE.txt",
+        "https://www.ifra-nigeria.org/research/former-projects/183-naijasyncor-a-corpus-based-macro-syntactic-study-of-naija-nigerian-pidgin",
+        "https://github.com/surfacesyntacticud/SUD_Naija-NSC/tree/e247d2c84d3f4b4a88eb4cf757e6f38de18041a1",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/naija-nsc-file-check-2026-11-27.json"
+      ],
+      "tags": [
+        "尼日利亚皮钦语",
+        "口语",
+        "依存树库",
+        "对话",
+        "独白",
+        "词级时标",
+        "录音",
+        "UD"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-11-27",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://universaldependencies.org/treebanks/pcm_nsc/index.html",
+          "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c",
+          "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/stats.xml",
+          "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/LICENSE.txt",
+          "https://github.com/surfacesyntacticud/SUD_Naija-NSC/tree/e247d2c84d3f4b4a88eb4cf757e6f38de18041a1",
+          "https://www.ifra-nigeria.org/research/former-projects/183-naijasyncor-a-corpus-based-macro-syntactic-study-of-naija-nigerian-pidgin"
+        ],
+        "note": "完整解析UD 2.19三个分集及同版按录音拆分的88份CoNLL-U，按固定stats.xml复算。与SUD 2.18比较时，两个快照的时标字段名不同，9,241个句段的词元和时标完全对应。完整解码两份录音并核对时标范围。全库转写与逐词对齐准确性待查。详见data/naija-nsc-file-check-2026-11-27.json。",
+        "file_checks": [
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-train.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "13016a06419c3eca7b713707d33235f7d8e695f4",
+            "sha256": "a0332cdd17c24e812739683cfbd7eaab4d6c8f1efcb94aa9bc886b1f7c25aa27",
+            "checked_on": "2026-11-27",
+            "result": "完整解析训练集，含7,279个句段和111,916个词元。核对基本依存树、词级时标与录音引用。"
+          },
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-dev.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "4136240f501a908f52201b71396f37be81d2ea2d",
+            "sha256": "58464c52306947943e2481d78bd726ab10aafd7d33a41124b04a88c88de6138f",
+            "checked_on": "2026-11-27",
+            "result": "完整解析开发集，含990个句段和14,571个词元。核对基本依存树、词级时标与录音引用。"
+          },
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Naija-NSC/blob/48ce3c740a4a582168472ce9436c23c39487317c/pcm_nsc-ud-test.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "blob_sha": "dd1cd78b3c827d1c67e660890857ca9412da6a09",
+            "sha256": "a34ab2014316f799ea64a898adf0cd4c7cc409db836d5e9e1e5a3fdd402f6f4c",
+            "checked_on": "2026-11-27",
+            "result": "完整解析测试集，含972个句段和14,350个词元。核对基本依存树、词级时标与录音引用。"
+          },
+          {
+            "url": "https://naijasyncor.huma-num.fr/carte/mp3/ENU_13_School-Life_DG.mp3",
+            "read_scope": "complete_audio_frames",
+            "file_role": "empirical_or_norm_data",
+            "sha256": "c9c4ae8315524559bedf7be372cfe2cce3e234b29e9aadee28f5d271be9988d4",
+            "checked_on": "2026-11-27",
+            "result": "完整解码对话MP3。音频144.953秒，最晚词元终点143.100秒。"
+          },
+          {
+            "url": "https://naijasyncor.huma-num.fr/carte/mp3/BEN_34_Tale_MG.mp3",
+            "read_scope": "complete_audio_frames",
+            "file_role": "empirical_or_norm_data",
+            "sha256": "d9c2ba50fd1601deb81c707213cb23873b484eaddae747d9ab8a8efa67e241cd",
+            "checked_on": "2026-11-27",
+            "result": "完整解码独白MP3。音频137.091秒，最晚词元终点134.720秒。"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "subset_of",
+          "target_id": "R059",
+          "direction": "source_to_target",
+          "scope": "Universal Dependencies发行集合中的尼日利亚皮钦语Naija NSC树库。",
+          "evidence": {
+            "basis": "documentation",
+            "checked_on": "2026-11-27",
+            "summary": "UD官方树库页列出Naija NSC为发行集的组成项。本次实查UD 2.19三个分集。",
+            "urls": [
+              "https://universaldependencies.org/treebanks/pcm_nsc/index.html",
+              "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c"
+            ]
+          }
+        }
+      ]
     }
   ]
 }

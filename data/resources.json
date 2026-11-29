@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.27",
-  "updated_on": "2026-11-27",
+  "catalog_version": "2.5.28",
+  "updated_on": "2026-11-29",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 216,
+  "resource_count": 217,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -212,6 +212,11 @@
           "resource_id": "R216",
           "use_for": "从同一依存弧提取词位距离和两端起点的毫秒差。可按对话、独白与关系类型比较两种距离指标。",
           "check_before_use": "指定是否把宏句法标记计入词位，筛选有效的端点时标，按录音和说话人分组。SUD与UD按同一批语料处理。"
+        },
+        {
+          "resource_id": "R217",
+          "use_for": "在同一来源内比较韩语学习者作文的从句、论元结构和依存距离。KH可按课堂水平分层，ARG可按母语分层。",
+          "check_before_use": "使用各来源的sent_id规则并核对作者与作文编号。KL的H_P与H_T保留原组码，ARG开发集只覆盖英、日语母语者。"
         }
       ]
     },
@@ -14479,6 +14484,114 @@
             "urls": [
               "https://universaldependencies.org/treebanks/pcm_nsc/index.html",
               "https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R217",
+      "name": "UD Korean–KSL（韩语二语学习者依存树库）",
+      "category": "syntax",
+      "entry_type": "dataset",
+      "language_scope": "韩语二语与传承语学习者书面文本。KH按课堂水平A1–C2分组。KL的fb、fi、hb为学习者组别。ARG议论文按中文、捷克语、英语和日语母语分组。",
+      "language_codes": [
+        "ko"
+      ],
+      "data_type": "CoNLL-U作文句段、人工UD依存关系与源别分组ID。UPOS经转换和人工修订，另有形态标签及部分学习者错误标记。",
+      "description": "UD 2.19含17,369句、155,104个词元。KH有12,058句，KL有1,356句，ARG有3,955句。各来源的分组信息编码在sent_id中。",
+      "access_mode": "open_data",
+      "access_notes": "固定版训练、开发和测试CoNLL-U可匿名下载，项目同时发布标注手册。",
+      "license_note": "该版树库许可为CC BY-SA 4.0，适用署名和相同方式共享。",
+      "limitations": "三批材料分别记录课堂水平、学习者组别和母语，分析以来源为单位。KL中297句使用H_P，140句使用H_T。固定版README只解释fb、fi、hb。H_P和H_T按原代码保留。ARG开发集只有英语和日语母语组。文件没有独立的作者或作文字段，抽样与建模时需核对来源编号。训练和测试集共有140种完全相同的text字串。",
+      "source_url": "https://universaldependencies.org/treebanks/ko_ksl/index.html",
+      "additional_urls": [
+        "https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb",
+        "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/stats.xml",
+        "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/LICENSE.txt",
+        "https://nlpxl2korean.github.io/UD-KSL/",
+        "https://github.com/NLPxL2Korean/UD-KSL",
+        "https://aclanthology.org/2024.lrec-main.332/",
+        "https://aclanthology.org/2025.law-1.9/",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/korean-ksl-file-check-2026-11-29.json"
+      ],
+      "tags": [
+        "韩语",
+        "学习者写作",
+        "二语习得",
+        "传承语",
+        "依存树库",
+        "课堂水平",
+        "母语分组",
+        "UD"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-11-29",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://universaldependencies.org/treebanks/ko_ksl/index.html",
+          "https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb",
+          "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/stats.xml",
+          "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/LICENSE.txt",
+          "https://nlpxl2korean.github.io/UD-KSL/",
+          "https://aclanthology.org/2024.lrec-main.332/",
+          "https://aclanthology.org/2025.law-1.9/"
+        ],
+        "note": "完整解析UD 2.19三个分集并复算，核对全部句段ID、基本依存树与三批组码。各组及各分集计数、跨分集重复字串和错误标记见data/korean-ksl-file-check-2026-11-29.json。句法标签的逐条语言学准确性与错误标注覆盖留待专项核验。",
+        "file_checks": [
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-train.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-11-29",
+            "blob_sha": "3e92029bac2ebc9f0b45814b83904684072d5fd6",
+            "sha256": "80659ebe423e6b39fdcd4a5eed3251de5f78b3ddede837f69cf98934e1f5c8bd",
+            "result": "完整读取训练集，含14,076句、125,950词元。核对基本依存树及句段ID里的来源和组码。"
+          },
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-dev.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-11-29",
+            "blob_sha": "eff8a689c1dad1231ac5d342ebb78742f6327fa3",
+            "sha256": "b986979df5137ab1554e7c38a0d7257ce7182a7e76eb82b586610733a289e15b",
+            "result": "完整读取开发集，含1,480句、12,852词元。核对基本依存树及句段ID里的来源和组码。"
+          },
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-test.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-11-29",
+            "blob_sha": "637d4405a89b41439b63cc175ec20ae666227905",
+            "sha256": "62574d11b83f62217494a53fd2a7cbf75b7fc3fe5df74021a91e66df65149033",
+            "result": "完整读取测试集，含1,813句、16,302词元。核对基本依存树及句段ID里的来源和组码。"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "subset_of",
+          "target_id": "R059",
+          "direction": "source_to_target",
+          "scope": "Universal Dependencies发行集合中的韩语KSL树库。",
+          "evidence": {
+            "basis": "documentation",
+            "checked_on": "2026-11-29",
+            "summary": "官方页列为UD树库，自2.15起纳入发行。本次实查2.19的三个分集。",
+            "urls": [
+              "https://universaldependencies.org/treebanks/ko_ksl/index.html",
+              "https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb"
             ]
           }
         }

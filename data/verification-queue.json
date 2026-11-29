@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-11-27",
-  "catalog_version": "2.5.27",
+  "generated_on": "2026-11-29",
+  "catalog_version": "2.5.28",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 216,
+    "main_resource_count": 217,
     "main_by_check_state": {
       "documentation_only": 100,
       "file_preview": 2,
-      "selected_file_checked": 101,
+      "selected_file_checked": 102,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 108,
+    "main_with_recorded_file_reads": 109,
     "main_without_recorded_file_reads": 108,
     "osf_associated_main_count": 77,
     "remaining_candidate_count": 11,
@@ -7693,6 +7693,55 @@
           "sha256": "d9c2ba50fd1601deb81c707213cb23873b484eaddae747d9ab8a8efa67e241cd",
           "checked_on": "2026-11-27",
           "result": "完整解码独白MP3。音频137.091秒，最晚词元终点134.720秒。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R217",
+      "name": "UD Korean–KSL（韩语二语学习者依存树库）",
+      "category": "syntax",
+      "source_url": "https://universaldependencies.org/treebanks/ko_ksl/index.html",
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-11-29",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-train.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "checked_on": "2026-11-29",
+          "blob_sha": "3e92029bac2ebc9f0b45814b83904684072d5fd6",
+          "sha256": "80659ebe423e6b39fdcd4a5eed3251de5f78b3ddede837f69cf98934e1f5c8bd",
+          "result": "完整读取训练集，含14,076句、125,950词元。核对基本依存树及句段ID里的来源和组码。"
+        },
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-dev.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "checked_on": "2026-11-29",
+          "blob_sha": "eff8a689c1dad1231ac5d342ebb78742f6327fa3",
+          "sha256": "b986979df5137ab1554e7c38a0d7257ce7182a7e76eb82b586610733a289e15b",
+          "result": "完整读取开发集，含1,480句、12,852词元。核对基本依存树及句段ID里的来源和组码。"
+        },
+        {
+          "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-test.conllu",
+          "read_scope": "complete_conllu",
+          "file_role": "corpus_derived_data",
+          "checked_on": "2026-11-29",
+          "blob_sha": "637d4405a89b41439b63cc175ec20ae666227905",
+          "sha256": "62574d11b83f62217494a53fd2a7cbf75b7fc3fe5df74021a91e66df65149033",
+          "result": "完整读取测试集，含1,813句、16,302词元。核对基本依存树及句段ID里的来源和组码。"
         }
       ],
       "osf_audit": null,

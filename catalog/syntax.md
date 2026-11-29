@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共42个入口。资料状态与文件验收范围分别记录。
+共43个入口。资料状态与文件验收范围分别记录。
 
 <a id="r059"></a>
 
@@ -44,6 +44,7 @@ CoNLL-U格式的跨语言标注树库，适合依存关系、句法分布和标�
 | 包含子集 | [R201 IcePaHC（冰岛语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r201) | R201 → R059 | 限UD Icelandic-IcePaHC转换版作为UD发行集合成员。原始Penn树库的下载与许可见CLARIN。 | 说明核对，2026-11-22；UD官方列出IcePaHC的自动转换来源及发行信息。本次核对的是UD 2.19。 [来源1](https://universaldependencies.org/treebanks/is_icepahc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Icelandic-IcePaHC/tree/3b1f220d49ae92ad5fbf6fc938e0d2be4651aed6) |
 | 包含子集 | [R203 KIParla Forest（意大利语会话依存树库）](../catalog/syntax.md#r203) | R203 → R059 | UD发行集合中的意大利语KIParla Forest树库。 | 说明核对，2026-11-24；UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。 [来源1](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html) [来源2](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599) |
 | 包含子集 | [R216 UD Naija NSC（尼日利亚皮钦语口语依存树库）](../catalog/syntax.md#r216) | R216 → R059 | Universal Dependencies发行集合中的尼日利亚皮钦语Naija NSC树库。 | 说明核对，2026-11-27；UD官方树库页列出Naija NSC为发行集的组成项。本次实查UD 2.19三个分集。 [来源1](https://universaldependencies.org/treebanks/pcm_nsc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c) |
+| 包含子集 | [R217 UD Korean–KSL（韩语二语学习者依存树库）](../catalog/syntax.md#r217) | R217 → R059 | Universal Dependencies发行集合中的韩语KSL树库。 | 说明核对，2026-11-29；官方页列为UD树库，自2.15起纳入发行。本次实查2.19的三个分集。 [来源1](https://universaldependencies.org/treebanks/ko_ksl/index.html) [来源2](https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb) |
 
 待核实关联：[R002 CHILDES（附childes-db接口）](../catalog/child-language.md#r002)、[R045 WALS](../catalog/crossling-cultural.md#r045)、[R046 Grambank](../catalog/crossling-cultural.md#r046)、[R062 CHILDES Treebank / Pearl–Sprouse（成分句法）](../catalog/syntax.md#r062)、[R194 Indiana Parsed Corpus of Historical High German（IPCHG，高地德语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r194)、[R195 BHSA（希伯来圣经形态句法语料库）](../catalog/syntax.md#r195)。仅保留原目录线索，未确认五类关系或具体文件可连接。
 
@@ -1281,4 +1282,47 @@ UD 2.19固定版有9,241个句段、140,837个词元和88个录音编号。词�
 | 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
 | --- | --- | --- | --- | --- |
 | 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R216 → R059 | Universal Dependencies发行集合中的尼日利亚皮钦语Naija NSC树库。 | 说明核对，2026-11-27；UD官方树库页列出Naija NSC为发行集的组成项。本次实查UD 2.19三个分集。 [来源1](https://universaldependencies.org/treebanks/pcm_nsc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c) |
+
+<a id="r217"></a>
+
+## UD Korean–KSL（韩语二语学习者依存树库）
+
+**R217** · 数据集 · 有数据发布说明
+
+UD 2.19含17,369句、155,104个词元。KH有12,058句，KL有1,356句，ARG有3,955句。各来源的分组信息编码在sent_id中。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 韩语二语与传承语学习者书面文本。KH按课堂水平A1–C2分组。KL的fb、fi、hb为学习者组别。ARG议论文按中文、捷克语、英语和日语母语分组。 |
+| 数据性质 | CoNLL-U作文句段、人工UD依存关系与源别分组ID。UPOS经转换和人工修订，另有形态标签及部分学习者错误标记。；语料与标注 |
+| 获取方式 | 公开数据入口：固定版训练、开发和测试CoNLL-U可匿名下载，项目同时发布标注手册。 |
+| 许可 | 该版树库许可为CC BY-SA 4.0，适用署名和相同方式共享。 |
+| 使用边界 | 三批材料分别记录课堂水平、学习者组别和母语，分析以来源为单位。KL中297句使用H_P，140句使用H_T。固定版README只解释fb、fi、hb。H_P和H_T按原代码保留。ARG开发集只有英语和日语母语组。文件没有独立的作者或作文字段，抽样与建模时需核对来源编号。训练和测试集共有140种完全相同的text字串。 |
+| 标签 | 韩语、学习者写作、二语习得、传承语、依存树库、课堂水平、母语分组、UD |
+| 平台 | project_website, github |
+| 核对依据 | 作者仓库说明；2026-11-29 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 完整解析UD 2.19三个分集并复算，核对全部句段ID、基本依存树与三批组码。各组及各分集计数、跨分集重复字串和错误标记见data/korean-ksl-file-check-2026-11-29.json。句法标签的逐条语言学准确性与错误标注覆盖留待专项核验。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://universaldependencies.org/treebanks/ko_ksl/index.html)
+
+补充及核对来源：
+
+- [来源 1](https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb)
+- [来源 2](https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/stats.xml)
+- [来源 3](https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/LICENSE.txt)
+- [来源 4](https://nlpxl2korean.github.io/UD-KSL/)
+- [来源 5](https://github.com/NLPxL2Korean/UD-KSL)
+- [来源 6](https://aclanthology.org/2024.lrec-main.332/)
+- [来源 7](https://aclanthology.org/2025.law-1.9/)
+- [来源 8](https://github.com/leo11wu/open-language-resources/blob/main/data/korean-ksl-file-check-2026-11-29.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
+
+资源关系（有依据）：
+
+| 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
+| --- | --- | --- | --- | --- |
+| 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R217 → R059 | Universal Dependencies发行集合中的韩语KSL树库。 | 说明核对，2026-11-29；官方页列为UD树库，自2.15起纳入发行。本次实查2.19的三个分集。 [来源1](https://universaldependencies.org/treebanks/ko_ksl/index.html) [来源2](https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb) |
 

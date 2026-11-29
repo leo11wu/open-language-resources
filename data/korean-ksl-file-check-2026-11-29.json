@@ -1,0 +1,891 @@
+{
+  "resource_id": "R217",
+  "resource": "UD Korean-KSL",
+  "checked_on": "2026-11-29",
+  "download": {
+    "version": "UD 2.19",
+    "pinned_commit": "56a4ab142c3694d940a636b059fa4bb5529784fb",
+    "tree": "https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb",
+    "archive": "https://codeload.github.com/UniversalDependencies/UD_Korean-KSL/tar.gz/56a4ab142c3694d940a636b059fa4bb5529784fb",
+    "http_status": 200,
+    "archive_sha256": "3463b2510e55314b08fb102639ac064c01a2a16702c219bd86b779b95114ed1c",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/LICENSE.txt",
+    "stats_url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/stats.xml"
+  },
+  "documentation": {
+    "summary": "https://universaldependencies.org/treebanks/ko_ksl/index.html",
+    "annotation_guide": "https://nlpxl2korean.github.io/UD-KSL/",
+    "original_annotation_paper": "https://aclanthology.org/2024.lrec-main.332/",
+    "upos_alignment_paper": "https://aclanthology.org/2025.law-1.9/",
+    "project_repository": "https://github.com/NLPxL2Korean/UD-KSL",
+    "kolla": "https://cl.indiana.edu/~kolla/"
+  },
+  "release_summary": {
+    "sentences": 17369,
+    "tokens": 155104,
+    "words": 155104,
+    "punct": 18750,
+    "typo_yes": 5623,
+    "misc_learner_error_rows": 62,
+    "unique_sentence_ids": 17369,
+    "by_source": {
+      "KH": {
+        "sentences": 12058,
+        "tokens": 100969,
+        "words": 100969,
+        "punct": 13031,
+        "typo_yes": 3729,
+        "misc_learner_error_rows": 45
+      },
+      "KL": {
+        "sentences": 1356,
+        "tokens": 11567,
+        "words": 11567,
+        "punct": 1468,
+        "typo_yes": 496,
+        "misc_learner_error_rows": 4
+      },
+      "ARG": {
+        "sentences": 3955,
+        "tokens": 42568,
+        "words": 42568,
+        "punct": 4251,
+        "typo_yes": 1398,
+        "misc_learner_error_rows": 13
+      }
+    },
+    "exact_text_strings_overlapping_between_splits": {
+      "train_dev": 120,
+      "train_test": 140,
+      "dev_test": 29
+    }
+  },
+  "group_schemes": {
+    "KH": {
+      "name": "Kyung Hee",
+      "field": "classroom_proficiency",
+      "values": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "counts": {
+        "A1": {
+          "sentences": 1355,
+          "tokens": 7290,
+          "words": 7290,
+          "punct": 1364,
+          "typo_yes": 351,
+          "misc_learner_error_rows": 7,
+          "sentences_by_split": {
+            "train": 1054,
+            "dev": 141,
+            "test": 160
+          }
+        },
+        "A2": {
+          "sentences": 3017,
+          "tokens": 19574,
+          "words": 19574,
+          "punct": 3178,
+          "typo_yes": 714,
+          "misc_learner_error_rows": 12,
+          "sentences_by_split": {
+            "train": 2440,
+            "dev": 289,
+            "test": 288
+          }
+        },
+        "B1": {
+          "sentences": 2157,
+          "tokens": 17230,
+          "words": 17230,
+          "punct": 2187,
+          "typo_yes": 776,
+          "misc_learner_error_rows": 8,
+          "sentences_by_split": {
+            "train": 1709,
+            "dev": 214,
+            "test": 234
+          }
+        },
+        "B2": {
+          "sentences": 2929,
+          "tokens": 30368,
+          "words": 30368,
+          "punct": 3224,
+          "typo_yes": 1070,
+          "misc_learner_error_rows": 12,
+          "sentences_by_split": {
+            "train": 2354,
+            "dev": 288,
+            "test": 287
+          }
+        },
+        "C1": {
+          "sentences": 1433,
+          "tokens": 13245,
+          "words": 13245,
+          "punct": 1645,
+          "typo_yes": 348,
+          "misc_learner_error_rows": 2,
+          "sentences_by_split": {
+            "train": 1136,
+            "dev": 147,
+            "test": 150
+          }
+        },
+        "C2": {
+          "sentences": 1167,
+          "tokens": 13262,
+          "words": 13262,
+          "punct": 1433,
+          "typo_yes": 470,
+          "misc_learner_error_rows": 4,
+          "sentences_by_split": {
+            "train": 957,
+            "dev": 110,
+            "test": 100
+          }
+        }
+      }
+    },
+    "KL": {
+      "name": "KoLLA prefix",
+      "field": "learner_group_or_additional_id_code",
+      "values": [
+        "fb",
+        "fi",
+        "hb",
+        "H_P",
+        "H_T"
+      ],
+      "readme_values": [
+        "fb",
+        "fi",
+        "hb"
+      ],
+      "counts": {
+        "fb": {
+          "sentences": 333,
+          "tokens": 1825,
+          "words": 1825,
+          "punct": 361,
+          "typo_yes": 80,
+          "misc_learner_error_rows": 1,
+          "sentences_by_split": {
+            "train": 241,
+            "dev": 48,
+            "test": 44
+          }
+        },
+        "fi": {
+          "sentences": 374,
+          "tokens": 3746,
+          "words": 3746,
+          "punct": 431,
+          "typo_yes": 154,
+          "misc_learner_error_rows": 3,
+          "sentences_by_split": {
+            "train": 260,
+            "dev": 57,
+            "test": 57
+          }
+        },
+        "hb": {
+          "sentences": 212,
+          "tokens": 1531,
+          "words": 1531,
+          "punct": 242,
+          "typo_yes": 98,
+          "sentences_by_split": {
+            "train": 172,
+            "dev": 17,
+            "test": 23
+          }
+        },
+        "H_P": {
+          "sentences": 297,
+          "tokens": 3087,
+          "words": 3087,
+          "punct": 296,
+          "typo_yes": 102,
+          "sentences_by_split": {
+            "train": 236,
+            "dev": 33,
+            "test": 28
+          }
+        },
+        "H_T": {
+          "sentences": 140,
+          "tokens": 1378,
+          "words": 1378,
+          "punct": 138,
+          "typo_yes": 62,
+          "sentences_by_split": {
+            "train": 109,
+            "dev": 15,
+            "test": 16
+          }
+        }
+      }
+    },
+    "ARG": {
+      "name": "argumentative essays",
+      "field": "first_language",
+      "values": [
+        "CHN",
+        "CZH",
+        "ENG",
+        "JPN"
+      ],
+      "counts": {
+        "CHN": {
+          "sentences": 679,
+          "tokens": 7896,
+          "words": 7896,
+          "punct": 755,
+          "typo_yes": 305,
+          "misc_learner_error_rows": 6,
+          "sentences_by_split": {
+            "train": 600,
+            "dev": 0,
+            "test": 79
+          }
+        },
+        "CZH": {
+          "sentences": 1021,
+          "tokens": 10436,
+          "words": 10436,
+          "punct": 1085,
+          "typo_yes": 334,
+          "misc_learner_error_rows": 3,
+          "sentences_by_split": {
+            "train": 906,
+            "dev": 0,
+            "test": 115
+          }
+        },
+        "ENG": {
+          "sentences": 1446,
+          "tokens": 15271,
+          "words": 15271,
+          "punct": 1618,
+          "typo_yes": 557,
+          "misc_learner_error_rows": 4,
+          "sentences_by_split": {
+            "train": 1249,
+            "dev": 51,
+            "test": 146
+          }
+        },
+        "JPN": {
+          "sentences": 809,
+          "tokens": 8965,
+          "words": 8965,
+          "punct": 793,
+          "typo_yes": 202,
+          "sentences_by_split": {
+            "train": 653,
+            "dev": 70,
+            "test": 86
+          }
+        }
+      }
+    }
+  },
+  "group_code_glosses": {
+    "fb": "foreign beginners",
+    "fi": "foreign intermediates",
+    "hb": "heritage beginners",
+    "H_P": "additional ID code, no definition in fixed README",
+    "H_T": "additional ID code, no definition in fixed README",
+    "CHN": "Chinese",
+    "CZH": "Czech",
+    "ENG": "English",
+    "JPN": "Japanese"
+  },
+  "splits": {
+    "train": {
+      "file": "ko_ksl-ud-train.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-train.conllu",
+      "size_bytes": 7703734,
+      "git_blob_sha": "3e92029bac2ebc9f0b45814b83904684072d5fd6",
+      "sha256": "80659ebe423e6b39fdcd4a5eed3251de5f78b3ddede837f69cf98934e1f5c8bd",
+      "sentences": 14076,
+      "tokens": 125950,
+      "words": 125950,
+      "punct": 15229,
+      "typo_yes": 4577,
+      "misc_learner_error_rows": 57,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "comment_fields": {
+        "sent_id": 14076,
+        "text": 14076
+      },
+      "comment_formatting_exceptions": {
+        "text_nonstandard_separator": 3
+      },
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 14076
+      },
+      "misc_field_counts": {
+        "Comment": 57,
+        "SpaceAfter": 15352,
+        "SpacingError": 1
+      },
+      "by_source": {
+        "KH": {
+          "sentences": 9650,
+          "tokens": 80753,
+          "words": 80753,
+          "punct": 10447,
+          "typo_yes": 2994,
+          "misc_learner_error_rows": 41
+        },
+        "KL": {
+          "sentences": 1018,
+          "tokens": 8576,
+          "words": 8576,
+          "punct": 1107,
+          "typo_yes": 365,
+          "misc_learner_error_rows": 4
+        },
+        "ARG": {
+          "sentences": 3408,
+          "tokens": 36621,
+          "words": 36621,
+          "punct": 3675,
+          "typo_yes": 1218,
+          "misc_learner_error_rows": 12
+        }
+      },
+      "by_group": {
+        "KH": {
+          "A1": {
+            "sentences": 1054,
+            "tokens": 5689,
+            "words": 5689,
+            "punct": 1061,
+            "typo_yes": 283,
+            "misc_learner_error_rows": 5
+          },
+          "A2": {
+            "sentences": 2440,
+            "tokens": 15815,
+            "words": 15815,
+            "punct": 2577,
+            "typo_yes": 578,
+            "misc_learner_error_rows": 12
+          },
+          "B1": {
+            "sentences": 1709,
+            "tokens": 13689,
+            "words": 13689,
+            "punct": 1729,
+            "typo_yes": 612,
+            "misc_learner_error_rows": 8
+          },
+          "B2": {
+            "sentences": 2354,
+            "tokens": 24280,
+            "words": 24280,
+            "punct": 2592,
+            "typo_yes": 852,
+            "misc_learner_error_rows": 10
+          },
+          "C1": {
+            "sentences": 1136,
+            "tokens": 10521,
+            "words": 10521,
+            "punct": 1302,
+            "typo_yes": 282,
+            "misc_learner_error_rows": 2
+          },
+          "C2": {
+            "sentences": 957,
+            "tokens": 10759,
+            "words": 10759,
+            "punct": 1186,
+            "typo_yes": 387,
+            "misc_learner_error_rows": 4
+          }
+        },
+        "KL": {
+          "fb": {
+            "sentences": 241,
+            "tokens": 1292,
+            "words": 1292,
+            "punct": 263,
+            "typo_yes": 58,
+            "misc_learner_error_rows": 1
+          },
+          "fi": {
+            "sentences": 260,
+            "tokens": 2559,
+            "words": 2559,
+            "punct": 304,
+            "typo_yes": 100,
+            "misc_learner_error_rows": 3
+          },
+          "hb": {
+            "sentences": 172,
+            "tokens": 1246,
+            "words": 1246,
+            "punct": 197,
+            "typo_yes": 79,
+            "misc_learner_error_rows": 0
+          },
+          "H_P": {
+            "sentences": 236,
+            "tokens": 2423,
+            "words": 2423,
+            "punct": 235,
+            "typo_yes": 78,
+            "misc_learner_error_rows": 0
+          },
+          "H_T": {
+            "sentences": 109,
+            "tokens": 1056,
+            "words": 1056,
+            "punct": 108,
+            "typo_yes": 50,
+            "misc_learner_error_rows": 0
+          }
+        },
+        "ARG": {
+          "CHN": {
+            "sentences": 600,
+            "tokens": 6951,
+            "words": 6951,
+            "punct": 671,
+            "typo_yes": 278,
+            "misc_learner_error_rows": 5
+          },
+          "CZH": {
+            "sentences": 906,
+            "tokens": 9307,
+            "words": 9307,
+            "punct": 968,
+            "typo_yes": 305,
+            "misc_learner_error_rows": 3
+          },
+          "ENG": {
+            "sentences": 1249,
+            "tokens": 13211,
+            "words": 13211,
+            "punct": 1396,
+            "typo_yes": 487,
+            "misc_learner_error_rows": 4
+          },
+          "JPN": {
+            "sentences": 653,
+            "tokens": 7152,
+            "words": 7152,
+            "punct": 640,
+            "typo_yes": 148,
+            "misc_learner_error_rows": 0
+          }
+        }
+      },
+      "unique_nonempty_text_strings": 13403
+    },
+    "dev": {
+      "file": "ko_ksl-ud-dev.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-dev.conllu",
+      "size_bytes": 792444,
+      "git_blob_sha": "eff8a689c1dad1231ac5d342ebb78742f6327fa3",
+      "sha256": "b986979df5137ab1554e7c38a0d7257ce7182a7e76eb82b586610733a289e15b",
+      "sentences": 1480,
+      "tokens": 12852,
+      "words": 12852,
+      "punct": 1580,
+      "typo_yes": 481,
+      "misc_learner_error_rows": 2,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "comment_fields": {
+        "sent_id": 1480,
+        "text": 1480
+      },
+      "comment_formatting_exceptions": {},
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 1480
+      },
+      "misc_field_counts": {
+        "Comment": 2,
+        "SpaceAfter": 1590
+      },
+      "by_source": {
+        "KH": {
+          "sentences": 1189,
+          "tokens": 10108,
+          "words": 10108,
+          "punct": 1279,
+          "typo_yes": 374,
+          "misc_learner_error_rows": 2
+        },
+        "KL": {
+          "sentences": 170,
+          "tokens": 1532,
+          "words": 1532,
+          "punct": 182,
+          "typo_yes": 65,
+          "misc_learner_error_rows": 0
+        },
+        "ARG": {
+          "sentences": 121,
+          "tokens": 1212,
+          "words": 1212,
+          "punct": 119,
+          "typo_yes": 42,
+          "misc_learner_error_rows": 0
+        }
+      },
+      "by_group": {
+        "KH": {
+          "A1": {
+            "sentences": 141,
+            "tokens": 786,
+            "words": 786,
+            "punct": 141,
+            "typo_yes": 30,
+            "misc_learner_error_rows": 1
+          },
+          "A2": {
+            "sentences": 289,
+            "tokens": 1878,
+            "words": 1878,
+            "punct": 297,
+            "typo_yes": 70,
+            "misc_learner_error_rows": 0
+          },
+          "B1": {
+            "sentences": 214,
+            "tokens": 1713,
+            "words": 1713,
+            "punct": 216,
+            "typo_yes": 80,
+            "misc_learner_error_rows": 0
+          },
+          "B2": {
+            "sentences": 288,
+            "tokens": 3100,
+            "words": 3100,
+            "punct": 322,
+            "typo_yes": 122,
+            "misc_learner_error_rows": 1
+          },
+          "C1": {
+            "sentences": 147,
+            "tokens": 1307,
+            "words": 1307,
+            "punct": 165,
+            "typo_yes": 27,
+            "misc_learner_error_rows": 0
+          },
+          "C2": {
+            "sentences": 110,
+            "tokens": 1324,
+            "words": 1324,
+            "punct": 138,
+            "typo_yes": 45,
+            "misc_learner_error_rows": 0
+          }
+        },
+        "KL": {
+          "fb": {
+            "sentences": 48,
+            "tokens": 274,
+            "words": 274,
+            "punct": 50,
+            "typo_yes": 8,
+            "misc_learner_error_rows": 0
+          },
+          "fi": {
+            "sentences": 57,
+            "tokens": 608,
+            "words": 608,
+            "punct": 65,
+            "typo_yes": 32,
+            "misc_learner_error_rows": 0
+          },
+          "hb": {
+            "sentences": 17,
+            "tokens": 122,
+            "words": 122,
+            "punct": 20,
+            "typo_yes": 10,
+            "misc_learner_error_rows": 0
+          },
+          "H_P": {
+            "sentences": 33,
+            "tokens": 369,
+            "words": 369,
+            "punct": 33,
+            "typo_yes": 11,
+            "misc_learner_error_rows": 0
+          },
+          "H_T": {
+            "sentences": 15,
+            "tokens": 159,
+            "words": 159,
+            "punct": 14,
+            "typo_yes": 4,
+            "misc_learner_error_rows": 0
+          }
+        },
+        "ARG": {
+          "CHN": {},
+          "CZH": {},
+          "ENG": {
+            "sentences": 51,
+            "tokens": 503,
+            "words": 503,
+            "punct": 52,
+            "typo_yes": 15,
+            "misc_learner_error_rows": 0
+          },
+          "JPN": {
+            "sentences": 70,
+            "tokens": 709,
+            "words": 709,
+            "punct": 67,
+            "typo_yes": 27,
+            "misc_learner_error_rows": 0
+          }
+        }
+      },
+      "unique_nonempty_text_strings": 1474
+    },
+    "test": {
+      "file": "ko_ksl-ud-test.conllu",
+      "url": "https://github.com/UniversalDependencies/UD_Korean-KSL/blob/56a4ab142c3694d940a636b059fa4bb5529784fb/ko_ksl-ud-test.conllu",
+      "size_bytes": 996634,
+      "git_blob_sha": "637d4405a89b41439b63cc175ec20ae666227905",
+      "sha256": "62574d11b83f62217494a53fd2a7cbf75b7fc3fe5df74021a91e66df65149033",
+      "sentences": 1813,
+      "tokens": 16302,
+      "words": 16302,
+      "punct": 1941,
+      "typo_yes": 565,
+      "misc_learner_error_rows": 3,
+      "multiword_range_rows": 0,
+      "empty_node_rows": 0,
+      "comment_fields": {
+        "sent_id": 1813,
+        "text": 1813
+      },
+      "comment_formatting_exceptions": {},
+      "basic_dependency_graphs": {
+        "one_root_and_all_reachable": 1813
+      },
+      "misc_field_counts": {
+        "Comment": 3,
+        "SpaceAfter": 1960
+      },
+      "by_source": {
+        "KH": {
+          "sentences": 1219,
+          "tokens": 10108,
+          "words": 10108,
+          "punct": 1305,
+          "typo_yes": 361,
+          "misc_learner_error_rows": 2
+        },
+        "KL": {
+          "sentences": 168,
+          "tokens": 1459,
+          "words": 1459,
+          "punct": 179,
+          "typo_yes": 66,
+          "misc_learner_error_rows": 0
+        },
+        "ARG": {
+          "sentences": 426,
+          "tokens": 4735,
+          "words": 4735,
+          "punct": 457,
+          "typo_yes": 138,
+          "misc_learner_error_rows": 1
+        }
+      },
+      "by_group": {
+        "KH": {
+          "A1": {
+            "sentences": 160,
+            "tokens": 815,
+            "words": 815,
+            "punct": 162,
+            "typo_yes": 38,
+            "misc_learner_error_rows": 1
+          },
+          "A2": {
+            "sentences": 288,
+            "tokens": 1881,
+            "words": 1881,
+            "punct": 304,
+            "typo_yes": 66,
+            "misc_learner_error_rows": 0
+          },
+          "B1": {
+            "sentences": 234,
+            "tokens": 1828,
+            "words": 1828,
+            "punct": 242,
+            "typo_yes": 84,
+            "misc_learner_error_rows": 0
+          },
+          "B2": {
+            "sentences": 287,
+            "tokens": 2988,
+            "words": 2988,
+            "punct": 310,
+            "typo_yes": 96,
+            "misc_learner_error_rows": 1
+          },
+          "C1": {
+            "sentences": 150,
+            "tokens": 1417,
+            "words": 1417,
+            "punct": 178,
+            "typo_yes": 39,
+            "misc_learner_error_rows": 0
+          },
+          "C2": {
+            "sentences": 100,
+            "tokens": 1179,
+            "words": 1179,
+            "punct": 109,
+            "typo_yes": 38,
+            "misc_learner_error_rows": 0
+          }
+        },
+        "KL": {
+          "fb": {
+            "sentences": 44,
+            "tokens": 259,
+            "words": 259,
+            "punct": 48,
+            "typo_yes": 14,
+            "misc_learner_error_rows": 0
+          },
+          "fi": {
+            "sentences": 57,
+            "tokens": 579,
+            "words": 579,
+            "punct": 62,
+            "typo_yes": 22,
+            "misc_learner_error_rows": 0
+          },
+          "hb": {
+            "sentences": 23,
+            "tokens": 163,
+            "words": 163,
+            "punct": 25,
+            "typo_yes": 9,
+            "misc_learner_error_rows": 0
+          },
+          "H_P": {
+            "sentences": 28,
+            "tokens": 295,
+            "words": 295,
+            "punct": 28,
+            "typo_yes": 13,
+            "misc_learner_error_rows": 0
+          },
+          "H_T": {
+            "sentences": 16,
+            "tokens": 163,
+            "words": 163,
+            "punct": 16,
+            "typo_yes": 8,
+            "misc_learner_error_rows": 0
+          }
+        },
+        "ARG": {
+          "CHN": {
+            "sentences": 79,
+            "tokens": 945,
+            "words": 945,
+            "punct": 84,
+            "typo_yes": 27,
+            "misc_learner_error_rows": 1
+          },
+          "CZH": {
+            "sentences": 115,
+            "tokens": 1129,
+            "words": 1129,
+            "punct": 117,
+            "typo_yes": 29,
+            "misc_learner_error_rows": 0
+          },
+          "ENG": {
+            "sentences": 146,
+            "tokens": 1557,
+            "words": 1557,
+            "punct": 170,
+            "typo_yes": 55,
+            "misc_learner_error_rows": 0
+          },
+          "JPN": {
+            "sentences": 86,
+            "tokens": 1104,
+            "words": 1104,
+            "punct": 86,
+            "typo_yes": 27,
+            "misc_learner_error_rows": 0
+          }
+        }
+      },
+      "unique_nonempty_text_strings": 1796
+    }
+  },
+  "scope_and_use": [
+    "完整读取训练、开发、测试三份CoNLL-U，并逐分集比对固定版stats.xml和Git blob。统计包含标点。HEAD与DEPREL检查限形式结构。",
+    "三个分组变量来自各自sent_id编码。文本注释键只有sent_id与text，按作者或作文分析需回查来源编号。",
+    "固定版README为KL说明fb、fi和hb三组。实读发现KL还含437条H_P或H_T，保留源码且不并入三组。",
+    "跨分集重复文本是按去除行首尾空白后的text字串比较，不据此判断作文或作者重叠。对作者独立性有要求时应核对来源ID及编号规则。",
+    "依存关系为人工UD标注。UPOS由转换生成并经人工修订。Typo=Yes和MISC错误字段的标注覆盖待查。"
+  ],
+  "original_kolla_comparison": {
+    "source": "https://cl.indiana.edu/~kolla/Resources/kolla.tgz",
+    "sha256": "dca9c56fc08705317e19f5b1cf5f5fe66e8becd1c9b38d73a504668b876a1191",
+    "essays_by_original_group": {
+      "FB": 25,
+      "FI": 25,
+      "HB": 25,
+      "HI": 25
+    },
+    "method": "只比较去掉非韩文、拉丁字母和数字并转小写后的文本。长度少于15字符的句子单列。命中只表示一个或多个原作文包含相同连续字串，不用于判定未命中句子的来源或两个新代码的语义。",
+    "by_kl_label": {
+      "H_P": {
+        "no_match": 267,
+        "short": 30
+      },
+      "H_T": {
+        "no_match": 128,
+        "short": 12
+      },
+      "fb": {
+        "FB": 111,
+        "short": 222
+      },
+      "fi": {
+        "FI": 315,
+        "short": 59
+      },
+      "hb": {
+        "HB": 106,
+        "ambiguous": 6,
+        "short": 100
+      }
+    },
+    "finding": "原包按FB、FI、HB、HI分组。对H_P和H_T所查字串均未在原包中命中，这两组的出处及编码含义待核对。"
+  }
+}

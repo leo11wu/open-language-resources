@@ -1,0 +1,214 @@
+{
+  "resource_id": "R218",
+  "resource": "UD Cappadocian-TueCL",
+  "checked_on": "2026-12-03",
+  "release": {
+    "version": "UD 2.19",
+    "commit": "2cc6acf450a24a02bda0ff33aca098ea5f946959",
+    "tree": "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959",
+    "archive": "https://codeload.github.com/UniversalDependencies/UD_Cappadocian-TueCL/tar.gz/2cc6acf450a24a02bda0ff33aca098ea5f946959",
+    "archive_sha256": "966582f4d6b6efae52afc514aac9b4fb77ee6de39fce707741264cfcbaf935e5",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/LICENSE.txt",
+    "stats_url": "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/stats.xml",
+    "available_splits": [
+      "test"
+    ]
+  },
+  "documentation": {
+    "project": "https://universaldependencies.org/treebanks/cpg_tuecl/",
+    "treebank_paper": "https://aclanthology.org/2024.lrec-main.151/"
+  },
+  "file": {
+    "name": "cpg_tuecl-ud-test.conllu",
+    "url": "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/cpg_tuecl-ud-test.conllu",
+    "sha256": "2a025bad8d1b68971d478a9af83182299722fb93092fbcc39b56312647177dfc",
+    "size_bytes": 385418,
+    "git_blob_sha": "437b1b89feb31dae65c68dff65d52d9766d4c25c",
+    "totals": {
+      "segments": 350,
+      "title_segments": 4,
+      "surface_tokens": 3977,
+      "syntactic_words": 4118,
+      "multiword_token_ranges": 141,
+      "segments_with_original_text": 350,
+      "segments_with_english_translation": 350,
+      "segments_with_latin_transliteration": 321,
+      "valid_basic_trees": 350,
+      "segments_with_todo_note": 3
+    },
+    "sentence_id_prefix_groups": {
+      "Fairytale1": {
+        "segments": 51,
+        "title_segments": 1,
+        "surface_tokens": 630,
+        "syntactic_words": 648,
+        "multiword_token_ranges": 18,
+        "segments_with_original_text": 51,
+        "segments_with_english_translation": 51,
+        "segments_with_latin_transliteration": 51,
+        "valid_basic_trees": 51,
+        "segments_with_todo_note": 1
+      },
+      "Fairytale2": {
+        "segments": 50,
+        "title_segments": 0,
+        "surface_tokens": 594,
+        "syntactic_words": 623,
+        "multiword_token_ranges": 29,
+        "segments_with_original_text": 50,
+        "segments_with_english_translation": 50,
+        "segments_with_latin_transliteration": 21,
+        "valid_basic_trees": 50,
+        "segments_with_todo_note": 0
+      },
+      "Fairytale3": {
+        "segments": 44,
+        "title_segments": 1,
+        "surface_tokens": 504,
+        "syntactic_words": 519,
+        "multiword_token_ranges": 15,
+        "segments_with_original_text": 44,
+        "segments_with_english_translation": 44,
+        "segments_with_latin_transliteration": 44,
+        "valid_basic_trees": 44,
+        "segments_with_todo_note": 0
+      },
+      "Fairytale4": {
+        "segments": 11,
+        "title_segments": 1,
+        "surface_tokens": 108,
+        "syntactic_words": 111,
+        "multiword_token_ranges": 3,
+        "segments_with_original_text": 11,
+        "segments_with_english_translation": 11,
+        "segments_with_latin_transliteration": 11,
+        "valid_basic_trees": 11,
+        "segments_with_todo_note": 2
+      },
+      "Fairytale5": {
+        "segments": 111,
+        "title_segments": 0,
+        "surface_tokens": 1587,
+        "syntactic_words": 1654,
+        "multiword_token_ranges": 67,
+        "segments_with_original_text": 111,
+        "segments_with_english_translation": 111,
+        "segments_with_latin_transliteration": 111,
+        "valid_basic_trees": 111,
+        "segments_with_todo_note": 0
+      },
+      "Fairytale6": {
+        "segments": 80,
+        "title_segments": 1,
+        "surface_tokens": 497,
+        "syntactic_words": 503,
+        "multiword_token_ranges": 6,
+        "segments_with_original_text": 80,
+        "segments_with_english_translation": 80,
+        "segments_with_latin_transliteration": 80,
+        "valid_basic_trees": 80,
+        "segments_with_todo_note": 0
+      },
+      "Fairytale8": {
+        "segments": 3,
+        "title_segments": 0,
+        "surface_tokens": 57,
+        "syntactic_words": 60,
+        "multiword_token_ranges": 3,
+        "segments_with_original_text": 3,
+        "segments_with_english_translation": 3,
+        "segments_with_latin_transliteration": 3,
+        "valid_basic_trees": 3,
+        "segments_with_todo_note": 0
+      }
+    },
+    "distinct_sentence_ids": 350,
+    "metadata_formatting_exceptions": {
+      "text_en_nonstandard_separator": 13
+    },
+    "upos_counts": {
+      "ADJ": 60,
+      "ADP": 256,
+      "ADV": 162,
+      "AUX": 160,
+      "CCONJ": 172,
+      "DET": 658,
+      "INTJ": 39,
+      "NOUN": 683,
+      "NUM": 58,
+      "PART": 55,
+      "PRON": 327,
+      "PROPN": 7,
+      "PUNCT": 728,
+      "SCONJ": 151,
+      "SYM": 1,
+      "VERB": 589,
+      "X": 12
+    },
+    "dependency_relation_counts": {
+      "acl": 4,
+      "acl:relcl": 5,
+      "advcl": 35,
+      "advmod": 188,
+      "amod": 57,
+      "appos": 8,
+      "aux": 115,
+      "case": 234,
+      "cc": 171,
+      "ccomp": 31,
+      "conj": 195,
+      "cop": 45,
+      "dep": 1,
+      "det": 624,
+      "discourse": 32,
+      "dislocated": 13,
+      "expl": 16,
+      "iobj": 37,
+      "mark": 173,
+      "nmod": 191,
+      "nsubj": 219,
+      "nsubj:pass": 8,
+      "nummod": 46,
+      "obj": 229,
+      "obl": 237,
+      "parataxis": 55,
+      "punct": 728,
+      "root": 350,
+      "vocative": 42,
+      "xcomp": 29
+    },
+    "feature_name_counts": {
+      "Aspect": 591,
+      "Case": 1772,
+      "Definite": 401,
+      "Foreign": 13,
+      "Gender": 1731,
+      "Mood": 589,
+      "NumType": 15,
+      "Number": 2360,
+      "Person": 681,
+      "Poss": 57,
+      "PronType": 930,
+      "Tense": 553,
+      "VerbForm": 591,
+      "Voice": 591
+    }
+  },
+  "narrative_provenance": {
+    "tales_described_by_paper": 6,
+    "prefix_groups_in_file": 7,
+    "additional_prefix_ids": [
+      "Fairytale8.8",
+      "Fairytale8.9",
+      "Fairytale8.13"
+    ],
+    "note": "正式文件使用Fairytale1至Fairytale6和Fairytale8七种ID前缀。论文列出六篇，Fairytale8这三句的篇目归属待核。按故事分组前先核对映射。"
+  },
+  "scope": [
+    "完整解析UD 2.19的唯一CoNLL-U文件，并与固定版stats.xml及Git blob比对。4,118个句法词、3,977个表层词元都含标点。",
+    "论文记载六篇文档来自Papadopoulos (2012)在希腊访问方言使用者时所采民间故事，其中有同一故事的不同版本。UD的cpg分类是发布索引，当前语料覆盖Pharasiot。",
+    "官网将词目（LEMMA）、通用词性、形态和依存关系的标注来源列为人工。论文指出六篇中有一篇在全手工流程之外，拉丁转写由程序生成。",
+    "统计非空text_en及translit字段。解析允许等号后的空格省略。基本依存结构检查只验证形式连接和词位，具体句法判断及译文准确性待专项核对。"
+  ]
+}

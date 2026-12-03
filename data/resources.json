@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.28",
-  "updated_on": "2026-11-29",
+  "catalog_version": "2.5.29",
+  "updated_on": "2026-12-03",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 217,
+  "resource_count": 218,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -217,6 +217,11 @@
           "resource_id": "R217",
           "use_for": "在同一来源内比较韩语学习者作文的从句、论元结构和依存距离。KH可按课堂水平分层，ARG可按母语分层。",
           "check_before_use": "使用各来源的sent_id规则并核对作者与作文编号。KL的H_P与H_T保留原组码，ARG开发集只覆盖英、日语母语者。"
+        },
+        {
+          "resource_id": "R218",
+          "use_for": "在Pharasiot民间叙事中提取主语、宾语与谓语的相对顺序和依存距离，结合句段英译回查具体例子。",
+          "check_before_use": "明确用句法词还是表层词元作为位置单位，并固定标点处理。按故事归组前核对Fairytale8三条记录及同题故事版本。"
         }
       ]
     },
@@ -14592,6 +14597,91 @@
             "urls": [
               "https://universaldependencies.org/treebanks/ko_ksl/index.html",
               "https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "R218",
+      "name": "Pharasiot希腊语方言树库（UD Cappadocian-TueCL）",
+      "category": "syntax",
+      "entry_type": "dataset",
+      "language_scope": "Pharasiot希腊语方言，原说于卡帕多西亚附近。材料为在希腊访问方言使用者时收集的民间故事。UD以cpg索引。",
+      "language_codes": [
+        "cpg"
+      ],
+      "data_type": "CoNLL-U民间叙事，含词性、形态和依存标注、句段级英译和部分拉丁转写。仅有test文件。",
+      "description": "UD 2.19固定版含350个句段、3,977个表层词元、4,118个句法词和141个多词元范围。350个句段有英文译文，321个有拉丁转写。",
+      "access_mode": "open_data",
+      "access_notes": "可直接匿名下载固定版CoNLL-U。项目论文说明田野资料来源及标注流程。",
+      "license_note": "固定版树库许可为CC BY-SA 4.0，适用署名和相同方式共享。",
+      "limitations": "材料为小型方言叙事样本。论文列六篇故事，其中有同题的两个版本。数据另有三个Fairytale8编号句段，按故事分组前需核对它们的篇目归属。官网标注表列人工来源。论文说明有一篇未采用完整手工流程，拉丁转写为自动生成。",
+      "source_url": "https://universaldependencies.org/treebanks/cpg_tuecl/",
+      "additional_urls": [
+        "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959",
+        "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/stats.xml",
+        "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/LICENSE.txt",
+        "https://aclanthology.org/2024.lrec-main.151/",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/cappadocian-tuecl-file-check-2026-12-03.json"
+      ],
+      "tags": [
+        "Pharasiot",
+        "希腊语",
+        "方言",
+        "民间故事",
+        "田野调查",
+        "依存树库",
+        "英译",
+        "UD"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "project_website",
+        "github"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-12-03",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://universaldependencies.org/treebanks/cpg_tuecl/",
+          "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959",
+          "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/stats.xml",
+          "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/LICENSE.txt",
+          "https://aclanthology.org/2024.lrec-main.151/"
+        ],
+        "note": "完整解析唯一的test文件，与固定版统计及Git blob一致。逐句核对基本依存结构、英译和转写覆盖，记录论文篇目数与文件编号前缀的差异。标注和英译的逐句语言学准确性待专项核对。详见data/cappadocian-tuecl-file-check-2026-12-03.json。",
+        "file_checks": [
+          {
+            "url": "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/cpg_tuecl-ud-test.conllu",
+            "read_scope": "complete_conllu",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-12-03",
+            "blob_sha": "437b1b89feb31dae65c68dff65d52d9766d4c25c",
+            "sha256": "2a025bad8d1b68971d478a9af83182299722fb93092fbcc39b56312647177dfc",
+            "result": "完整读取350个句段、3,977个表层词元及4,118个句法词。350个非空text_en，321个非空translit。核对基本依存树与编号。"
+          }
+        ]
+      },
+      "relations": [
+        {
+          "type": "subset_of",
+          "target_id": "R059",
+          "direction": "source_to_target",
+          "scope": "Universal Dependencies发行集合中的Pharasiot树库。",
+          "evidence": {
+            "basis": "documentation",
+            "checked_on": "2026-12-03",
+            "summary": "UD官方页确认TueCL自2.14起纳入发行。2.19固定版含一个公开CoNLL-U文件。",
+            "urls": [
+              "https://universaldependencies.org/treebanks/cpg_tuecl/",
+              "https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959"
             ]
           }
         }

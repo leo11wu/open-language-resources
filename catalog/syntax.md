@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共43个入口。资料状态与文件验收范围分别记录。
+共44个入口。资料状态与文件验收范围分别记录。
 
 <a id="r059"></a>
 
@@ -45,6 +45,7 @@ CoNLL-U格式的跨语言标注树库，适合依存关系、句法分布和标�
 | 包含子集 | [R203 KIParla Forest（意大利语会话依存树库）](../catalog/syntax.md#r203) | R203 → R059 | UD发行集合中的意大利语KIParla Forest树库。 | 说明核对，2026-11-24；UD项目列出KIParla Forest自2.17起纳入发行。本次实查固定版2.19。 [来源1](https://universaldependencies.org/treebanks/it_kiparlaforest/index.html) [来源2](https://github.com/UniversalDependencies/UD_Italian-KIParlaForest/tree/5ec004b52d531b8860afee03345bf73fdbf48599) |
 | 包含子集 | [R216 UD Naija NSC（尼日利亚皮钦语口语依存树库）](../catalog/syntax.md#r216) | R216 → R059 | Universal Dependencies发行集合中的尼日利亚皮钦语Naija NSC树库。 | 说明核对，2026-11-27；UD官方树库页列出Naija NSC为发行集的组成项。本次实查UD 2.19三个分集。 [来源1](https://universaldependencies.org/treebanks/pcm_nsc/index.html) [来源2](https://github.com/UniversalDependencies/UD_Naija-NSC/tree/48ce3c740a4a582168472ce9436c23c39487317c) |
 | 包含子集 | [R217 UD Korean–KSL（韩语二语学习者依存树库）](../catalog/syntax.md#r217) | R217 → R059 | Universal Dependencies发行集合中的韩语KSL树库。 | 说明核对，2026-11-29；官方页列为UD树库，自2.15起纳入发行。本次实查2.19的三个分集。 [来源1](https://universaldependencies.org/treebanks/ko_ksl/index.html) [来源2](https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb) |
+| 包含子集 | [R218 Pharasiot希腊语方言树库（UD Cappadocian-TueCL）](../catalog/syntax.md#r218) | R218 → R059 | Universal Dependencies发行集合中的Pharasiot树库。 | 说明核对，2026-12-03；UD官方页确认TueCL自2.14起纳入发行。2.19固定版含一个公开CoNLL-U文件。 [来源1](https://universaldependencies.org/treebanks/cpg_tuecl/) [来源2](https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959) |
 
 待核实关联：[R002 CHILDES（附childes-db接口）](../catalog/child-language.md#r002)、[R045 WALS](../catalog/crossling-cultural.md#r045)、[R046 Grambank](../catalog/crossling-cultural.md#r046)、[R062 CHILDES Treebank / Pearl–Sprouse（成分句法）](../catalog/syntax.md#r062)、[R194 Indiana Parsed Corpus of Historical High German（IPCHG，高地德语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r194)、[R195 BHSA（希伯来圣经形态句法语料库）](../catalog/syntax.md#r195)。仅保留原目录线索，未确认五类关系或具体文件可连接。
 
@@ -1325,4 +1326,44 @@ UD 2.19含17,369句、155,104个词元。KH有12,058句，KL有1,356句，ARG有
 | 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
 | --- | --- | --- | --- | --- |
 | 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R217 → R059 | Universal Dependencies发行集合中的韩语KSL树库。 | 说明核对，2026-11-29；官方页列为UD树库，自2.15起纳入发行。本次实查2.19的三个分集。 [来源1](https://universaldependencies.org/treebanks/ko_ksl/index.html) [来源2](https://github.com/UniversalDependencies/UD_Korean-KSL/tree/56a4ab142c3694d940a636b059fa4bb5529784fb) |
+
+<a id="r218"></a>
+
+## Pharasiot希腊语方言树库（UD Cappadocian-TueCL）
+
+**R218** · 数据集 · 有数据发布说明
+
+UD 2.19固定版含350个句段、3,977个表层词元、4,118个句法词和141个多词元范围。350个句段有英文译文，321个有拉丁转写。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | Pharasiot希腊语方言，原说于卡帕多西亚附近。材料为在希腊访问方言使用者时收集的民间故事。UD以cpg索引。 |
+| 数据性质 | CoNLL-U民间叙事，含词性、形态和依存标注、句段级英译和部分拉丁转写。仅有test文件。；语料与标注 |
+| 获取方式 | 公开数据入口：可直接匿名下载固定版CoNLL-U。项目论文说明田野资料来源及标注流程。 |
+| 许可 | 固定版树库许可为CC BY-SA 4.0，适用署名和相同方式共享。 |
+| 使用边界 | 材料为小型方言叙事样本。论文列六篇故事，其中有同题的两个版本。数据另有三个Fairytale8编号句段，按故事分组前需核对它们的篇目归属。官网标注表列人工来源。论文说明有一篇未采用完整手工流程，拉丁转写为自动生成。 |
+| 标签 | Pharasiot、希腊语、方言、民间故事、田野调查、依存树库、英译、UD |
+| 平台 | project_website, github |
+| 核对依据 | 作者仓库说明；2026-12-03 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 完整解析唯一的test文件，与固定版统计及Git blob一致。逐句核对基本依存结构、英译和转写覆盖，记录论文篇目数与文件编号前缀的差异。标注和英译的逐句语言学准确性待专项核对。详见data/cappadocian-tuecl-file-check-2026-12-03.json。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://universaldependencies.org/treebanks/cpg_tuecl/)
+
+补充及核对来源：
+
+- [来源 1](https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959)
+- [来源 2](https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/stats.xml)
+- [来源 3](https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/blob/2cc6acf450a24a02bda0ff33aca098ea5f946959/LICENSE.txt)
+- [来源 4](https://aclanthology.org/2024.lrec-main.151/)
+- [来源 5](https://github.com/leo11wu/open-language-resources/blob/main/data/cappadocian-tuecl-file-check-2026-12-03.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
+
+资源关系（有依据）：
+
+| 关系 | 另一资源 | 方向 | 适用范围 | 依据 |
+| --- | --- | --- | --- | --- |
+| 子集属于 | [R059 Universal Dependencies（UD）](../catalog/syntax.md#r059) | R218 → R059 | Universal Dependencies发行集合中的Pharasiot树库。 | 说明核对，2026-12-03；UD官方页确认TueCL自2.14起纳入发行。2.19固定版含一个公开CoNLL-U文件。 [来源1](https://universaldependencies.org/treebanks/cpg_tuecl/) [来源2](https://github.com/UniversalDependencies/UD_Cappadocian-TueCL/tree/2cc6acf450a24a02bda0ff33aca098ea5f946959) |
 

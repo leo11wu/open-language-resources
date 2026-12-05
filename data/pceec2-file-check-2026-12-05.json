@@ -1,0 +1,489 @@
+{
+  "resource_id": "R219",
+  "resource": "Parsed Corpus of Early English Correspondence, second edition (PCEEC2)",
+  "checked_on": "2026-12-05",
+  "revision": {
+    "edition": "2022 second edition",
+    "commit": "680522a0964c68b326d53fb0b96ac59a52f4e42b",
+    "tree_url": "https://github.com/beatrice57/pceec2/tree/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+    "associated_information_file_date": "2026-11-03"
+  },
+  "archive": {
+    "url": "https://codeload.github.com/beatrice57/pceec2/tar.gz/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+    "bytes": 28346249,
+    "sha256": "345678c3e9c95443791625db714178f1dfda9054f1d0382e7fb3dfcf95d922ae",
+    "regular_members_matching_git_blob_sha_and_size": 187
+  },
+  "published_scope": {
+    "url": "https://varieng.helsinki.fi/CoRD/corpora/corpusfinder/",
+    "words": 2159132,
+    "letters": 4970,
+    "approximate_letter_years": [
+      1410,
+      1681
+    ],
+    "word_count_basis": "CoRD and the release's period totals, rather than recounting PSD terminals.",
+    "period_statistics_url": "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/corpus_stats.html"
+  },
+  "associated_information_file": {
+    "rows_excluding_header": 4970,
+    "columns": [
+      "Letter reference",
+      "Author name",
+      "Author API",
+      "Author gender",
+      "Author DOB",
+      "Relation to recipient",
+      "Recipient",
+      "Recipient API",
+      "Recipient gender",
+      "Recipient DOB",
+      "Relation to author",
+      "Change from 2006?",
+      "Order of Gardiner letters in file"
+    ],
+    "unique_letter_reference_values": 4970,
+    "explicit_empty_or_placeholder_name_values": {
+      "Author name": 0,
+      "Recipient": 0
+    },
+    "codebook": "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/aif_2026_11_03.html"
+  },
+  "tree_file_checks": {
+    "parsed": {
+      "files": 84,
+      "block_counts": {
+        "code_blocks": 63813,
+        "code_blocks_with_posder": 9938,
+        "annotated_segments": 105382,
+        "annotated_segments_with_ip_mat": 86197,
+        "annotated_segments_with_ip_sub": 56071,
+        "repeated_segment_ids_across_files_or_within_file": 0,
+        "segments_with_metadata": 105373,
+        "metadata_header_mismatches": 0,
+        "segments_without_metadata": 9
+      },
+      "most_common_root_labels": {
+        "IP-MAT": 83171,
+        "IP-IMP": 5948,
+        "FRAG": 4055,
+        "NP": 2564,
+        "NP-TMP": 2062,
+        "PP": 1952,
+        "NP-LOC": 1303,
+        "IP-PPL": 1132,
+        "CP-QUE-MAT": 650,
+        "IP-MAT-1": 609,
+        "IP-MAT-SPE": 540,
+        "FOREIGN": 323
+      },
+      "unique_letter_ids_in_tree_metadata": 4969,
+      "unique_letter_header_ids": 4969,
+      "total_letter_headers": 4969,
+      "aif_ids_absent_from_trees": [
+        "KNYVETT_045",
+        "MORE_03"
+      ],
+      "tree_letter_ids_absent_from_aif": [
+        "MORE_033"
+      ],
+      "exact_aif_to_tree_letter_id_matches": 4968,
+      "aif_ids_absent_from_headers": [
+        "KNYVETT_045",
+        "MORE_03"
+      ],
+      "letter_header_ids_absent_from_aif": [
+        "MORE_033"
+      ],
+      "letter_header_ids_repeated": {},
+      "letter_ids_with_multiple_metadata_tuples": [],
+      "exact_four_digit_year_range_as_encoded": [
+        1417,
+        1681
+      ],
+      "encoded_date_categories": {
+        "distinct_values": 404,
+        "distinct_non_four_digit_values": 167,
+        "examples": [
+          "1410S?",
+          "1418?",
+          "1430S",
+          "1569?"
+        ]
+      },
+      "aif_vs_tree_name_mismatches": {
+        "author": {
+          "count": 8,
+          "first_15_letter_ids": [
+            "BACON_307",
+            "HATTON_009",
+            "HATTON_017",
+            "SIGNET_043",
+            "STOCKWE_052",
+            "STOCKWE_065",
+            "STOCKWE_069",
+            "STOCKWE_077"
+          ]
+        },
+        "recipient": {
+          "count": 2,
+          "first_15_letter_ids": [
+            "ARUNDEL_077",
+            "GARDIN_039"
+          ]
+        }
+      },
+      "first_15_aif_joined_ids_with_nonstandard_metadata_field_counts": [],
+      "files_with_segment_metadata_exceptions": {
+        "data/parsed/more.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "MORE,558.1491",
+              "preceding_letter_header": "MORE_044",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/paston.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "PASTON,II,175.13678",
+              "preceding_letter_header": "PASTON_343",
+              "root": "IP-MAT"
+            },
+            {
+              "segment_id": "PASTON,II,261.15287",
+              "preceding_letter_header": "PASTON_394",
+              "root": "IP-MAT"
+            },
+            {
+              "segment_id": "PASTON,II,311.16308",
+              "preceding_letter_header": "PASTON_421",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/plumpto.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "PLUMPTO,161.2112",
+              "preceding_letter_header": "PLUMPTO_074",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/shillin.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "SHILLIN,67.778",
+              "preceding_letter_header": "SHILLIN_016",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/stonor.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "STONOR,II,14.1502",
+              "preceding_letter_header": "STONOR_049",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/stuart.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "STUART,150.273",
+              "preceding_letter_header": "STUART_008",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/parsed/wyatt.psd": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "WYATT,166.1382",
+              "preceding_letter_header": "WYATT_028",
+              "root": "IP-MAT"
+            }
+          ]
+        }
+      }
+    },
+    "lemmatized": {
+      "files": 84,
+      "block_counts": {
+        "code_blocks": 63813,
+        "code_blocks_with_posder": 9938,
+        "annotated_segments": 105382,
+        "annotated_segments_with_ip_mat": 86197,
+        "annotated_segments_with_ip_sub": 56071,
+        "repeated_segment_ids_across_files_or_within_file": 0,
+        "segments_with_metadata": 105373,
+        "metadata_header_mismatches": 0,
+        "segments_without_metadata": 9
+      },
+      "most_common_root_labels": {
+        "IP-MAT": 83171,
+        "IP-IMP": 5948,
+        "FRAG": 4055,
+        "NP": 2564,
+        "NP-TMP": 2062,
+        "PP": 1952,
+        "NP-LOC": 1303,
+        "IP-PPL": 1132,
+        "CP-QUE-MAT": 650,
+        "IP-MAT-1": 609,
+        "IP-MAT-SPE": 540,
+        "FOREIGN": 323
+      },
+      "unique_letter_ids_in_tree_metadata": 4969,
+      "unique_letter_header_ids": 4969,
+      "total_letter_headers": 4969,
+      "aif_ids_absent_from_trees": [
+        "KNYVETT_045",
+        "MORE_03"
+      ],
+      "tree_letter_ids_absent_from_aif": [
+        "MORE_033"
+      ],
+      "exact_aif_to_tree_letter_id_matches": 4968,
+      "aif_ids_absent_from_headers": [
+        "KNYVETT_045",
+        "MORE_03"
+      ],
+      "letter_header_ids_absent_from_aif": [
+        "MORE_033"
+      ],
+      "letter_header_ids_repeated": {},
+      "letter_ids_with_multiple_metadata_tuples": [],
+      "exact_four_digit_year_range_as_encoded": [
+        1417,
+        1681
+      ],
+      "encoded_date_categories": {
+        "distinct_values": 404,
+        "distinct_non_four_digit_values": 167,
+        "examples": [
+          "1410S?",
+          "1418?",
+          "1430S",
+          "1569?"
+        ]
+      },
+      "aif_vs_tree_name_mismatches": {
+        "author": {
+          "count": 8,
+          "first_15_letter_ids": [
+            "BACON_307",
+            "HATTON_009",
+            "HATTON_017",
+            "SIGNET_043",
+            "STOCKWE_052",
+            "STOCKWE_065",
+            "STOCKWE_069",
+            "STOCKWE_077"
+          ]
+        },
+        "recipient": {
+          "count": 2,
+          "first_15_letter_ids": [
+            "ARUNDEL_077",
+            "GARDIN_039"
+          ]
+        }
+      },
+      "first_15_aif_joined_ids_with_nonstandard_metadata_field_counts": [],
+      "files_with_segment_metadata_exceptions": {
+        "data/lemmatized/more.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "MORE,558.1491",
+              "preceding_letter_header": "MORE_044",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/paston.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "PASTON,II,175.13678",
+              "preceding_letter_header": "PASTON_343",
+              "root": "IP-MAT"
+            },
+            {
+              "segment_id": "PASTON,II,261.15287",
+              "preceding_letter_header": "PASTON_394",
+              "root": "IP-MAT"
+            },
+            {
+              "segment_id": "PASTON,II,311.16308",
+              "preceding_letter_header": "PASTON_421",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/plumpto.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "PLUMPTO,161.2112",
+              "preceding_letter_header": "PLUMPTO_074",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/shillin.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "SHILLIN,67.778",
+              "preceding_letter_header": "SHILLIN_016",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/stonor.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "STONOR,II,14.1502",
+              "preceding_letter_header": "STONOR_049",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/stuart.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "STUART,150.273",
+              "preceding_letter_header": "STUART_008",
+              "root": "IP-MAT"
+            }
+          ]
+        },
+        "data/lemmatized/wyatt.lem": {
+          "no_segment_metadata": [
+            {
+              "segment_id": "WYATT,166.1382",
+              "preceding_letter_header": "WYATT_028",
+              "root": "IP-MAT"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metadata_interpretation": {
+    "likely_id_typo": {
+      "aif_id": "MORE_03",
+      "tree_id": "MORE_033",
+      "author_and_recipient_match": true,
+      "note": "Probable missing digit. Counts retain exact source identifiers."
+    },
+    "metadata_only_letter": {
+      "aif_id": "KNYVETT_045",
+      "note": "Present in the AIF. Absent from letter headers and segment metadata in both tree variants."
+    },
+    "letter_year_field": "LETTER field 3 in the tree metadata. S denotes a decade and ? denotes uncertainty.",
+    "gender_field": "The codebook shows A-GENDER and R-GENDER as header tags. The audited files use A-POSDER and R-POSDER. Use the verified AIF columns or the second fields of AUTHOR and RECIPIENT."
+  },
+  "variants_comparison": {
+    "filename_stem_pairs": 84,
+    "pairs_with_same_ordered_segment_ids_header_ids_metadata_and_root_labels": 84,
+    "pairs_where_those_signatures_differ": [],
+    "basis": "Compare segment IDs, letter headers, metadata and top-level constituency labels in order. Internal tree structure is outside this comparison."
+  },
+  "selected_file_digests": {
+    "LICENSE.rst": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/LICENSE.rst",
+      "git_blob_sha": "b0e5eba61c28dd40bd443d8e8daddbb046d6e3b3",
+      "sha256": "a7048c1286496105e26dc1d8f866610680f4a1e4cc429b222f0b87f1257fb918",
+      "bytes": 291
+    },
+    "README.rst": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/README.rst",
+      "git_blob_sha": "a5d4ca71a0ff1032be439fadcb06ec9ffbab5656",
+      "sha256": "af85ade1e4182990bfddc87c19f2ff75b00a4230789ed08967cecc104bfaab38",
+      "bytes": 1669
+    },
+    "data/aif_2026_11_03.csv": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/aif_2026_11_03.csv",
+      "git_blob_sha": "71e0f5487404b2a68997cf26fd7caf3f7336bfe3",
+      "sha256": "45df6af7af11795fb97a101530bfd090fa91333f934b4ffa55c9a07fe51f2a9d",
+      "bytes": 537059
+    },
+    "data/lemmatized/bacon.lem": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/lemmatized/bacon.lem",
+      "git_blob_sha": "c20b4eaa114e8f96ff5c4f13bcb949b9f4d91682",
+      "sha256": "c95e20679245262b74238a1b5d469e00f88cbc9e73b147b8c3c75d453d39c16b",
+      "bytes": 6180740
+    },
+    "data/parsed/bacon.psd": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/parsed/bacon.psd",
+      "git_blob_sha": "2486496213547b65276b8dbb719f8f8af7e8d5d4",
+      "sha256": "ba6d7abfdb6abbe405d9718f32524bb9baf30f4ad025789e40dbc8557ceeeec1",
+      "bytes": 5024937
+    },
+    "data/parsed/paston.psd": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/parsed/paston.psd",
+      "git_blob_sha": "8e32c6baa8839eeb3118f57d4b74304c0774da77",
+      "sha256": "89d4b795452a65efd06ba789c8b821a447d7b6cf6123d62965768b23c80d43ad",
+      "bytes": 8560690
+    },
+    "docs/aif_2026_11_03.html": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/aif_2026_11_03.html",
+      "git_blob_sha": "fab3a3e7d2101c4eea023e8cc9381814c951ccea",
+      "sha256": "b5e781a8ef724469abbb29a2bbc0292c23f924ca16b60a85e37ded0e0fdd08ba",
+      "bytes": 4653
+    },
+    "docs/corpus_stats.html": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/corpus_stats.html",
+      "git_blob_sha": "7d91383230c13ded125f9a68530773a825fd4f40",
+      "sha256": "9e54fe00eed404e05410402bbe73274d2cdb052f6a425cce7574181222c6991d",
+      "bytes": 1147
+    },
+    "docs/file_format.html": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/file_format.html",
+      "git_blob_sha": "1852191d04d7c8ee2c70766fe555342f3c1f00fb",
+      "sha256": "124d5b7e03efd11e85f7233eba46c5576208679f8de05b5df5a54c129e947b9f",
+      "bytes": 9312
+    },
+    "docs/metadata.html": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/metadata.html",
+      "git_blob_sha": "355909e7238a57b9dc2ae103d21566062d9ce865",
+      "sha256": "11768468c90630c7c06205327cef3471c635101d1dfbc238f55402c1c2523ef5",
+      "bytes": 15417
+    },
+    "docs/overlap-with-ppceme.html": {
+      "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/overlap-with-ppceme.html",
+      "git_blob_sha": "eb670184346298d6cfeb0768eb47b2ba17ec9d65",
+      "sha256": "b6ad4a6d30f3e8abde70deaeda266cbbd35e230d236d7b076d6dabb9efaeed5d",
+      "bytes": 1449
+    }
+  },
+  "provenance": {
+    "original_release": "https://llds.ling-phil.ox.ac.uk/llds/xmlui/handle/20.500.14106/2510",
+    "project_history": "https://varieng.helsinki.fi/CoRD/corpora/CEEC/pceec.html",
+    "second_edition_announcement": "https://mailman.yale.edu/pipermail/histling-l/2022/000289.html",
+    "same_letter_texts": "PCEEC2 revises the 2006 PCEEC rather than providing independent letters. PSD and LEM are two representations.",
+    "documented_overlap_ppceme": {
+      "approximate_words": 80000,
+      "url": "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/overlap-with-ppceme.html",
+      "basis": "Project maintainer's overlap document with source file list."
+    }
+  },
+  "access_and_license": {
+    "download_tested": true,
+    "login_required_for_github_archive": false,
+    "upstream_license_statement": "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/LICENSE.rst",
+    "original_license_reference": "https://llds.ling-phil.ox.ac.uk/llds/xmlui/handle/20.500.14106/2510",
+    "clarin_index": "https://www.clarin.eu/resource-families/parsed-corpus-early-english-correspondence-pceec",
+    "basis": "PCEEC2 inherits the license of the 2006 Oxford Text Archive release. CLARIN lists it as Oxford Text Archive licence.",
+    "full_original_terms_read": false,
+    "access_observation": "The original archive record timed out on direct HTTPS access. Commercial reuse and redistribution rights were not confirmed."
+  },
+  "scope_limits": [
+    "Checks cover file integrity, block structure, selected labels, and letter metadata linkage.",
+    "Linguistic accuracy of the trees, lemmas, correspondence metadata and historical dates was not individually adjudicated.",
+    "Dates are corpus encodings. An exact four-digit value can still reflect historical uncertainty.",
+    "PPCEME overlap follows the upstream documentation rather than an independent text alignment."
+  ]
+}

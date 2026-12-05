@@ -2,16 +2,16 @@
 
 用于按语言现象寻找可复用数据：儿童语言、社会互动、词汇常模、中文与双语、句法、形态、语音、眼动与神经语言。
 
-主目录 **218个资源入口、14类**，其中 **77条关联OSF**；[句法专类](catalog/syntax.md)有 **44条**。更新：**2026-12-03**。
+主目录 **219个资源入口、14类**，其中 **77条关联OSF**；[句法专类](catalog/syntax.md)有 **44条**。更新：**2026-12-05**。
 
 另附 [NoRaRe的182条具体来源记录](catalog/norare-source-index.md)和 [待核对的11条线索](catalog/discovery-candidates.md)。来源记录可能重命名、共享数据或与主目录重叠，**这些数字不相加为独立数据集总数**。
 
-**文件核验进度：100条仅核对说明、2条读取头部样例、103条完整检查选定数据文件、5条仅辅助文件已读、0条完成资源文件验收；另有8个发现入口。** [查看全部逐项状态与后续清单](catalog/verification-status.md)。
+**文件核验进度：100条仅核对说明、2条读取头部样例、104条完整检查选定数据文件、5条仅辅助文件已读、0条完成资源文件验收；另有8个发现入口。** [查看全部逐项状态与后续清单](catalog/verification-status.md)。
 
 ## 快速入口
 
 - [OSF语言资源索引](catalog/osf.md)：按主题浏览，并查看数据发布依据。
-- [核验进度与待检查清单](catalog/verification-status.md)：全部218条逐项状态与未完成检查。
+- [核验进度与待检查清单](catalog/verification-status.md)：全部219条逐项状态与未完成检查。
 - [OSF续查60条资源与5个候选原项目](catalog/osf-file-audit-2026-10-20.md)：实际下载、解析、样例与失败记录。
 - [不依赖OSF的资源组合与研究机会](research/nonosf-opportunities-2026-10-17.md)：结合既有研究的四条候选路线及实际对齐检查。
 - [第一条想法的初次可行性试算](research/semantic-priming-feasibility-2026-10-17.md)：原覆盖530组；后续事件审计另排除1组，见下列pilot。
@@ -30,11 +30,11 @@
 
 | 研究需要 | 入口问题 | 精选资源数 |
 | --- | --- | ---: |
-| [结构分布](docs/research-needs.md#structural-distribution) | 哪些结构更常见？词序、依存关系和跨语言差异怎样比较？ | 29 |
+| [结构分布](docs/research-needs.md#structural-distribution) | 哪些结构更常见？词序、依存关系和跨语言差异怎样比较？ | 30 |
 | [加工证据](docs/research-needs.md#processing-evidence) | 结构或词汇属性与阅读时间、眼动、神经信号有什么关系？ | 12 |
 | [交际调整](docs/research-needs.md#communicative-adjustment) | 说话者怎样随伙伴、共同知识和理解困难调整表达？ | 6 |
 | [跨模态规律](docs/research-needs.md#cross-modal-patterns) | 口语与手语的频率、感知运动属性和形式时长怎样比较？ | 7 |
-| [历时机制](docs/research-needs.md#diachronic-mechanisms) | 频率或语义怎样随时间变化？哪些变化可能来自语料构成？ | 5 |
+| [历时机制](docs/research-needs.md#diachronic-mechanisms) | 频率或语义怎样随时间变化？哪些变化可能来自语料构成？ | 6 |
 
 这些入口可交叉选用；入选不表示文件已验收。资源间另区分[派生自、同一批被试、同一套材料、子集和已验证可连接](docs/data-dictionary.md#资源关系)，原关联线索继续标为待核实。
 
@@ -68,7 +68,7 @@
 | [R217](catalog/syntax.md#r217) | 子集属于 | [R059](catalog/syntax.md#r059) | Universal Dependencies发行集合中的韩语KSL树库。 |
 | [R218](catalog/syntax.md#r218) | 子集属于 | [R059](catalog/syntax.md#r059) | Universal Dependencies发行集合中的Pharasiot树库。 |
 
-0表示尚未记录充分依据，不表示关系不存在。原关联继续标为“待核实关联”；共享词形、主题相近或统计相关都不会自动升级为同被试、同材料或已验证可连接。关系说明不改变218条资源原有的文件核验状态。[完整定义与证据要求](docs/data-dictionary.md#资源关系)。
+0表示尚未记录充分依据，不表示关系不存在。原关联继续标为“待核实关联”；共享词形、主题相近或统计相关都不会自动升级为同被试、同材料或已验证可连接。关系说明不改变219条资源原有的文件核验状态。[完整定义与证据要求](docs/data-dictionary.md#资源关系)。
 
 [原22条候选的逐项复核](catalog/candidate-audit.md)：累计11条补入主目录，11条保留具体限制或待确认事项。本轮追查5条，新增晋升1条。
 
@@ -83,7 +83,7 @@
 | 中文、二语与双语 | 20 | [查看](catalog/chinese-l2-bilingual.md) |
 | 跨语言结构与社会文化 | 20 | [查看](catalog/crossling-cultural.md) |
 | 手语、成语与抽象意义 | 10 | [查看](catalog/sign-figurative.md) |
-| 历时与平行语料 | 9 | [查看](catalog/diachronic-parallel-syntax.md) |
+| 历时与平行语料 | 10 | [查看](catalog/diachronic-parallel-syntax.md) |
 | 句法、可接受度与句子加工 | 44 | [查看](catalog/syntax.md) |
 | 形态、构词与形态加工 | 6 | [查看](catalog/morphology.md) |
 | 语音、音系与声学 | 10 | [查看](catalog/speech-phonetics.md) |
@@ -321,6 +321,7 @@
 | R216 | [UD Naija NSC（尼日利亚皮钦语口语依存树库）](catalog/syntax.md#r216) | 句法、可接受度与句子加工 | 有数据发布说明 | 已完整检查选定文件；全库未验收 |
 | R217 | [UD Korean–KSL（韩语二语学习者依存树库）](catalog/syntax.md#r217) | 句法、可接受度与句子加工 | 有数据发布说明 | 已完整检查选定文件；全库未验收 |
 | R218 | [Pharasiot希腊语方言树库（UD Cappadocian-TueCL）](catalog/syntax.md#r218) | 句法、可接受度与句子加工 | 有数据发布说明 | 已完整检查选定文件；全库未验收 |
+| R219 | [PCEEC2（早期英语书信句法语料库）](catalog/diachronic-parallel-syntax.md#r219) | 历时与平行语料 | 有数据发布说明 | 已完整检查选定文件；全库未验收 |
 
 ## 本地筛选
 

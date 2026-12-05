@@ -49,6 +49,7 @@
 | [R216 UD Naija NSC（尼日利亚皮钦语口语依存树库）](../catalog/syntax.md#r216) | 从同一依存弧提取词位距离和两端起点的毫秒差。可按对话、独白与关系类型比较两种距离指标。 | 指定是否把宏句法标记计入词位，筛选有效的端点时标，按录音和说话人分组。SUD与UD按同一批语料处理。 | 已完整检查选定文件；全库未验收 |
 | [R217 UD Korean–KSL（韩语二语学习者依存树库）](../catalog/syntax.md#r217) | 在同一来源内比较韩语学习者作文的从句、论元结构和依存距离。KH可按课堂水平分层，ARG可按母语分层。 | 使用各来源的sent_id规则并核对作者与作文编号。KL的H_P与H_T保留原组码，ARG开发集只覆盖英、日语母语者。 | 已完整检查选定文件；全库未验收 |
 | [R218 Pharasiot希腊语方言树库（UD Cappadocian-TueCL）](../catalog/syntax.md#r218) | 在Pharasiot民间叙事中提取主语、宾语与谓语的相对顺序和依存距离，结合句段英译回查具体例子。 | 明确用句法词还是表层词元作为位置单位，并固定标点处理。按故事归组前核对Fairytale8三条记录及同题故事版本。 | 已完整检查选定文件；全库未验收 |
+| [R219 PCEEC2（早期英语书信句法语料库）](../catalog/diachronic-parallel-syntax.md#r219) | 在早期英语书信中比较主从句内显性主语与限定动词的相对位置，并按写信人与通信关系分组。 | 核对Penn成分标签、空成分和限定动词口径。连接时检查MORE书信错号、KNYVETT_045以及缺片段级METADATA的9处记录。 | 已完整检查选定文件；全库未验收 |
 
 ```sh
 python3 scripts/query.py --need structural-distribution
@@ -139,6 +140,7 @@ python3 scripts/query.py --need cross-modal-patterns
 | [R060 Project Gutenberg](../catalog/diachronic-parallel-syntax.md#r060) | 为需要全文语境的问题筛选作品与来源。 | 核对作品、版本和电子文本年代及体裁；自建样本不是默认平衡的历时语料。 | 仅核对说明；未读数据文件 |
 | [R194 Indiana Parsed Corpus of Historical High German（IPCHG，高地德语历时句法树库）](../catalog/diachronic-parallel-syntax.md#r194) | 按时期比较德语主从句的限定动词与显性主语的相对位置，并用同一文本中的主句作参照。 | 统一0.9前后的并列主句处理，按文本、体裁和地区分层。抽样校对ID年份及来源，并核对ReM、ReF、DTA文本重合。 | 已完整检查选定文件；全库未验收 |
 | [R196 Tycho Brahe Parsed Corpus of Historical Portuguese（历史葡萄牙语树库）](../catalog/diachronic-parallel-syntax.md#r196) | 在书信或叙事等体裁中复核各时期的主语显现与相对动词的位置。 | 区分作者出生年、原文日期及版本日期，处理同一作者多篇与跨作者汇编，核对节选及主语标签覆盖。va_015的目录年份有冲突。 | 已完整检查选定文件；全库未验收 |
+| [R219 PCEEC2（早期英语书信句法语料库）](../catalog/diachronic-parallel-syntax.md#r219) | 比较不同时期的英语书信词序，在写信人或通信关系相近的组内检查变化。 | 保留日期的疑年和年代区间。检查各时段书信集、写信人与收信人关系的构成，联合PPCEME时按上游篇目表排查重叠。 | 已完整检查选定文件；全库未验收 |
 
 ```sh
 python3 scripts/query.py --need diachronic-mechanisms

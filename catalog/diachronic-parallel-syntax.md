@@ -2,7 +2,7 @@
 
 [首页](../README.md) · [按研究需要进入](../docs/research-needs.md) · [OSF索引](osf.md) · [字段说明](../docs/data-dictionary.md)
 
-共9个入口。资料状态与文件验收范围分别记录。
+共10个入口。资料状态与文件验收范围分别记录。
 
 <a id="r056"></a>
 
@@ -327,4 +327,42 @@ CLARIN 2024.03固定版覆盖12至21世纪，约100万词。61组文件包含73,
 - [来源 11](https://github.com/beatrice57/mcvf-plus-ppchf/blob/9ee148c0d2c326e1d0f7d07e5246de84c10f08c3/README.rst)
 
 研究入口：[结构分布](../docs/research-needs.md#structural-distribution)。
+
+<a id="r219"></a>
+
+## PCEEC2（早期英语书信句法语料库）
+
+**R219** · 数据集 · 有数据发布说明
+
+CoRD公布2,159,132词、4,970封信。2022年第二版修订2006年版的成分标注和元数据。固定提交含84份PSD和84份对应的LEM。PSD含105,382个成分树片段，涉及4,969个书信编号。2026-11-03版AIF有4,970条书信记录，其中4,968条可按原编号与树精确匹配。
+
+| 字段 | 内容 |
+| --- | --- |
+| 语言与人群 | 约1410–1681年的英语书信，涵盖晚期中古英语及早期现代英语。 |
+| 数据性质 | Penn式成分树（PSD）及同源的词形还原版（LEM）。树中LETTER字段含原编码日期。AIF提供写信人、收信人、关系及人物背景等CSV元数据。；语料与标注 |
+| 获取方式 | 开放说明或许可需进一步核对：作者GitHub可匿名下载固定版压缩包，含成分树、词形还原文件、AIF与使用文档。 |
+| 许可 | 作者仓库声明沿用2006年版许可，CLARIN登记为Oxford Text Archive licence。本次未读到原许可全文，商用和再分发权限待确认。 |
+| 使用边界 | 2006年版、第二版和LEM共享书信材料。项目列出与PPCEME约8万词的重叠篇目，合并时需去重。元数据编号MORE_03疑对应树中的MORE_033，KNYVETT_045只在AIF中发现。部分人名跨表写法不同，日期含年代区间和疑年。历时比较应核对写信人、书信集和通信关系的构成。 |
+| 标签 | PCEEC2、历史英语、历时语料、书信、成分树库、词序、历史社会语言学 |
+| 平台 | github, institutional_repository, project_website |
+| 核对依据 | 作者仓库说明；2026-12-05 |
+| 实际文件核验 | **已完整检查选定文件；全库未验收** |
+| 核对范围 | 核对归档全部187个文件的Git blob，完整读取两种树文件及AIF。两版的片段编号、书信头标识、片段元数据和根标签序列一致。各版有9个树片段缺片段级METADATA，所在位置均有书信头。标注、词形还原及历史资料的准确性待逐条核查。详见data/pceec2-file-check-2026-12-05.json。 |
+| 下一步 | 已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围；核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。 |
+
+[项目或数据入口](https://github.com/beatrice57/pceec2)
+
+补充及核对来源：
+
+- [来源 1](https://github.com/beatrice57/pceec2/tree/680522a0964c68b326d53fb0b96ac59a52f4e42b)
+- [来源 2](https://varieng.helsinki.fi/CoRD/corpora/corpusfinder/)
+- [来源 3](https://varieng.helsinki.fi/CoRD/corpora/CEEC/pceec.html)
+- [来源 4](https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/file_format.html)
+- [来源 5](https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/aif_2026_11_03.html)
+- [来源 6](https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/overlap-with-ppceme.html)
+- [来源 7](https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/LICENSE.rst)
+- [来源 8](https://www.clarin.eu/resource-families/parsed-corpus-early-english-correspondence-pceec)
+- [来源 9](https://github.com/leo11wu/open-language-resources/blob/main/data/pceec2-file-check-2026-12-05.json)
+
+研究入口：[结构分布](../docs/research-needs.md#structural-distribution) · [历时机制](../docs/research-needs.md#diachronic-mechanisms)。
 

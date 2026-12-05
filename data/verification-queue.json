@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
-  "generated_on": "2026-12-03",
-  "catalog_version": "2.5.29",
+  "generated_on": "2026-12-05",
+  "catalog_version": "2.5.30",
   "basis": "由现有核对记录生成的待办清单；生成清单不构成新一次数据文件核验。",
   "state_labels": {
     "documentation_only": "仅核对说明；未读数据文件",
@@ -12,16 +12,16 @@
     "discovery_portal": "发现入口；不作为数据文件验收"
   },
   "summary": {
-    "main_resource_count": 218,
+    "main_resource_count": 219,
     "main_by_check_state": {
       "documentation_only": 100,
       "file_preview": 2,
-      "selected_file_checked": 103,
+      "selected_file_checked": 104,
       "supporting_files_checked": 5,
       "fully_validated": 0,
       "discovery_portal": 8
     },
-    "main_with_recorded_file_reads": 110,
+    "main_with_recorded_file_reads": 111,
     "main_without_recorded_file_reads": 108,
     "osf_associated_main_count": 77,
     "remaining_candidate_count": 11,
@@ -7773,6 +7773,46 @@
           "blob_sha": "437b1b89feb31dae65c68dff65d52d9766d4c25c",
           "sha256": "2a025bad8d1b68971d478a9af83182299722fb93092fbcc39b56312647177dfc",
           "result": "完整读取350个句段、3,977个表层词元及4,118个句法词。350个非空text_en，321个非空translit。核对基本依存树与编号。"
+        }
+      ],
+      "osf_audit": null,
+      "next_steps": [
+        "已读取和解析的范围限于记录中的选定文件；继续核对其余分析所需文件及完整发布范围。",
+        "核对数据版本、访问条件、署名和原始许可；若需申请，保留该限制。"
+      ]
+    },
+    {
+      "resource_id": "R219",
+      "name": "PCEEC2（早期英语书信句法语料库）",
+      "category": "diachronic-parallel-syntax",
+      "source_url": "https://github.com/beatrice57/pceec2",
+      "platforms": [
+        "github",
+        "institutional_repository",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "check_state": "selected_file_checked",
+      "documentation_checked_on": "2026-12-05",
+      "download_tested": true,
+      "data_files_validated": false,
+      "recorded_file_checks": [
+        {
+          "url": "https://codeload.github.com/beatrice57/pceec2/tar.gz/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+          "read_scope": "archive_selected_members",
+          "file_role": "corpus_derived_data",
+          "checked_on": "2026-12-05",
+          "sha256": "345678c3e9c95443791625db714178f1dfda9054f1d0382e7fb3dfcf95d922ae",
+          "result": "完整读取84份PSD及对应的84份LEM。每版含105,382个有编号的成分树片段。核对树块括号数量、书信编号与元数据覆盖。"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/aif_2026_11_03.csv",
+          "read_scope": "complete_csv",
+          "file_role": "corpus_derived_data",
+          "checked_on": "2026-12-05",
+          "blob_sha": "71e0f5487404b2a68997cf26fd7caf3f7336bfe3",
+          "sha256": "45df6af7af11795fb97a101530bfd090fa91333f934b4ffa55c9a07fe51f2a9d",
+          "result": "4,970条书信记录、13列，书信编号唯一。与树中的书信编号精确匹配4,968条，核对了错号线索及仅见于表的编号。"
         }
       ],
       "osf_audit": null,

@@ -1,11 +1,11 @@
 {
   "$schema": "../schema/resources.schema.json",
   "schema_version": "1.6.0",
-  "catalog_version": "2.5.29",
-  "updated_on": "2026-12-03",
+  "catalog_version": "2.5.30",
+  "updated_on": "2026-12-05",
   "title": "公开语言资源目录",
   "description": "面向语言学研究的可检索资源目录；扩充OSF项目、句法、形态、语音、阅读与神经语言资料，并另列聚合来源索引。",
-  "resource_count": 218,
+  "resource_count": 219,
   "access_modes": {
     "open_data": "公开数据入口",
     "free_registration": "免费注册",
@@ -222,6 +222,11 @@
           "resource_id": "R218",
           "use_for": "在Pharasiot民间叙事中提取主语、宾语与谓语的相对顺序和依存距离，结合句段英译回查具体例子。",
           "check_before_use": "明确用句法词还是表层词元作为位置单位，并固定标点处理。按故事归组前核对Fairytale8三条记录及同题故事版本。"
+        },
+        {
+          "resource_id": "R219",
+          "use_for": "在早期英语书信中比较主从句内显性主语与限定动词的相对位置，并按写信人与通信关系分组。",
+          "check_before_use": "核对Penn成分标签、空成分和限定动词口径。连接时检查MORE书信错号、KNYVETT_045以及缺片段级METADATA的9处记录。"
         }
       ]
     },
@@ -404,6 +409,11 @@
           "resource_id": "R196",
           "use_for": "在书信或叙事等体裁中复核各时期的主语显现与相对动词的位置。",
           "check_before_use": "区分作者出生年、原文日期及版本日期，处理同一作者多篇与跨作者汇编，核对节选及主语标签覆盖。va_015的目录年份有冲突。"
+        },
+        {
+          "resource_id": "R219",
+          "use_for": "比较不同时期的英语书信词序，在写信人或通信关系相近的组内检查变化。",
+          "check_before_use": "保留日期的疑年和年代区间。检查各时段书信集、写信人与收信人关系的构成，联合PPCEME时按上游篇目表排查重叠。"
         }
       ]
     }
@@ -14686,6 +14696,90 @@
           }
         }
       ]
+    },
+    {
+      "id": "R219",
+      "name": "PCEEC2（早期英语书信句法语料库）",
+      "category": "diachronic-parallel-syntax",
+      "entry_type": "dataset",
+      "language_scope": "约1410–1681年的英语书信，涵盖晚期中古英语及早期现代英语。",
+      "language_codes": [
+        "eng",
+        "enm"
+      ],
+      "data_type": "Penn式成分树（PSD）及同源的词形还原版（LEM）。树中LETTER字段含原编码日期。AIF提供写信人、收信人、关系及人物背景等CSV元数据。",
+      "description": "CoRD公布2,159,132词、4,970封信。2022年第二版修订2006年版的成分标注和元数据。固定提交含84份PSD和84份对应的LEM。PSD含105,382个成分树片段，涉及4,969个书信编号。2026-11-03版AIF有4,970条书信记录，其中4,968条可按原编号与树精确匹配。",
+      "access_mode": "license_review",
+      "access_notes": "作者GitHub可匿名下载固定版压缩包，含成分树、词形还原文件、AIF与使用文档。",
+      "license_note": "作者仓库声明沿用2006年版许可，CLARIN登记为Oxford Text Archive licence。本次未读到原许可全文，商用和再分发权限待确认。",
+      "limitations": "2006年版、第二版和LEM共享书信材料。项目列出与PPCEME约8万词的重叠篇目，合并时需去重。元数据编号MORE_03疑对应树中的MORE_033，KNYVETT_045只在AIF中发现。部分人名跨表写法不同，日期含年代区间和疑年。历时比较应核对写信人、书信集和通信关系的构成。",
+      "source_url": "https://github.com/beatrice57/pceec2",
+      "additional_urls": [
+        "https://github.com/beatrice57/pceec2/tree/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+        "https://varieng.helsinki.fi/CoRD/corpora/corpusfinder/",
+        "https://varieng.helsinki.fi/CoRD/corpora/CEEC/pceec.html",
+        "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/file_format.html",
+        "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/aif_2026_11_03.html",
+        "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/overlap-with-ppceme.html",
+        "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/LICENSE.rst",
+        "https://www.clarin.eu/resource-families/parsed-corpus-early-english-correspondence-pceec",
+        "https://github.com/leo11wu/open-language-resources/blob/main/data/pceec2-file-check-2026-12-05.json"
+      ],
+      "tags": [
+        "PCEEC2",
+        "历史英语",
+        "历时语料",
+        "书信",
+        "成分树库",
+        "词序",
+        "历史社会语言学"
+      ],
+      "related_ids": [],
+      "platforms": [
+        "github",
+        "institutional_repository",
+        "project_website"
+      ],
+      "osf_ids": [],
+      "data_status": "released_data",
+      "data_origin": "corpus_annotation",
+      "verification": {
+        "documentation_checked_on": "2026-12-05",
+        "scope": "resource_documentation_and_selected_file_checks",
+        "download_tested": true,
+        "data_files_validated": false,
+        "evidence_type": "repository_documentation",
+        "evidence_urls": [
+          "https://github.com/beatrice57/pceec2/tree/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+          "https://varieng.helsinki.fi/CoRD/corpora/corpusfinder/",
+          "https://varieng.helsinki.fi/CoRD/corpora/CEEC/pceec.html",
+          "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/file_format.html",
+          "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/aif_2026_11_03.html",
+          "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/docs/overlap-with-ppceme.html",
+          "https://github.com/beatrice57/pceec2/blob/680522a0964c68b326d53fb0b96ac59a52f4e42b/LICENSE.rst",
+          "https://www.clarin.eu/resource-families/parsed-corpus-early-english-correspondence-pceec"
+        ],
+        "note": "核对归档全部187个文件的Git blob，完整读取两种树文件及AIF。两版的片段编号、书信头标识、片段元数据和根标签序列一致。各版有9个树片段缺片段级METADATA，所在位置均有书信头。标注、词形还原及历史资料的准确性待逐条核查。详见data/pceec2-file-check-2026-12-05.json。",
+        "file_checks": [
+          {
+            "url": "https://codeload.github.com/beatrice57/pceec2/tar.gz/680522a0964c68b326d53fb0b96ac59a52f4e42b",
+            "read_scope": "archive_selected_members",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-12-05",
+            "sha256": "345678c3e9c95443791625db714178f1dfda9054f1d0382e7fb3dfcf95d922ae",
+            "result": "完整读取84份PSD及对应的84份LEM。每版含105,382个有编号的成分树片段。核对树块括号数量、书信编号与元数据覆盖。"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/beatrice57/pceec2/680522a0964c68b326d53fb0b96ac59a52f4e42b/data/aif_2026_11_03.csv",
+            "read_scope": "complete_csv",
+            "file_role": "corpus_derived_data",
+            "checked_on": "2026-12-05",
+            "blob_sha": "71e0f5487404b2a68997cf26fd7caf3f7336bfe3",
+            "sha256": "45df6af7af11795fb97a101530bfd090fa91333f934b4ffa55c9a07fe51f2a9d",
+            "result": "4,970条书信记录、13列，书信编号唯一。与树中的书信编号精确匹配4,968条，核对了错号线索及仅见于表的编号。"
+          }
+        ]
+      }
     }
   ]
 }
